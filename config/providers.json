@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-11-21T00:51:28Z",
+  "updated_at": "2026-11-21T23:50:13Z",
   "note": "唯一事实源。可手动编辑；bootstrap 只补缺，不覆盖已有非空字段（--force 除外）。",
   "providers": [
     {
@@ -15,7 +15,7 @@
       ],
       "region": "global",
       "free_nature": "permanent",
-      "verified_at": "2026-11-21",
+      "verified_at": "2026-11-22",
       "sources": [
         "https://free-llm.com/",
         "https://free-llm.com/catalog.json",
@@ -199,7 +199,7 @@
       ],
       "region": "global",
       "free_nature": "permanent",
-      "verified_at": "2026-11-21",
+      "verified_at": "2026-11-22",
       "sources": [
         "https://aihorde.net",
         "https://free-llm.com/",
@@ -1022,6 +1022,20 @@
           "id": "koboldcpp/gemma-4-31B-it-Q4_K_M.gguf",
           "name": "koboldcpp/gemma-4-31B-it-Q4_K_M.gguf",
           "context": 8192,
+          "tools": true,
+          "modalities": [
+            "text"
+          ],
+          "note": "",
+          "status": null,
+          "http_status": null,
+          "latency_ms": null,
+          "checked_at": null
+        },
+        {
+          "id": "koboldcpp/LFM3-1.7B-Q8_0.gguf",
+          "name": "koboldcpp/LFM3-1.7B-Q8_0.gguf",
+          "context": 16384,
           "tools": true,
           "modalities": [
             "text"
@@ -3808,7 +3822,7 @@
         "email": "required",
         "student": "unknown"
       },
-      "verified_at": "2026-11-21",
+      "verified_at": "2026-11-22",
       "confidence": "partial",
       "sources": [
         "https://free-llm.com/",
