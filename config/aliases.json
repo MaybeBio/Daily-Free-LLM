@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-21T23:50:13Z",
+  "generated_at": "2026-11-23T00:21:09Z",
   "note": "aliases 由 bootstrap 生成并随更新刷新；manual 中的同名别名优先。",
   "aliases": {
     "gpt-oss": [
@@ -166,6 +166,10 @@
       {
         "provider": "nvidia",
         "model": "moonshotai/kimi-k3"
+      },
+      {
+        "provider": "nvidia",
+        "model": "moonshotai/kimi-k3.1-pro"
       },
       {
         "provider": "pollinations",
@@ -383,11 +387,19 @@
       },
       {
         "provider": "aihorde",
+        "model": "koboldcpp/Llama-3.2-1B-Instruct-Uncensored"
+      },
+      {
+        "provider": "aihorde",
         "model": "koboldcpp/Llama-3.2-1B-Instruct-Uncensored."
       },
       {
         "provider": "aihorde",
         "model": "koboldcpp/Llama-3.2-3B-Instruct"
+      },
+      {
+        "provider": "aihorde",
+        "model": "koboldcpp/Llama-3.2-3B-Instruct-Q4_K_M"
       },
       {
         "provider": "cloudflare",
@@ -502,6 +514,10 @@
       {
         "provider": "aihorde",
         "model": "koboldcpp/Gemma-4-E4B-Uncensored-HauhauCS-Aggressive-IQ3_M"
+      },
+      {
+        "provider": "aihorde",
+        "model": "koboldcpp/Gemma-4-E4B-Uncensored-HauhauCS-Aggressive-Q2_K_P"
       },
       {
         "provider": "aihorde",
@@ -620,6 +636,10 @@
       {
         "provider": "aihorde",
         "model": "koboldcpp/Qwen/Qwen2.5-0.5B"
+      },
+      {
+        "provider": "aihorde",
+        "model": "koboldcpp/Qwen/Qwen3.8-27B"
       },
       {
         "provider": "aihorde",
