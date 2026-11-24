@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-11-23T00:21:08Z",
+  "updated_at": "2026-11-24T04:19:38Z",
   "note": "唯一事实源。可手动编辑；bootstrap 只补缺，不覆盖已有非空字段（--force 除外）。",
   "providers": [
     {
@@ -15,7 +15,7 @@
       ],
       "region": "global",
       "free_nature": "permanent",
-      "verified_at": "2026-11-23",
+      "verified_at": "2026-11-24",
       "sources": [
         "https://free-llm.com/",
         "https://free-llm.com/catalog.json",
@@ -199,7 +199,7 @@
       ],
       "region": "global",
       "free_nature": "permanent",
-      "verified_at": "2026-11-23",
+      "verified_at": "2026-11-24",
       "sources": [
         "https://aihorde.net",
         "https://free-llm.com/",
@@ -1093,6 +1093,34 @@
           "id": "koboldcpp/Llama-3.2-3B-Instruct-Q4_K_M",
           "name": "koboldcpp/Llama-3.2-3B-Instruct-Q4_K_M",
           "context": 8192,
+          "tools": true,
+          "modalities": [
+            "text"
+          ],
+          "note": "",
+          "status": null,
+          "http_status": null,
+          "latency_ms": null,
+          "checked_at": null
+        },
+        {
+          "id": "koboldcpp/Valkyrie-49B-v2.1",
+          "name": "koboldcpp/Valkyrie-49B-v2.1",
+          "context": 8192,
+          "tools": true,
+          "modalities": [
+            "text"
+          ],
+          "note": "",
+          "status": null,
+          "http_status": null,
+          "latency_ms": null,
+          "checked_at": null
+        },
+        {
+          "id": "koboldcpp/Wicked-Stuff-26B-A4B-v3.0-Final",
+          "name": "koboldcpp/Wicked-Stuff-26B-A4B-v3.0-Final",
+          "context": 128000,
           "tools": true,
           "modalities": [
             "text"
@@ -3879,7 +3907,7 @@
         "email": "required",
         "student": "unknown"
       },
-      "verified_at": "2026-11-23",
+      "verified_at": "2026-11-24",
       "confidence": "partial",
       "sources": [
         "https://free-llm.com/",
@@ -6791,10 +6819,10 @@
           "context": 1048576,
           "tools": null,
           "modalities": [
-            "text",
             "image",
-            "video",
-            "reasoning"
+            "reasoning",
+            "text",
+            "video"
           ],
           "note": "freellm.net 目录（permanent 层）",
           "status": null,
@@ -19361,6 +19389,45 @@
       "env": "",
       "api_style": "openai",
       "keyless": false,
+      "gateway": false,
+      "limits": {
+        "rpm": null,
+        "rpd": null,
+        "tpm": null,
+        "tpd": null
+      },
+      "headers": {}
+    },
+    {
+      "id": "perch-ai",
+      "name": "Perch AI",
+      "base_url": "",
+      "env": "",
+      "keyless": false,
+      "key_url": "",
+      "homepage": "",
+      "api_style": "",
+      "categories": [
+        "api"
+      ],
+      "region": "unknown",
+      "free_nature": "permanent",
+      "access": {
+        "phone": "unknown",
+        "realname": "unknown",
+        "card": "unknown",
+        "email": "unknown",
+        "student": "unknown"
+      },
+      "limits_text": "See provider docs",
+      "representative_models": "Crouton Alpha, DeepSeek V4.1 Flash 1017, GLM 5.3 Flash",
+      "verified_at": "",
+      "sources": [
+        "https://freellm.net/models/",
+        "https://freellm.net/providers/perch-ai"
+      ],
+      "notes": "freellm.net 免费/试用模型目录（含站点实测状态）",
+      "models": [],
       "gateway": false,
       "limits": {
         "rpm": null,
