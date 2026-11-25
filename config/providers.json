@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-11-24T04:19:38Z",
+  "updated_at": "2026-11-25T03:04:04Z",
   "note": "唯一事实源。可手动编辑；bootstrap 只补缺，不覆盖已有非空字段（--force 除外）。",
   "providers": [
     {
@@ -15,7 +15,7 @@
       ],
       "region": "global",
       "free_nature": "permanent",
-      "verified_at": "2026-11-24",
+      "verified_at": "2026-11-25",
       "sources": [
         "https://free-llm.com/",
         "https://free-llm.com/catalog.json",
@@ -199,7 +199,7 @@
       ],
       "region": "global",
       "free_nature": "permanent",
-      "verified_at": "2026-11-24",
+      "verified_at": "2026-11-25",
       "sources": [
         "https://aihorde.net",
         "https://free-llm.com/",
@@ -1121,6 +1121,63 @@
           "id": "koboldcpp/Wicked-Stuff-26B-A4B-v3.0-Final",
           "name": "koboldcpp/Wicked-Stuff-26B-A4B-v3.0-Final",
           "context": 128000,
+          "tools": true,
+          "modalities": [
+            "image",
+            "text"
+          ],
+          "note": "",
+          "status": null,
+          "http_status": null,
+          "latency_ms": null,
+          "checked_at": null
+        },
+        {
+          "id": "koboldcpp/Angelic_Eclipse-12B",
+          "name": "koboldcpp/Angelic_Eclipse-12B",
+          "context": 62000,
+          "tools": true,
+          "modalities": [
+            "text"
+          ],
+          "note": "",
+          "status": null,
+          "http_status": null,
+          "latency_ms": null,
+          "checked_at": null
+        },
+        {
+          "id": "koboldcpp/anthracite-org/magnum-v2-4b",
+          "name": "koboldcpp/anthracite-org/magnum-v2-4b",
+          "context": 8192,
+          "tools": true,
+          "modalities": [
+            "text"
+          ],
+          "note": "",
+          "status": null,
+          "http_status": null,
+          "latency_ms": null,
+          "checked_at": null
+        },
+        {
+          "id": "koboldcpp/BigFreakyGoon-9000-Q4_K_M.gguf",
+          "name": "koboldcpp/BigFreakyGoon-9000-Q4_K_M.gguf",
+          "context": 32768,
+          "tools": true,
+          "modalities": [
+            "text"
+          ],
+          "note": "",
+          "status": null,
+          "http_status": null,
+          "latency_ms": null,
+          "checked_at": null
+        },
+        {
+          "id": "koboldcpp/Llama-3.2-3B",
+          "name": "koboldcpp/Llama-3.2-3B",
+          "context": 4096,
           "tools": true,
           "modalities": [
             "text"
@@ -3907,7 +3964,7 @@
         "email": "required",
         "student": "unknown"
       },
-      "verified_at": "2026-11-24",
+      "verified_at": "2026-11-25",
       "confidence": "partial",
       "sources": [
         "https://free-llm.com/",
