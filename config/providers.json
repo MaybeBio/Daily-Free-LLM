@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-11-26T02:16:29Z",
+  "updated_at": "2026-11-27T02:16:33Z",
   "note": "唯一事实源。可手动编辑；bootstrap 只补缺，不覆盖已有非空字段（--force 除外）。",
   "providers": [
     {
@@ -15,7 +15,7 @@
       ],
       "region": "global",
       "free_nature": "permanent",
-      "verified_at": "2026-11-26",
+      "verified_at": "2026-11-27",
       "sources": [
         "https://free-llm.com/",
         "https://free-llm.com/catalog.json",
@@ -199,7 +199,7 @@
       ],
       "region": "global",
       "free_nature": "permanent",
-      "verified_at": "2026-11-26",
+      "verified_at": "2026-11-27",
       "sources": [
         "https://aihorde.net",
         "https://free-llm.com/",
@@ -1206,6 +1206,20 @@
           "id": "koboldcpp/L3-8B-Stheno-v3.2-Q5_K_M",
           "name": "koboldcpp/L3-8B-Stheno-v3.2-Q5_K_M",
           "context": 16384,
+          "tools": true,
+          "modalities": [
+            "text"
+          ],
+          "note": "",
+          "status": null,
+          "http_status": null,
+          "latency_ms": null,
+          "checked_at": null
+        },
+        {
+          "id": "koboldcpp/Inkling-2-Mini",
+          "name": "koboldcpp/Inkling-2-Mini",
+          "context": 1536,
           "tools": true,
           "modalities": [
             "text"
@@ -3992,7 +4006,7 @@
         "email": "required",
         "student": "unknown"
       },
-      "verified_at": "2026-11-26",
+      "verified_at": "2026-11-27",
       "confidence": "partial",
       "sources": [
         "https://free-llm.com/",
