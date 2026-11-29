@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-11-28T02:01:57Z",
+  "updated_at": "2026-11-29T00:41:52Z",
   "note": "唯一事实源。可手动编辑；bootstrap 只补缺，不覆盖已有非空字段（--force 除外）。",
   "providers": [
     {
@@ -15,7 +15,7 @@
       ],
       "region": "global",
       "free_nature": "permanent",
-      "verified_at": "2026-11-28",
+      "verified_at": "2026-11-29",
       "sources": [
         "https://free-llm.com/",
         "https://free-llm.com/catalog.json",
@@ -199,7 +199,7 @@
       ],
       "region": "global",
       "free_nature": "permanent",
-      "verified_at": "2026-11-28",
+      "verified_at": "2026-11-29",
       "sources": [
         "https://aihorde.net",
         "https://free-llm.com/",
@@ -1248,6 +1248,20 @@
           "id": "koboldcpp/Qwen3-8B",
           "name": "koboldcpp/Qwen3-8B",
           "context": 8192,
+          "tools": true,
+          "modalities": [
+            "text"
+          ],
+          "note": "",
+          "status": null,
+          "http_status": null,
+          "latency_ms": null,
+          "checked_at": null
+        },
+        {
+          "id": "Qwen/Qwen3.6-35B-A3B",
+          "name": "Qwen/Qwen3.6-35B-A3B",
+          "context": 131072,
           "tools": true,
           "modalities": [
             "text"
@@ -4034,7 +4048,7 @@
         "email": "required",
         "student": "unknown"
       },
-      "verified_at": "2026-11-28",
+      "verified_at": "2026-11-29",
       "confidence": "partial",
       "sources": [
         "https://free-llm.com/",
