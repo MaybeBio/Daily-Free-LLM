@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-11-29T00:41:52Z",
+  "updated_at": "2026-11-30T01:25:37Z",
   "note": "唯一事实源。可手动编辑；bootstrap 只补缺，不覆盖已有非空字段（--force 除外）。",
   "providers": [
     {
@@ -15,7 +15,7 @@
       ],
       "region": "global",
       "free_nature": "permanent",
-      "verified_at": "2026-11-29",
+      "verified_at": "2026-11-30",
       "sources": [
         "https://free-llm.com/",
         "https://free-llm.com/catalog.json",
@@ -199,7 +199,7 @@
       ],
       "region": "global",
       "free_nature": "permanent",
-      "verified_at": "2026-11-29",
+      "verified_at": "2026-11-30",
       "sources": [
         "https://aihorde.net",
         "https://free-llm.com/",
@@ -1262,6 +1262,34 @@
           "id": "Qwen/Qwen3.6-35B-A3B",
           "name": "Qwen/Qwen3.6-35B-A3B",
           "context": 131072,
+          "tools": true,
+          "modalities": [
+            "text"
+          ],
+          "note": "",
+          "status": null,
+          "http_status": null,
+          "latency_ms": null,
+          "checked_at": null
+        },
+        {
+          "id": "koboldcpp/Pantheon-Proto-RP-1.8-30B-A3B",
+          "name": "koboldcpp/Pantheon-Proto-RP-1.8-30B-A3B",
+          "context": 32768,
+          "tools": true,
+          "modalities": [
+            "text"
+          ],
+          "note": "",
+          "status": null,
+          "http_status": null,
+          "latency_ms": null,
+          "checked_at": null
+        },
+        {
+          "id": "koboldcpp/Qwen3-VL-8B-Instruct-Q4_K_S",
+          "name": "koboldcpp/Qwen3-VL-8B-Instruct-Q4_K_S",
+          "context": 16384,
           "tools": true,
           "modalities": [
             "text"
@@ -4048,7 +4076,7 @@
         "email": "required",
         "student": "unknown"
       },
-      "verified_at": "2026-11-29",
+      "verified_at": "2026-11-30",
       "confidence": "partial",
       "sources": [
         "https://free-llm.com/",
