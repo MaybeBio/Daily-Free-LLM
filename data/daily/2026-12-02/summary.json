@@ -1,0 +1,116 @@
+{
+  "date": "2026-12-02",
+  "generated_at": "2026-12-02T15:40:38Z",
+  "registry": {
+    "providers": 175,
+    "models": 742,
+    "gateway_providers": 26,
+    "categories": {
+      "api": 103,
+      "cloud": 48,
+      "agent": 16,
+      "student": 6,
+      "chat": 13,
+      "event": 8,
+      "signin": 8,
+      "gpu": 3,
+      "gray": 3
+    }
+  },
+  "sources": [
+    {
+      "id": "openrouter-models",
+      "name": "OpenRouter 免费模型目录",
+      "ok": true,
+      "items": 13,
+      "baseline": false,
+      "added": 1,
+      "removed": 1
+    },
+    {
+      "id": "pollinations-models",
+      "name": "Pollinations 匿名模型目录",
+      "ok": true,
+      "items": 5,
+      "baseline": false,
+      "added": 0,
+      "removed": 0
+    },
+    {
+      "id": "aihorde-models",
+      "name": "AI Horde 免 key 模型目录",
+      "ok": true,
+      "items": 14,
+      "baseline": false,
+      "added": 5,
+      "removed": 2
+    },
+    {
+      "id": "freellm-net",
+      "name": "freellm.net 免费模型目录",
+      "ok": true,
+      "items": 31,
+      "baseline": false,
+      "added": 1,
+      "removed": 1
+    },
+    {
+      "id": "free-llm-com",
+      "name": "free-llm.com 渠道目录",
+      "ok": false,
+      "error": "内容异常: 0 < 30"
+    },
+    {
+      "id": "free-llm-catalog",
+      "name": "free-llm.com 官方 JSON 目录",
+      "ok": false,
+      "error": "HTTP 403"
+    }
+  ],
+  "changes": [
+    {
+      "at": "2026-12-02T15:40:23Z",
+      "source": "openrouter-models",
+      "name": "OpenRouter 免费模型目录",
+      "added_count": 1,
+      "removed_count": 1,
+      "added": [
+        "scaledown/toolcall:free"
+      ],
+      "removed": [
+        "particle-ai/particle-1:free"
+      ]
+    },
+    {
+      "at": "2026-12-02T15:40:24Z",
+      "source": "aihorde-models",
+      "name": "AI Horde 免 key 模型目录",
+      "added_count": 5,
+      "removed_count": 2,
+      "added": [
+        "Qwen/Qwen3.6-35B-A3B",
+        "koboldcpp/Cydonia-24B-v4zg-Q4_K_M",
+        "koboldcpp/Rocinante-XL-16B-v1",
+        "koboldcpp/gemma-4-E4B-it",
+        "koboldcpp/mini-magnum-12b-v1.1"
+      ],
+      "removed": [
+        "Qwen/Qwen3.8-27B",
+        "koboldcpp/debug-Vesper-26B-A4B-Nocturne.i1-Q4_K_M_hb16"
+      ]
+    },
+    {
+      "at": "2026-12-02T15:40:38Z",
+      "source": "freellm-net",
+      "name": "freellm.net 免费模型目录",
+      "added_count": 1,
+      "removed_count": 1,
+      "added": [
+        "ai21-labs|AI21 Labs||permanent|See provider docs|"
+      ],
+      "removed": [
+        "ai21-labs|AI21 Labs|https://api.ai21.com/studio/v1|permanent|See provider docs|"
+      ]
+    }
+  ]
+}

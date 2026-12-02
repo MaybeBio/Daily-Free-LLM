@@ -1,5 +1,5 @@
 agnes-ai|Agnes AI|https://apihub.agnes-ai.com/v1|permanent|Dynamic (30 RPM)|agnes-2.5-flash,agnes-3.0-flash,agnes-image-2.0-flash,agnes-image-2.1-flash,agnes-image-2.5-flash,agnes-video-2.5-flash
-ai21-labs|AI21 Labs|https://api.ai21.com/studio/v1|permanent|See provider docs|
+ai21-labs|AI21 Labs||permanent|See provider docs|
 aion-labs|Aion Labs|https://api.aionlabs.ai/v1|permanent|15 RPM, 20K TPD|aion-labs/aion-2.0,aion-labs/aion-3.0,aion-labs/aion-3.0-mini,aion-labs/aion-rp-llama-3.1-8b
 alibaba-cloud-model-studio|Alibaba Cloud Model Studio|https://dashscope-intl.aliyuncs.com/compatible-mode/v1|permanent|See provider docs|
 cerebras|Cerebras||permanent|See provider docs|
