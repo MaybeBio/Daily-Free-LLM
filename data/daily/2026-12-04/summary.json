@@ -1,0 +1,108 @@
+{
+  "date": "2026-12-04",
+  "generated_at": "2026-12-03T20:13:34Z",
+  "registry": {
+    "providers": 175,
+    "models": 747,
+    "gateway_providers": 26,
+    "categories": {
+      "api": 103,
+      "cloud": 48,
+      "agent": 16,
+      "student": 6,
+      "chat": 13,
+      "event": 8,
+      "signin": 8,
+      "gpu": 3,
+      "gray": 3
+    }
+  },
+  "sources": [
+    {
+      "id": "openrouter-models",
+      "name": "OpenRouter 免费模型目录",
+      "ok": true,
+      "items": 15,
+      "baseline": false,
+      "added": 3,
+      "removed": 1
+    },
+    {
+      "id": "pollinations-models",
+      "name": "Pollinations 匿名模型目录",
+      "ok": true,
+      "items": 5,
+      "baseline": false,
+      "added": 0,
+      "removed": 0
+    },
+    {
+      "id": "aihorde-models",
+      "name": "AI Horde 免 key 模型目录",
+      "ok": true,
+      "items": 18,
+      "baseline": false,
+      "added": 7,
+      "removed": 3
+    },
+    {
+      "id": "freellm-net",
+      "name": "freellm.net 免费模型目录",
+      "ok": true,
+      "items": 31,
+      "baseline": false,
+      "added": 0,
+      "removed": 0
+    },
+    {
+      "id": "free-llm-com",
+      "name": "free-llm.com 渠道目录",
+      "ok": false,
+      "error": "内容异常: 0 < 30"
+    },
+    {
+      "id": "free-llm-catalog",
+      "name": "free-llm.com 官方 JSON 目录",
+      "ok": false,
+      "error": "HTTP 403"
+    }
+  ],
+  "changes": [
+    {
+      "at": "2026-12-03T20:13:17Z",
+      "source": "openrouter-models",
+      "name": "OpenRouter 免费模型目录",
+      "added_count": 3,
+      "removed_count": 1,
+      "added": [
+        "particle-ai/particle-1:free",
+        "recursive/flint-v1.1:free",
+        "~recursive/flint-latest:free"
+      ],
+      "removed": [
+        "recursive/flint-v1.0:free"
+      ]
+    },
+    {
+      "at": "2026-12-03T20:13:18Z",
+      "source": "aihorde-models",
+      "name": "AI Horde 免 key 模型目录",
+      "added_count": 7,
+      "removed_count": 3,
+      "added": [
+        "koboldcpp/Artemis-31B-v1.2",
+        "koboldcpp/LFM3-1.7B-Q8_0.gguf",
+        "koboldcpp/Qwen3-0.6B",
+        "koboldcpp/Qwen3.5-35B-A3B-heretic-v2",
+        "koboldcpp/Qwen_Qwen3-0.6B-IQ4_XS",
+        "koboldcpp/Skyfall-31B-v4.2",
+        "koboldcpp/qwen2.5-1.5b-instruct-q4_k_m"
+      ],
+      "removed": [
+        "koboldcpp/Pantheon-Proto-RP-1.8-30B-A3B",
+        "koboldcpp/Rocinante-X-12B",
+        "koboldcpp/mini-magnum-12b-v1.1"
+      ]
+    }
+  ]
+}
