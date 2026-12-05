@@ -1,0 +1,101 @@
+{
+  "date": "2026-12-05",
+  "generated_at": "2026-12-05T01:53:09Z",
+  "registry": {
+    "providers": 175,
+    "models": 749,
+    "gateway_providers": 26,
+    "categories": {
+      "api": 103,
+      "cloud": 48,
+      "agent": 16,
+      "student": 6,
+      "chat": 13,
+      "event": 8,
+      "signin": 8,
+      "gpu": 3,
+      "gray": 3
+    }
+  },
+  "sources": [
+    {
+      "id": "openrouter-models",
+      "name": "OpenRouter 免费模型目录",
+      "ok": true,
+      "items": 16,
+      "baseline": false,
+      "added": 1,
+      "removed": 0
+    },
+    {
+      "id": "pollinations-models",
+      "name": "Pollinations 匿名模型目录",
+      "ok": true,
+      "items": 5,
+      "baseline": false,
+      "added": 0,
+      "removed": 0
+    },
+    {
+      "id": "aihorde-models",
+      "name": "AI Horde 免 key 模型目录",
+      "ok": true,
+      "items": 15,
+      "baseline": false,
+      "added": 2,
+      "removed": 5
+    },
+    {
+      "id": "freellm-net",
+      "name": "freellm.net 免费模型目录",
+      "ok": true,
+      "items": 31,
+      "baseline": false,
+      "added": 0,
+      "removed": 0
+    },
+    {
+      "id": "free-llm-com",
+      "name": "free-llm.com 渠道目录",
+      "ok": false,
+      "error": "内容异常: 0 < 30"
+    },
+    {
+      "id": "free-llm-catalog",
+      "name": "free-llm.com 官方 JSON 目录",
+      "ok": false,
+      "error": "HTTP 403"
+    }
+  ],
+  "changes": [
+    {
+      "at": "2026-12-05T01:53:02Z",
+      "source": "openrouter-models",
+      "name": "OpenRouter 免费模型目录",
+      "added_count": 1,
+      "removed_count": 0,
+      "added": [
+        "stealth/tinsel-alpha"
+      ],
+      "removed": []
+    },
+    {
+      "at": "2026-12-05T01:53:03Z",
+      "source": "aihorde-models",
+      "name": "AI Horde 免 key 模型目录",
+      "added_count": 2,
+      "removed_count": 5,
+      "added": [
+        "Qwen/Qwen4-35B-A3B",
+        "koboldcpp/L3-8B-Stheno-v3.2-Q4_K_S"
+      ],
+      "removed": [
+        "Qwen/Qwen3.6-35B-A3B",
+        "koboldcpp/Artemis-31B-v1.2",
+        "koboldcpp/Cydonia-24B-v4zg-Q4_K_M",
+        "koboldcpp/LFM3-1.7B-Q8_0.gguf",
+        "koboldcpp/Rocinante-XL-16B-v1"
+      ]
+    }
+  ]
+}

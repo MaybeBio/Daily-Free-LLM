@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-03T20:13:34Z",
+  "updated_at": "2026-12-05T01:53:08Z",
   "note": "唯一事实源。可手动编辑；bootstrap 只补缺，不覆盖已有非空字段（--force 除外）。",
   "providers": [
     {
@@ -15,7 +15,7 @@
       ],
       "region": "global",
       "free_nature": "permanent",
-      "verified_at": "2026-12-04",
+      "verified_at": "2026-12-05",
       "sources": [
         "https://free-llm.com/",
         "https://free-llm.com/catalog.json",
@@ -199,7 +199,7 @@
       ],
       "region": "global",
       "free_nature": "permanent",
-      "verified_at": "2026-12-04",
+      "verified_at": "2026-12-05",
       "sources": [
         "https://aihorde.net",
         "https://free-llm.com/",
@@ -1363,6 +1363,21 @@
           "tools": true,
           "modalities": [
             "text"
+          ],
+          "note": "",
+          "status": null,
+          "http_status": null,
+          "latency_ms": null,
+          "checked_at": null
+        },
+        {
+          "id": "Qwen/Qwen4-35B-A3B",
+          "name": "Qwen/Qwen4-35B-A3B",
+          "context": 65536,
+          "tools": true,
+          "modalities": [
+            "text",
+            "image"
           ],
           "note": "",
           "status": null,
@@ -4146,7 +4161,7 @@
         "email": "required",
         "student": "unknown"
       },
-      "verified_at": "2026-12-04",
+      "verified_at": "2026-12-05",
       "confidence": "partial",
       "sources": [
         "https://free-llm.com/",
@@ -4591,6 +4606,24 @@
           "tools": true,
           "modalities": [
             "text"
+          ],
+          "note": "OpenRouter 免费模型（prompt/completion 单价均为 0）",
+          "status": null,
+          "http_status": null,
+          "latency_ms": null,
+          "checked_at": null
+        },
+        {
+          "id": "stealth/tinsel-alpha",
+          "name": "Tinsel Alpha",
+          "context": 1048576,
+          "tools": true,
+          "modalities": [
+            "text",
+            "image",
+            "video",
+            "file",
+            "audio"
           ],
           "note": "OpenRouter 免费模型（prompt/completion 单价均为 0）",
           "status": null,

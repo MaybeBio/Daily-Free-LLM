@@ -12,4 +12,5 @@ openrouter/free
 particle-ai/particle-1:free
 recursive/flint-v1.1:free
 scaledown/toolcall:free
+stealth/tinsel-alpha
 ~recursive/flint-latest:free

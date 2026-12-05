@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T20:13:34Z",
+  "generated_at": "2026-12-05T01:53:08Z",
   "note": "aliases 由 bootstrap 生成并随更新刷新；manual 中的同名别名优先。",
   "aliases": {
     "gpt-oss": [
@@ -636,6 +636,10 @@
       {
         "provider": "aihorde",
         "model": "Qwen/Qwen3.8-Flash-Next"
+      },
+      {
+        "provider": "aihorde",
+        "model": "Qwen/Qwen4-35B-A3B"
       },
       {
         "provider": "aihorde",
