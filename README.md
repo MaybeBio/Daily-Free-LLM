@@ -51,3 +51,62 @@ curl http://127.0.0.1:8756/v1/chat/completions \
 
 <sub>由 `report` 自动生成。</sub>
 
+## 其他优质信息源同样推荐参考
+
+### 1. AI资讯源
+
+- AIHOT
+  - https://aihot.news/
+  - https://github.com/KKKKhazix/AIHOT
+  - https://aihot.news/free-tokens
+- 白嫖大模型
+  - https://haha1.cn/ai/
+- 省省吧
+  - https://sheng.ganfan.work/offers?section=ai   
+- V2EX AI 版
+  - https://www.v2ex.com/go/openai
+  - https://www.v2ex.com/go/claude
+- 今日热榜AI模块
+  - https://tophub.today/c/ai
+- 中文AI 三大顶会(+公众号)
+  - 新智元: https://aiera.com.cn/
+  - 机器之心: https://www.jiqizhixin.com/
+  - 量子位: https://www.qbitai.com/
+- readhub AI
+  - https://readhub.cn/news/ai
+
+### 2. 技术/极客资讯源
+
+- Linux D站: AI 工具与提示词、羊毛福利、开源分享、技术问答
+  - https://linux.do/
+- Hacker News: 前沿科技、开源项目、硅谷创业、深度技术博客
+  - https://news.ycombinator.com/
+- V2EX: 创意工作者与程序员聚集地
+  - https://www.v2ex.com/
+- Lobsters: 计算机科学与软件工程的技术链接聚合与讨论社区
+  - https://lobste.rs/
+- Hugging Face: AI 模型、数据集、开源社区
+  - https://huggingface.co/
+- Slashdot: 简短的技术新闻摘要与链接，涵盖开源软件、编程、科学、安全与互联网文化等领域
+  - https://slashdot.org/
+- NodeSeek: VPS 测评、主机促销、网络线路（CN2/BGP）、域名交易
+  - https://www.nodeseek.com/
+- HostLoc: 全球主机交流论坛，偏重 VPS 与站长圈
+  - https://www.hostloc.net/
+- 机器之心
+  - https://www.jiqizhixin.com/
+- 量子位
+  - https://www.qbitai.com/
+- 新智元
+  - https://aiera.com.cn/
+- Reddit: AI、开源、编程、科技、创业等主题的社区
+  - https://www.reddit.com/
+  - Reddit AI板块, 各种论坛
+- Stack Overflow: 编程问答社区，涵盖各种编程语言、框架和技术
+  - https://stackoverflow.com/
+- GitHub Trending: GitHub 上的热门开源项目和趋势
+  - https://github.com/trending
+- 数字居民论坛: 专注于跨境数字生活、海外金融工具与通信资源的中文小众交流社区
+  - https://shuzijumin.com/
+- Daily.dev: 基于个人技术栈的个性化开发者资讯
+  - https://daily.dev/
