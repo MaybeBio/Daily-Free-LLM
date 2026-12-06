@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-05T01:53:08Z",
+  "updated_at": "2026-12-06T01:00:00Z",
   "note": "唯一事实源。可手动编辑；bootstrap 只补缺，不覆盖已有非空字段（--force 除外）。",
   "providers": [
     {
@@ -15,7 +15,7 @@
       ],
       "region": "global",
       "free_nature": "permanent",
-      "verified_at": "2026-12-05",
+      "verified_at": "2026-12-06",
       "sources": [
         "https://free-llm.com/",
         "https://free-llm.com/catalog.json",
@@ -199,7 +199,7 @@
       ],
       "region": "global",
       "free_nature": "permanent",
-      "verified_at": "2026-12-05",
+      "verified_at": "2026-12-06",
       "sources": [
         "https://aihorde.net",
         "https://free-llm.com/",
@@ -1376,8 +1376,36 @@
           "context": 65536,
           "tools": true,
           "modalities": [
-            "text",
-            "image"
+            "image",
+            "text"
+          ],
+          "note": "",
+          "status": null,
+          "http_status": null,
+          "latency_ms": null,
+          "checked_at": null
+        },
+        {
+          "id": "koboldcpp/Cydonia-24B-v4zg-Q3_K_M",
+          "name": "koboldcpp/Cydonia-24B-v4zg-Q3_K_M",
+          "context": 30720,
+          "tools": true,
+          "modalities": [
+            "text"
+          ],
+          "note": "",
+          "status": null,
+          "http_status": null,
+          "latency_ms": null,
+          "checked_at": null
+        },
+        {
+          "id": "koboldcpp/debug-Qwen4-35B-A3B",
+          "name": "koboldcpp/debug-Qwen4-35B-A3B",
+          "context": 32768,
+          "tools": true,
+          "modalities": [
+            "text"
           ],
           "note": "",
           "status": null,
@@ -4161,7 +4189,7 @@
         "email": "required",
         "student": "unknown"
       },
-      "verified_at": "2026-12-05",
+      "verified_at": "2026-12-06",
       "confidence": "partial",
       "sources": [
         "https://free-llm.com/",
@@ -4619,11 +4647,11 @@
           "context": 1048576,
           "tools": true,
           "modalities": [
-            "text",
-            "image",
-            "video",
+            "audio",
             "file",
-            "audio"
+            "image",
+            "text",
+            "video"
           ],
           "note": "OpenRouter 免费模型（prompt/completion 单价均为 0）",
           "status": null,
