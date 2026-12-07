@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-06T01:00:00Z",
+  "updated_at": "2026-12-07T01:16:07Z",
   "note": "唯一事实源。可手动编辑；bootstrap 只补缺，不覆盖已有非空字段（--force 除外）。",
   "providers": [
     {
@@ -15,7 +15,7 @@
       ],
       "region": "global",
       "free_nature": "permanent",
-      "verified_at": "2026-12-06",
+      "verified_at": "2026-12-07",
       "sources": [
         "https://free-llm.com/",
         "https://free-llm.com/catalog.json",
@@ -199,7 +199,7 @@
       ],
       "region": "global",
       "free_nature": "permanent",
-      "verified_at": "2026-12-06",
+      "verified_at": "2026-12-07",
       "sources": [
         "https://aihorde.net",
         "https://free-llm.com/",
@@ -1403,6 +1403,20 @@
           "id": "koboldcpp/debug-Qwen4-35B-A3B",
           "name": "koboldcpp/debug-Qwen4-35B-A3B",
           "context": 32768,
+          "tools": true,
+          "modalities": [
+            "text"
+          ],
+          "note": "",
+          "status": null,
+          "http_status": null,
+          "latency_ms": null,
+          "checked_at": null
+        },
+        {
+          "id": "koboldcpp/Inkling-2-Mini-GSQ-RCO-IQ3_S",
+          "name": "koboldcpp/Inkling-2-Mini-GSQ-RCO-IQ3_S",
+          "context": 16378,
           "tools": true,
           "modalities": [
             "text"
@@ -4189,7 +4203,7 @@
         "email": "required",
         "student": "unknown"
       },
-      "verified_at": "2026-12-06",
+      "verified_at": "2026-12-07",
       "confidence": "partial",
       "sources": [
         "https://free-llm.com/",
@@ -13694,7 +13708,7 @@
       ],
       "region": "global",
       "access": {
-        "phone": "unknown",
+        "phone": "not_required",
         "realname": "unknown",
         "card": "unknown",
         "email": "unknown",
@@ -13839,7 +13853,7 @@
         {
           "id": "big-pickle",
           "name": "big-pickle",
-          "context": null,
+          "context": 200000,
           "tools": null,
           "modalities": [
             "text"

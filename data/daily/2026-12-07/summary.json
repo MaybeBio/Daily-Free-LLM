@@ -1,0 +1,107 @@
+{
+  "date": "2026-12-07",
+  "generated_at": "2026-12-07T01:16:07Z",
+  "registry": {
+    "providers": 175,
+    "models": 752,
+    "gateway_providers": 26,
+    "categories": {
+      "api": 103,
+      "cloud": 48,
+      "agent": 16,
+      "student": 6,
+      "chat": 13,
+      "event": 8,
+      "signin": 8,
+      "gpu": 3,
+      "gray": 3
+    }
+  },
+  "sources": [
+    {
+      "id": "openrouter-models",
+      "name": "OpenRouter 免费模型目录",
+      "ok": true,
+      "items": 16,
+      "baseline": false,
+      "added": 0,
+      "removed": 0
+    },
+    {
+      "id": "pollinations-models",
+      "name": "Pollinations 匿名模型目录",
+      "ok": true,
+      "items": 5,
+      "baseline": false,
+      "added": 0,
+      "removed": 0
+    },
+    {
+      "id": "aihorde-models",
+      "name": "AI Horde 免 key 模型目录",
+      "ok": true,
+      "items": 17,
+      "baseline": false,
+      "added": 3,
+      "removed": 6
+    },
+    {
+      "id": "freellm-net",
+      "name": "freellm.net 免费模型目录",
+      "ok": true,
+      "items": 31,
+      "baseline": false,
+      "added": 2,
+      "removed": 2
+    },
+    {
+      "id": "free-llm-com",
+      "name": "free-llm.com 渠道目录",
+      "ok": false,
+      "error": "内容异常: 0 < 30"
+    },
+    {
+      "id": "free-llm-catalog",
+      "name": "free-llm.com 官方 JSON 目录",
+      "ok": false,
+      "error": "HTTP 403"
+    }
+  ],
+  "changes": [
+    {
+      "at": "2026-12-07T01:16:01Z",
+      "source": "aihorde-models",
+      "name": "AI Horde 免 key 模型目录",
+      "added_count": 3,
+      "removed_count": 6,
+      "added": [
+        "Qwen/Qwen3.8-Flash-Next",
+        "koboldcpp/Inkling-2-Mini-GSQ-RCO-IQ3_S",
+        "koboldcpp/Rocinante-X-12B-v1"
+      ],
+      "removed": [
+        "koboldcpp/Cydonia-24B-v4zg-Q3_K_M",
+        "koboldcpp/Cydonia-24B-v4zg-Q4_K_M",
+        "koboldcpp/Gemma-4-E4B-Uncensored-HauhauCS-Aggressive-Q2_K_P",
+        "koboldcpp/Qwen3-1.7B",
+        "koboldcpp/debug-Qwen4-35B-A3B",
+        "koboldcpp/debug-Vesper-26B-A4B-Nocturne.i1-Q4_K_M_hb16"
+      ]
+    },
+    {
+      "at": "2026-12-07T01:16:07Z",
+      "source": "freellm-net",
+      "name": "freellm.net 免费模型目录",
+      "added_count": 2,
+      "removed_count": 2,
+      "added": [
+        "chutes-ai|Chutes.ai|https://llm.chutes.ai/v1|permanent|Community-powered, no hard cap|DeepSeek-R1",
+        "opencode|OpenCode Zen|https://opencode.ai/zen/v1|permanent|See provider docs|GLM-5,GLM-5.1,GLM-5.2,big-pickle,space-bunny-free"
+      ],
+      "removed": [
+        "chutes-ai|Chutes.ai|https://api.chutes.ai/v1|permanent|Community-powered, no hard cap|DeepSeek-R1",
+        "opencode|OpenCode Zen|https://opencode.ai/zen/v1|permanent|See provider docs|GLM-5,GLM-5.1,GLM-5.2,GLM-5.3,GLM-5.3-Flash,MiniMax-M2.5,MiniMax-M2.7,MiniMax-M3,big-pickle,space-bunny-free"
+      ]
+    }
+  ]
+}
