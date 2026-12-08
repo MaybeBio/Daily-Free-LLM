@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T01:16:07Z",
+  "generated_at": "2026-12-08T06:28:37Z",
   "note": "aliases 由 bootstrap 生成并随更新刷新；manual 中的同名别名优先。",
   "aliases": {
     "gpt-oss": [
@@ -530,6 +530,10 @@
       {
         "provider": "aihorde",
         "model": "koboldcpp/Gemma-4-E4B-it-Ultra-Uncensored-Heretic"
+      },
+      {
+        "provider": "aihorde",
+        "model": "koboldcpp/debug-Gemma-4-E2B-it-ARA-Abliterated.i1"
       },
       {
         "provider": "aihorde",

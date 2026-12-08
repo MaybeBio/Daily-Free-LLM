@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-07T01:16:07Z",
+  "updated_at": "2026-12-08T06:28:37Z",
   "note": "唯一事实源。可手动编辑；bootstrap 只补缺，不覆盖已有非空字段（--force 除外）。",
   "providers": [
     {
@@ -15,7 +15,7 @@
       ],
       "region": "global",
       "free_nature": "permanent",
-      "verified_at": "2026-12-07",
+      "verified_at": "2026-12-08",
       "sources": [
         "https://free-llm.com/",
         "https://free-llm.com/catalog.json",
@@ -199,7 +199,7 @@
       ],
       "region": "global",
       "free_nature": "permanent",
-      "verified_at": "2026-12-07",
+      "verified_at": "2026-12-08",
       "sources": [
         "https://aihorde.net",
         "https://free-llm.com/",
@@ -545,6 +545,7 @@
           "context": 65000,
           "tools": true,
           "modalities": [
+            "image",
             "text"
           ],
           "note": "",
@@ -1420,6 +1421,35 @@
           "tools": true,
           "modalities": [
             "text"
+          ],
+          "note": "",
+          "status": null,
+          "http_status": null,
+          "latency_ms": null,
+          "checked_at": null
+        },
+        {
+          "id": "koboldcpp/hamzah0asadullah/Schauspieler-1B",
+          "name": "koboldcpp/hamzah0asadullah/Schauspieler-1B",
+          "context": 10240,
+          "tools": true,
+          "modalities": [
+            "text"
+          ],
+          "note": "",
+          "status": null,
+          "http_status": null,
+          "latency_ms": null,
+          "checked_at": null
+        },
+        {
+          "id": "koboldcpp/debug-Gemma-4-E2B-it-ARA-Abliterated.i1",
+          "name": "koboldcpp/debug-Gemma-4-E2B-it-ARA-Abliterated.i1",
+          "context": 16384,
+          "tools": true,
+          "modalities": [
+            "text",
+            "image"
           ],
           "note": "",
           "status": null,
@@ -4203,7 +4233,7 @@
         "email": "required",
         "student": "unknown"
       },
-      "verified_at": "2026-12-07",
+      "verified_at": "2026-12-08",
       "confidence": "partial",
       "sources": [
         "https://free-llm.com/",
