@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-08T06:28:37Z",
+  "updated_at": "2026-12-09T04:09:09Z",
   "note": "唯一事实源。可手动编辑；bootstrap 只补缺，不覆盖已有非空字段（--force 除外）。",
   "providers": [
     {
@@ -15,7 +15,7 @@
       ],
       "region": "global",
       "free_nature": "permanent",
-      "verified_at": "2026-12-08",
+      "verified_at": "2026-12-09",
       "sources": [
         "https://free-llm.com/",
         "https://free-llm.com/catalog.json",
@@ -199,7 +199,7 @@
       ],
       "region": "global",
       "free_nature": "permanent",
-      "verified_at": "2026-12-08",
+      "verified_at": "2026-12-09",
       "sources": [
         "https://aihorde.net",
         "https://free-llm.com/",
@@ -1446,6 +1446,36 @@
           "id": "koboldcpp/debug-Gemma-4-E2B-it-ARA-Abliterated.i1",
           "name": "koboldcpp/debug-Gemma-4-E2B-it-ARA-Abliterated.i1",
           "context": 16384,
+          "tools": true,
+          "modalities": [
+            "image",
+            "text"
+          ],
+          "note": "",
+          "status": null,
+          "http_status": null,
+          "latency_ms": null,
+          "checked_at": null
+        },
+        {
+          "id": "koboldcpp/google/gemma-4-12b-it",
+          "name": "koboldcpp/google/gemma-4-12b-it",
+          "context": 32768,
+          "tools": true,
+          "modalities": [
+            "text",
+            "image"
+          ],
+          "note": "",
+          "status": null,
+          "http_status": null,
+          "latency_ms": null,
+          "checked_at": null
+        },
+        {
+          "id": "koboldcpp/Qwen4-35B-A3B",
+          "name": "koboldcpp/Qwen4-35B-A3B",
+          "context": 170000,
           "tools": true,
           "modalities": [
             "text",
@@ -4233,7 +4263,7 @@
         "email": "required",
         "student": "unknown"
       },
-      "verified_at": "2026-12-08",
+      "verified_at": "2026-12-09",
       "confidence": "partial",
       "sources": [
         "https://free-llm.com/",
@@ -4696,6 +4726,24 @@
             "image",
             "text",
             "video"
+          ],
+          "note": "OpenRouter 免费模型（prompt/completion 单价均为 0）",
+          "status": null,
+          "http_status": null,
+          "latency_ms": null,
+          "checked_at": null
+        },
+        {
+          "id": "meta/muse-ember-1.1:free",
+          "name": "Meta: Muse Ember 1.1 (free)",
+          "context": 1048576,
+          "tools": true,
+          "modalities": [
+            "text",
+            "image",
+            "video",
+            "file",
+            "audio"
           ],
           "note": "OpenRouter 免费模型（prompt/completion 单价均为 0）",
           "status": null,

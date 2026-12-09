@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T06:28:37Z",
+  "generated_at": "2026-12-09T04:09:09Z",
   "note": "aliases 由 bootstrap 生成并随更新刷新；manual 中的同名别名优先。",
   "aliases": {
     "gpt-oss": [
@@ -560,6 +560,10 @@
         "model": "koboldcpp/gemma-4-E4B-it-Q4_K_M"
       },
       {
+        "provider": "aihorde",
+        "model": "koboldcpp/google/gemma-4-12b-it"
+      },
+      {
         "provider": "cloudflare",
         "model": "@cf/aisingapore/gemma-sea-lion-v4-27b-it"
       },
@@ -696,6 +700,10 @@
       {
         "provider": "aihorde",
         "model": "koboldcpp/Qwen3.5-4B-Uncensored-HauhauCS-Aggressive"
+      },
+      {
+        "provider": "aihorde",
+        "model": "koboldcpp/Qwen4-35B-A3B"
       },
       {
         "provider": "aihorde",
