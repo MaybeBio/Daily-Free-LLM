@@ -1,0 +1,107 @@
+{
+  "date": "2026-12-10",
+  "generated_at": "2026-12-10T08:21:11Z",
+  "registry": {
+    "providers": 175,
+    "models": 762,
+    "gateway_providers": 26,
+    "categories": {
+      "api": 103,
+      "cloud": 48,
+      "agent": 16,
+      "student": 6,
+      "chat": 13,
+      "event": 8,
+      "signin": 8,
+      "gpu": 3,
+      "gray": 3
+    }
+  },
+  "sources": [
+    {
+      "id": "openrouter-models",
+      "name": "OpenRouter 免费模型目录",
+      "ok": true,
+      "items": 14,
+      "baseline": false,
+      "added": 0,
+      "removed": 1
+    },
+    {
+      "id": "pollinations-models",
+      "name": "Pollinations 匿名模型目录",
+      "ok": true,
+      "items": 5,
+      "baseline": false,
+      "added": 0,
+      "removed": 0
+    },
+    {
+      "id": "aihorde-models",
+      "name": "AI Horde 免 key 模型目录",
+      "ok": true,
+      "items": 24,
+      "baseline": false,
+      "added": 9,
+      "removed": 4
+    },
+    {
+      "id": "freellm-net",
+      "name": "freellm.net 免费模型目录",
+      "ok": true,
+      "items": 31,
+      "baseline": false,
+      "added": 0,
+      "removed": 0
+    },
+    {
+      "id": "free-llm-com",
+      "name": "free-llm.com 渠道目录",
+      "ok": false,
+      "error": "内容异常: 0 < 30"
+    },
+    {
+      "id": "free-llm-catalog",
+      "name": "free-llm.com 官方 JSON 目录",
+      "ok": false,
+      "error": "HTTP 403"
+    }
+  ],
+  "changes": [
+    {
+      "at": "2026-12-10T08:21:03Z",
+      "source": "openrouter-models",
+      "name": "OpenRouter 免费模型目录",
+      "added_count": 0,
+      "removed_count": 1,
+      "added": [],
+      "removed": [
+        "particle-ai/particle-1:free"
+      ]
+    },
+    {
+      "at": "2026-12-10T08:21:07Z",
+      "source": "aihorde-models",
+      "name": "AI Horde 免 key 模型目录",
+      "added_count": 9,
+      "removed_count": 4,
+      "added": [
+        "koboldcpp/L3-8B-Lunaris-v1.i1-Q4_K_M",
+        "koboldcpp/LFM3-1.7B-Q8_0.gguf",
+        "koboldcpp/Llama-3.2-1B-Instruct",
+        "koboldcpp/Llama-3.2-3B",
+        "koboldcpp/Magidonia-24B-heretic-",
+        "koboldcpp/ScarletKc-3.0-Flash-Q8_0-00001-of-00002",
+        "koboldcpp/debug-LFM3-1.7B-Q8_0",
+        "koboldcpp/debug-Vesper-26B-A4B-Nocturne.i1-Q4_K_M_hb16",
+        "koboldcpp/gemma-4-12B-it"
+      ],
+      "removed": [
+        "Qwen/Qwen3.8-Flash-Next",
+        "koboldcpp/Qwen4-35B-A3B",
+        "koboldcpp/Rocinante-X-12B-v1",
+        "koboldcpp/google/gemma-4-12b-it"
+      ]
+    }
+  ]
+}

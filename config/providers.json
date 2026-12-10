@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-09T04:09:09Z",
+  "updated_at": "2026-12-10T08:21:11Z",
   "note": "唯一事实源。可手动编辑；bootstrap 只补缺，不覆盖已有非空字段（--force 除外）。",
   "providers": [
     {
@@ -15,7 +15,7 @@
       ],
       "region": "global",
       "free_nature": "permanent",
-      "verified_at": "2026-12-09",
+      "verified_at": "2026-12-10",
       "sources": [
         "https://free-llm.com/",
         "https://free-llm.com/catalog.json",
@@ -199,7 +199,7 @@
       ],
       "region": "global",
       "free_nature": "permanent",
-      "verified_at": "2026-12-09",
+      "verified_at": "2026-12-10",
       "sources": [
         "https://aihorde.net",
         "https://free-llm.com/",
@@ -1476,6 +1476,78 @@
           "id": "koboldcpp/Qwen4-35B-A3B",
           "name": "koboldcpp/Qwen4-35B-A3B",
           "context": 170000,
+          "tools": true,
+          "modalities": [
+            "text",
+            "image"
+          ],
+          "note": "",
+          "status": null,
+          "http_status": null,
+          "latency_ms": null,
+          "checked_at": null
+        },
+        {
+          "id": "koboldcpp/debug-LFM3-1.7B-Q8_0",
+          "name": "koboldcpp/debug-LFM3-1.7B-Q8_0",
+          "context": 16384,
+          "tools": true,
+          "modalities": [
+            "text"
+          ],
+          "note": "",
+          "status": null,
+          "http_status": null,
+          "latency_ms": null,
+          "checked_at": null
+        },
+        {
+          "id": "koboldcpp/gemma-4-12B-it",
+          "name": "koboldcpp/gemma-4-12B-it",
+          "context": 32768,
+          "tools": true,
+          "modalities": [
+            "text",
+            "image"
+          ],
+          "note": "",
+          "status": null,
+          "http_status": null,
+          "latency_ms": null,
+          "checked_at": null
+        },
+        {
+          "id": "koboldcpp/L3-8B-Lunaris-v1.i1-Q4_K_M",
+          "name": "koboldcpp/L3-8B-Lunaris-v1.i1-Q4_K_M",
+          "context": 4096,
+          "tools": true,
+          "modalities": [
+            "text"
+          ],
+          "note": "",
+          "status": null,
+          "http_status": null,
+          "latency_ms": null,
+          "checked_at": null
+        },
+        {
+          "id": "koboldcpp/Magidonia-24B-heretic-",
+          "name": "koboldcpp/Magidonia-24B-heretic-",
+          "context": 65536,
+          "tools": true,
+          "modalities": [
+            "text"
+          ],
+          "note": "",
+          "status": null,
+          "http_status": null,
+          "latency_ms": null,
+          "checked_at": null
+        },
+        {
+          "id": "koboldcpp/ScarletKc-3.0-Flash-Q8_0-00001-of-00002",
+          "name": "koboldcpp/ScarletKc-3.0-Flash-Q8_0-00001-of-00002",
+          "context": 65536,
           "tools": true,
           "modalities": [
             "text",
@@ -4263,7 +4335,7 @@
         "email": "required",
         "student": "unknown"
       },
-      "verified_at": "2026-12-09",
+      "verified_at": "2026-12-10",
       "confidence": "partial",
       "sources": [
         "https://free-llm.com/",
@@ -4739,11 +4811,11 @@
           "context": 1048576,
           "tools": true,
           "modalities": [
-            "text",
-            "image",
-            "video",
+            "audio",
             "file",
-            "audio"
+            "image",
+            "text",
+            "video"
           ],
           "note": "OpenRouter 免费模型（prompt/completion 单价均为 0）",
           "status": null,
