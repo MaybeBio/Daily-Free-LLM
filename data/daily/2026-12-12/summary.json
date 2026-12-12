@@ -1,0 +1,92 @@
+{
+  "date": "2026-12-12",
+  "generated_at": "2026-12-12T10:10:14Z",
+  "registry": {
+    "providers": 175,
+    "models": 765,
+    "gateway_providers": 26,
+    "categories": {
+      "api": 103,
+      "cloud": 48,
+      "agent": 16,
+      "student": 6,
+      "chat": 13,
+      "event": 8,
+      "signin": 8,
+      "gpu": 3,
+      "gray": 3
+    }
+  },
+  "sources": [
+    {
+      "id": "openrouter-models",
+      "name": "OpenRouter 免费模型目录",
+      "ok": true,
+      "items": 14,
+      "baseline": false,
+      "added": 0,
+      "removed": 0
+    },
+    {
+      "id": "pollinations-models",
+      "name": "Pollinations 匿名模型目录",
+      "ok": true,
+      "items": 5,
+      "baseline": false,
+      "added": 0,
+      "removed": 0
+    },
+    {
+      "id": "aihorde-models",
+      "name": "AI Horde 免 key 模型目录",
+      "ok": true,
+      "items": 20,
+      "baseline": false,
+      "added": 3,
+      "removed": 6
+    },
+    {
+      "id": "freellm-net",
+      "name": "freellm.net 免费模型目录",
+      "ok": true,
+      "items": 31,
+      "baseline": false,
+      "added": 0,
+      "removed": 0
+    },
+    {
+      "id": "free-llm-com",
+      "name": "free-llm.com 渠道目录",
+      "ok": false,
+      "error": "内容异常: 0 < 30"
+    },
+    {
+      "id": "free-llm-catalog",
+      "name": "free-llm.com 官方 JSON 目录",
+      "ok": false,
+      "error": "HTTP 403"
+    }
+  ],
+  "changes": [
+    {
+      "at": "2026-12-12T10:10:09Z",
+      "source": "aihorde-models",
+      "name": "AI Horde 免 key 模型目录",
+      "added_count": 3,
+      "removed_count": 6,
+      "added": [
+        "koboldcpp/Cydonia-24B-v4zg-Q4_K_M",
+        "koboldcpp/L3-Super-Nova-RP-8B",
+        "koboldcpp/Llama-3-Lumimaid-8B-v0.1"
+      ],
+      "removed": [
+        "koboldcpp/Cydonia-24B-v4.3-heretic-Q4_K_M",
+        "koboldcpp/Gemma-4-E4B-Uncensored-HauhauCS-Aggressive-Q2_K_P",
+        "koboldcpp/L3-8B-Stheno-v3.2",
+        "koboldcpp/L3-8B-Stheno-v3.2-Q4_K_S",
+        "koboldcpp/debug-Gemma-4-E2B-it-ARA-Abliterated.i1",
+        "koboldcpp/debug-LFM3-1.7B-Q8_0"
+      ]
+    }
+  ]
+}

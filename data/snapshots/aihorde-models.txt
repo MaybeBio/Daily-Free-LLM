@@ -2,13 +2,12 @@ Nanbeige/Nanbeige4.3-3B
 Qwen/Qwen3.8-Flash-Next
 Qwen/Qwen4-35B-A3B
 koboldcpp/Apertus-v1.5-8B
-koboldcpp/Cydonia-24B-v4.3-heretic-Q4_K_M
+koboldcpp/Cydonia-24B-v4zg-Q4_K_M
 koboldcpp/G4-MeroMero-26B-A4B-it-uncensored-heretic
-koboldcpp/Gemma-4-E4B-Uncensored-HauhauCS-Aggressive-Q2_K_P
 koboldcpp/Gemma-4-E4B-it-Ultra-Uncensored-Heretic
 koboldcpp/L3-8B-Lunaris-v1.i1-Q4_K_M
-koboldcpp/L3-8B-Stheno-v3.2
-koboldcpp/L3-8B-Stheno-v3.2-Q4_K_S
+koboldcpp/L3-Super-Nova-RP-8B
+koboldcpp/Llama-3-Lumimaid-8B-v0.1
 koboldcpp/Llama-3.2-1B-Instruct
 koboldcpp/Llama-3.2-3B-Instruct
 koboldcpp/Qwen2.5-1.5B-Instruct
@@ -16,8 +15,6 @@ koboldcpp/Qwen3-0.6B
 koboldcpp/Qwen3.5-35B-A3B-heretic-v2
 koboldcpp/Qwen4-35B-A3B
 koboldcpp/Qwen_Qwen3-0.6B-IQ4_XS
-koboldcpp/debug-Gemma-4-E2B-it-ARA-Abliterated.i1
-koboldcpp/debug-LFM3-1.7B-Q8_0
 koboldcpp/debug-Vesper-26B-A4B-Nocturne.i1-Q4_K_M_hb16
 koboldcpp/gemma-4-E4B-it
 koboldcpp/hamzah0asadullah/Schauspieler-1B
