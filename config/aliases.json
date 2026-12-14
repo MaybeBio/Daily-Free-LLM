@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T07:59:36Z",
+  "generated_at": "2026-12-14T08:38:09Z",
   "note": "aliases 由 bootstrap 生成并随更新刷新；manual 中的同名别名优先。",
   "aliases": {
     "gpt-oss": [
@@ -675,6 +675,10 @@
       },
       {
         "provider": "aihorde",
+        "model": "koboldcpp/Qwen2.5-3B-Instruct"
+      },
+      {
+        "provider": "aihorde",
         "model": "koboldcpp/Qwen3-0.6B"
       },
       {
@@ -1096,6 +1100,10 @@
       {
         "provider": "gemini",
         "model": "gemini-3.8-flash"
+      },
+      {
+        "provider": "gemini",
+        "model": "gemini-4-hydrogen"
       }
     ]
   }

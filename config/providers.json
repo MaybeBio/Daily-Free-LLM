@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-13T07:59:36Z",
+  "updated_at": "2026-12-14T08:38:09Z",
   "note": "唯一事实源。可手动编辑；bootstrap 只补缺，不覆盖已有非空字段（--force 除外）。",
   "providers": [
     {
@@ -15,7 +15,7 @@
       ],
       "region": "global",
       "free_nature": "permanent",
-      "verified_at": "2026-12-13",
+      "verified_at": "2026-12-14",
       "sources": [
         "https://free-llm.com/",
         "https://free-llm.com/catalog.json",
@@ -199,7 +199,7 @@
       ],
       "region": "global",
       "free_nature": "permanent",
-      "verified_at": "2026-12-13",
+      "verified_at": "2026-12-14",
       "sources": [
         "https://aihorde.net",
         "https://free-llm.com/",
@@ -1508,8 +1508,8 @@
           "context": 32768,
           "tools": true,
           "modalities": [
-            "text",
-            "image"
+            "image",
+            "text"
           ],
           "note": "",
           "status": null,
@@ -1592,6 +1592,20 @@
           "id": "Nanbeige/Nanbeige4.3-3B",
           "name": "Nanbeige/Nanbeige4.3-3B",
           "context": 8192,
+          "tools": true,
+          "modalities": [
+            "text"
+          ],
+          "note": "",
+          "status": null,
+          "http_status": null,
+          "latency_ms": null,
+          "checked_at": null
+        },
+        {
+          "id": "koboldcpp/Qwen2.5-3B-Instruct",
+          "name": "koboldcpp/Qwen2.5-3B-Instruct",
+          "context": 4096,
           "tools": true,
           "modalities": [
             "text"
@@ -3500,7 +3514,7 @@
         "tpd": null
       },
       "access": {
-        "phone": "unknown",
+        "phone": "required",
         "realname": "required",
         "card": "unknown",
         "email": "unknown",
@@ -3514,7 +3528,8 @@
         "https://docs.volcengine.com/docs/ark/free-tokens-only-mode",
         "https://docs.volcengine.com/docs/ark/model-deprecation-notice",
         "https://docs.volcengine.com/docs/ark/model-list",
-        "https://docs.volcengine.com/docs/ark/model-pricing"
+        "https://docs.volcengine.com/docs/ark/model-pricing",
+        "https://free-llm.com/catalog.json"
       ],
       "notes": "中国大陆开发者用一个 +86 手机号短信注册火山引擎账号，创建 API Key，注册即得免费推理额度，个人实名认证可用大陆身份证扫脸（或银联卡），拿可用 key 不需要绑任何银行卡、不需要外币卡、不需要境外 IP；反倒是没有大陆手机号/身份证的人走不通（海外手机号官方明确不支持）。",
       "policy": {
@@ -3616,7 +3631,7 @@
         {
           "id": "doubao-seed-2-1-turbo-260628",
           "name": "doubao-seed-2-1-turbo-260628",
-          "context": null,
+          "context": 256000,
           "tools": null,
           "modalities": [
             "text"
@@ -3630,7 +3645,7 @@
         {
           "id": "doubao-seed-2-1-pro-260915",
           "name": "doubao-seed-2-1-pro-260915",
-          "context": null,
+          "context": 1024000,
           "tools": null,
           "modalities": [
             "text"
@@ -3682,10 +3697,25 @@
           "http_status": null,
           "latency_ms": null,
           "checked_at": null
+        },
+        {
+          "id": "doubao-seed-evolving",
+          "name": "Doubao Seed Evolving",
+          "context": 1024000,
+          "tools": null,
+          "modalities": [
+            "text"
+          ],
+          "note": "",
+          "status": null,
+          "http_status": null,
+          "latency_ms": null,
+          "checked_at": null
         }
       ],
       "keyless": false,
-      "headers": {}
+      "headers": {},
+      "limits_text": "Up to 500 RPM and 1M TPM for the listed models (not guaranteed)；See provider"
     },
     {
       "id": "spark",
@@ -4244,6 +4274,7 @@
       "verified_at": "2026-09-30",
       "confidence": "verified",
       "sources": [
+        "https://free-llm.com/catalog.json",
         "https://platform.baichuan-ai.com/api/gitlab/file",
         "https://platform.baichuan-ai.com/api/gitlab/yaml",
         "https://platform.baichuan-ai.com/docs-v2/api",
@@ -4337,7 +4368,7 @@
         {
           "id": "Baichuan-M3-Plus",
           "name": "Baichuan-M3-Plus",
-          "context": null,
+          "context": 32000,
           "tools": null,
           "modalities": [
             "text"
@@ -4347,10 +4378,67 @@
           "http_status": null,
           "latency_ms": null,
           "checked_at": null
+        },
+        {
+          "id": "Baichuan-M3",
+          "name": "Baichuan-M3",
+          "context": 32000,
+          "tools": null,
+          "modalities": [
+            "text"
+          ],
+          "note": "",
+          "status": null,
+          "http_status": null,
+          "latency_ms": null,
+          "checked_at": null
+        },
+        {
+          "id": "Baichuan4-Air",
+          "name": "Baichuan4-Air",
+          "context": 32000,
+          "tools": null,
+          "modalities": [
+            "text"
+          ],
+          "note": "",
+          "status": null,
+          "http_status": null,
+          "latency_ms": null,
+          "checked_at": null
+        },
+        {
+          "id": "Baichuan4",
+          "name": "Baichuan4",
+          "context": 32000,
+          "tools": null,
+          "modalities": [
+            "text"
+          ],
+          "note": "",
+          "status": null,
+          "http_status": null,
+          "latency_ms": null,
+          "checked_at": null
+        },
+        {
+          "id": "Baichuan3-Turbo-128k",
+          "name": "Baichuan3-Turbo-128k",
+          "context": 128000,
+          "tools": null,
+          "modalities": [
+            "text"
+          ],
+          "note": "",
+          "status": null,
+          "http_status": null,
+          "latency_ms": null,
+          "checked_at": null
         }
       ],
       "keyless": false,
-      "headers": {}
+      "headers": {},
+      "limits_text": "See provider；See provider"
     },
     {
       "id": "openrouter",
@@ -4378,7 +4466,7 @@
         "email": "required",
         "student": "unknown"
       },
-      "verified_at": "2026-12-13",
+      "verified_at": "2026-12-14",
       "confidence": "partial",
       "sources": [
         "https://free-llm.com/",
@@ -5458,6 +5546,20 @@
           "id": "gemini-2.5-pro",
           "name": "Gemini 2.5 Pro",
           "context": 1000000,
+          "tools": null,
+          "modalities": [
+            "text"
+          ],
+          "note": "",
+          "status": null,
+          "http_status": null,
+          "latency_ms": null,
+          "checked_at": null
+        },
+        {
+          "id": "gemini-4-hydrogen",
+          "name": "Gemini 4 Hydrogen",
+          "context": null,
           "tools": null,
           "modalities": [
             "text"
@@ -8636,7 +8738,7 @@
         {
           "id": "@cf/utter-project/eurollm-9b-it",
           "name": "EuroLLM 9B",
-          "context": null,
+          "context": 32000,
           "tools": null,
           "modalities": [
             "text"
@@ -8650,7 +8752,7 @@
         {
           "id": "@cf/swiss-ai/apertus-v1.5-8b",
           "name": "Apertus v1.5 8B",
-          "context": null,
+          "context": 262000,
           "tools": null,
           "modalities": [
             "text"
@@ -8664,7 +8766,7 @@
         {
           "id": "@cf/meta/llama-3.2-11b-vision-instruct",
           "name": "Llama 3.2 11B Vision",
-          "context": null,
+          "context": 128000,
           "tools": null,
           "modalities": [
             "text"
@@ -12296,6 +12398,62 @@
           "http_status": null,
           "latency_ms": null,
           "checked_at": null
+        },
+        {
+          "id": "baidu/ernie-5.5-flash-preview:free",
+          "name": "ERNIE 5.5 Flash Preview",
+          "context": 1020000,
+          "tools": null,
+          "modalities": [
+            "text"
+          ],
+          "note": "",
+          "status": null,
+          "http_status": null,
+          "latency_ms": null,
+          "checked_at": null
+        },
+        {
+          "id": "liquid/lfm-3-1.7b:free",
+          "name": "LFM3 1.7B",
+          "context": 262000,
+          "tools": null,
+          "modalities": [
+            "text"
+          ],
+          "note": "",
+          "status": null,
+          "http_status": null,
+          "latency_ms": null,
+          "checked_at": null
+        },
+        {
+          "id": "particle-ai/particle-1:free",
+          "name": "Particle-1",
+          "context": 1050000,
+          "tools": null,
+          "modalities": [
+            "text"
+          ],
+          "note": "",
+          "status": null,
+          "http_status": null,
+          "latency_ms": null,
+          "checked_at": null
+        },
+        {
+          "id": "recursive/flint-v1.0:free",
+          "name": "Recursive Flint v1.0",
+          "context": 262000,
+          "tools": null,
+          "modalities": [
+            "text"
+          ],
+          "note": "",
+          "status": null,
+          "http_status": null,
+          "latency_ms": null,
+          "checked_at": null
         }
       ],
       "base_url": "https://ai-gateway.kilo.ai/api/v1",
@@ -12385,6 +12543,34 @@
           "id": "stealth/crouton-alpha",
           "name": "Crouton Alpha (stealth, free)",
           "context": 1000000,
+          "tools": null,
+          "modalities": [
+            "text"
+          ],
+          "note": "",
+          "status": null,
+          "http_status": null,
+          "latency_ms": null,
+          "checked_at": null
+        },
+        {
+          "id": "qwen/qwen4-max:free",
+          "name": "Qwen4 Max",
+          "context": 1000000,
+          "tools": null,
+          "modalities": [
+            "text"
+          ],
+          "note": "",
+          "status": null,
+          "http_status": null,
+          "latency_ms": null,
+          "checked_at": null
+        },
+        {
+          "id": "tencent/hy4-flash:free",
+          "name": "Hunyuan Hy4 Flash",
+          "context": 1050000,
           "tools": null,
           "modalities": [
             "text"
@@ -14669,6 +14855,118 @@
           "http_status": null,
           "latency_ms": null,
           "checked_at": null
+        },
+        {
+          "id": "DeepSeek-V4.1-Flash-1017",
+          "name": "DeepSeek V4.1 Flash 1017",
+          "context": 1050000,
+          "tools": null,
+          "modalities": [
+            "text"
+          ],
+          "note": "",
+          "status": null,
+          "http_status": null,
+          "latency_ms": null,
+          "checked_at": null
+        },
+        {
+          "id": "qwen3.6-35b-a3b",
+          "name": "Qwen3.6 35B A3B",
+          "context": 262000,
+          "tools": null,
+          "modalities": [
+            "text"
+          ],
+          "note": "",
+          "status": null,
+          "http_status": null,
+          "latency_ms": null,
+          "checked_at": null
+        },
+        {
+          "id": "gemma-4-26b-a4b",
+          "name": "Gemma 4 26B A4B",
+          "context": 262000,
+          "tools": null,
+          "modalities": [
+            "text"
+          ],
+          "note": "",
+          "status": null,
+          "http_status": null,
+          "latency_ms": null,
+          "checked_at": null
+        },
+        {
+          "id": "qwen3-vl-30b-a3b",
+          "name": "Qwen3 VL 30B A3B",
+          "context": 33000,
+          "tools": null,
+          "modalities": [
+            "text"
+          ],
+          "note": "",
+          "status": null,
+          "http_status": null,
+          "latency_ms": null,
+          "checked_at": null
+        },
+        {
+          "id": "nemotron3-nano-30b",
+          "name": "Nemotron 3 Nano 30B",
+          "context": 262000,
+          "tools": null,
+          "modalities": [
+            "text"
+          ],
+          "note": "",
+          "status": null,
+          "http_status": null,
+          "latency_ms": null,
+          "checked_at": null
+        },
+        {
+          "id": "nemotron3-omni-30b",
+          "name": "Nemotron 3 Nano Omni 30B",
+          "context": 131000,
+          "tools": null,
+          "modalities": [
+            "text"
+          ],
+          "note": "",
+          "status": null,
+          "http_status": null,
+          "latency_ms": null,
+          "checked_at": null
+        },
+        {
+          "id": "laguna-xs-2.1",
+          "name": "Laguna XS 2.1",
+          "context": 131000,
+          "tools": null,
+          "modalities": [
+            "text"
+          ],
+          "note": "",
+          "status": null,
+          "http_status": null,
+          "latency_ms": null,
+          "checked_at": null
+        },
+        {
+          "id": "solaria-3",
+          "name": "Solaria 3",
+          "context": null,
+          "tools": null,
+          "modalities": [
+            "text"
+          ],
+          "note": "",
+          "status": null,
+          "http_status": null,
+          "latency_ms": null,
+          "checked_at": null
         }
       ],
       "base_url": "https://oai.endpoints.kepler.ai.cloud.ovh.net/v1",
@@ -16301,6 +16599,48 @@
           "http_status": null,
           "latency_ms": null,
           "checked_at": null
+        },
+        {
+          "id": "humansand/ampersand-v0.1",
+          "name": "Ampersand v0.1",
+          "context": 1000000,
+          "tools": null,
+          "modalities": [
+            "text"
+          ],
+          "note": "",
+          "status": null,
+          "http_status": null,
+          "latency_ms": null,
+          "checked_at": null
+        },
+        {
+          "id": "recursive/flint-v1.0",
+          "name": "Recursive Flint v1.0",
+          "context": 262000,
+          "tools": null,
+          "modalities": [
+            "text"
+          ],
+          "note": "",
+          "status": null,
+          "http_status": null,
+          "latency_ms": null,
+          "checked_at": null
+        },
+        {
+          "id": "stealth/glyph-cluster",
+          "name": "Glyph Cluster",
+          "context": 256000,
+          "tools": null,
+          "modalities": [
+            "text"
+          ],
+          "note": "",
+          "status": null,
+          "http_status": null,
+          "latency_ms": null,
+          "checked_at": null
         }
       ],
       "env": "",
@@ -16541,6 +16881,62 @@
         },
         {
           "id": "stealth/glyph-cluster",
+          "name": "Glyph Cluster (stealth)",
+          "context": null,
+          "tools": null,
+          "modalities": [
+            "text"
+          ],
+          "note": "",
+          "status": null,
+          "http_status": null,
+          "latency_ms": null,
+          "checked_at": null
+        },
+        {
+          "id": "qwen/qwen3.7-flash:free",
+          "name": "Qwen3.7 Flash",
+          "context": null,
+          "tools": null,
+          "modalities": [
+            "text"
+          ],
+          "note": "",
+          "status": null,
+          "http_status": null,
+          "latency_ms": null,
+          "checked_at": null
+        },
+        {
+          "id": "nvidia/nemotron-3.5-lightning-free:free",
+          "name": "Nemotron 3.5 Lightning (free)",
+          "context": null,
+          "tools": null,
+          "modalities": [
+            "text"
+          ],
+          "note": "",
+          "status": null,
+          "http_status": null,
+          "latency_ms": null,
+          "checked_at": null
+        },
+        {
+          "id": "deepseek/deepseek-v4-flash-0731free:free",
+          "name": "DeepSeek V4 Flash 0731 (free)",
+          "context": null,
+          "tools": null,
+          "modalities": [
+            "text"
+          ],
+          "note": "",
+          "status": null,
+          "http_status": null,
+          "latency_ms": null,
+          "checked_at": null
+        },
+        {
+          "id": "stealth/glyph-cluster:free",
           "name": "Glyph Cluster (stealth)",
           "context": null,
           "tools": null,
@@ -18021,6 +18417,48 @@
           "http_status": null,
           "latency_ms": null,
           "checked_at": null
+        },
+        {
+          "id": "Sao10K/L3-8B-Stheno-v3.2",
+          "name": "L3 8B Stheno v3.2",
+          "context": 8000,
+          "tools": null,
+          "modalities": [
+            "text"
+          ],
+          "note": "",
+          "status": null,
+          "http_status": null,
+          "latency_ms": null,
+          "checked_at": null
+        },
+        {
+          "id": "BruhzWater/Sapphira-L3.3-70b-0.1",
+          "name": "Sapphira L3.3 70B",
+          "context": 66000,
+          "tools": null,
+          "modalities": [
+            "text"
+          ],
+          "note": "",
+          "status": null,
+          "http_status": null,
+          "latency_ms": null,
+          "checked_at": null
+        },
+        {
+          "id": "FallenMerick/MN-Violet-Lotus-12B",
+          "name": "MN Violet Lotus 12B",
+          "context": 66000,
+          "tools": null,
+          "modalities": [
+            "text"
+          ],
+          "note": "",
+          "status": null,
+          "http_status": null,
+          "latency_ms": null,
+          "checked_at": null
         }
       ],
       "env": "",
@@ -18791,6 +19229,76 @@
           "id": "openai/gpt-oss-safeguard-20b",
           "name": "GPT-OSS Safeguard 20B",
           "context": 131000,
+          "tools": null,
+          "modalities": [
+            "text"
+          ],
+          "note": "",
+          "status": null,
+          "http_status": null,
+          "latency_ms": null,
+          "checked_at": null
+        },
+        {
+          "id": "evren/deepseek-v4.1-flash-tr",
+          "name": "DeepSeek V4.1 Flash",
+          "context": 1050000,
+          "tools": null,
+          "modalities": [
+            "text"
+          ],
+          "note": "",
+          "status": null,
+          "http_status": null,
+          "latency_ms": null,
+          "checked_at": null
+        },
+        {
+          "id": "evren/glm-5.3-fp8",
+          "name": "GLM-5.3",
+          "context": 512000,
+          "tools": null,
+          "modalities": [
+            "text"
+          ],
+          "note": "",
+          "status": null,
+          "http_status": null,
+          "latency_ms": null,
+          "checked_at": null
+        },
+        {
+          "id": "evren/gemma-4-31b",
+          "name": "Gemma 4 31B",
+          "context": 256000,
+          "tools": null,
+          "modalities": [
+            "text"
+          ],
+          "note": "",
+          "status": null,
+          "http_status": null,
+          "latency_ms": null,
+          "checked_at": null
+        },
+        {
+          "id": "evren/qwen3.8-flash-next",
+          "name": "Qwen3.8 Flash Next",
+          "context": 256000,
+          "tools": null,
+          "modalities": [
+            "text"
+          ],
+          "note": "",
+          "status": null,
+          "http_status": null,
+          "latency_ms": null,
+          "checked_at": null
+        },
+        {
+          "id": "lgai/k-exaone-2.5",
+          "name": "K-EXAONE 2.5",
+          "context": 524000,
           "tools": null,
           "modalities": [
             "text"
@@ -19977,6 +20485,1814 @@
       ],
       "notes": "freellm.net 免费/试用模型目录（含站点实测状态）",
       "models": [],
+      "gateway": false,
+      "limits": {
+        "rpm": null,
+        "rpd": null,
+        "tpm": null,
+        "tpd": null
+      },
+      "headers": {}
+    },
+    {
+      "id": "aethercomputee",
+      "name": "AetherComputee",
+      "homepage": "https://aethercomputee.com/",
+      "base_url": "https://api.aethercomputee.com/v1",
+      "categories": [
+        "api"
+      ],
+      "free_nature": "daily",
+      "access": {
+        "phone": "unknown",
+        "realname": "unknown",
+        "card": "unknown",
+        "email": "unknown",
+        "student": "unknown"
+      },
+      "limits_text": "30 RPM, 20-30 concurrent requests；5M tokens per day (claimed manually in the console); claude-fable-5.2 limited to 20 requests/day",
+      "models": [
+        {
+          "id": "deepseek-v4.1-flash",
+          "name": "DeepSeek V4.1 Flash",
+          "context": 200000,
+          "tools": null,
+          "modalities": [
+            "text"
+          ],
+          "note": "",
+          "status": null,
+          "http_status": null,
+          "latency_ms": null,
+          "checked_at": null
+        },
+        {
+          "id": "glm-5.3-flash",
+          "name": "GLM 5.3 Flash",
+          "context": 200000,
+          "tools": null,
+          "modalities": [
+            "text"
+          ],
+          "note": "",
+          "status": null,
+          "http_status": null,
+          "latency_ms": null,
+          "checked_at": null
+        },
+        {
+          "id": "mimo-2.6-flash",
+          "name": "MiMo 2.6 Flash",
+          "context": 200000,
+          "tools": null,
+          "modalities": [
+            "text"
+          ],
+          "note": "",
+          "status": null,
+          "http_status": null,
+          "latency_ms": null,
+          "checked_at": null
+        },
+        {
+          "id": "gpt-6-luna",
+          "name": "GPT-6 Luna",
+          "context": 200000,
+          "tools": null,
+          "modalities": [
+            "text"
+          ],
+          "note": "",
+          "status": null,
+          "http_status": null,
+          "latency_ms": null,
+          "checked_at": null
+        },
+        {
+          "id": "claude-fable-5.2",
+          "name": "Claude Fable 5.2",
+          "context": 200000,
+          "tools": null,
+          "modalities": [
+            "text"
+          ],
+          "note": "",
+          "status": null,
+          "http_status": null,
+          "latency_ms": null,
+          "checked_at": null
+        }
+      ],
+      "verified_at": "",
+      "sources": [
+        "https://free-llm.com/catalog.json"
+      ],
+      "notes": "free-llm.com 官方 JSON 目录（含免费模型与限额）",
+      "region": "unknown",
+      "env": "",
+      "api_style": "openai",
+      "keyless": false,
+      "gateway": false,
+      "limits": {
+        "rpm": null,
+        "rpd": null,
+        "tpm": null,
+        "tpd": null
+      },
+      "headers": {}
+    },
+    {
+      "id": "amd-radeon-cloud-china",
+      "name": "AMD Radeon Cloud (Token Factory)",
+      "homepage": "https://developer.amd.com.cn/radeon/tokenfactory",
+      "base_url": "https://developer.amd.com.cn/radeon/api/v1",
+      "categories": [
+        "api"
+      ],
+      "free_nature": "daily",
+      "access": {
+        "phone": "required",
+        "realname": "unknown",
+        "card": "unknown",
+        "email": "unknown",
+        "student": "unknown"
+      },
+      "limits_text": "20 RPM per account, 30 RPM per API key, 120 RPM per IP, 8 concurrent requests per key；Daily cap in points (pts), per account; resets 00:00 UTC+8",
+      "models": [
+        {
+          "id": "GLM-5.3-Flash",
+          "name": "GLM-5.3-Flash",
+          "context": null,
+          "tools": null,
+          "modalities": [
+            "text"
+          ],
+          "note": "",
+          "status": null,
+          "http_status": null,
+          "latency_ms": null,
+          "checked_at": null
+        },
+        {
+          "id": "MiMo-V2.6-Flash",
+          "name": "MiMo-V2.6-Flash",
+          "context": null,
+          "tools": null,
+          "modalities": [
+            "text"
+          ],
+          "note": "",
+          "status": null,
+          "http_status": null,
+          "latency_ms": null,
+          "checked_at": null
+        },
+        {
+          "id": "Qwen3.8-Flash-Next",
+          "name": "Qwen3.8-Flash-Next",
+          "context": null,
+          "tools": null,
+          "modalities": [
+            "text"
+          ],
+          "note": "",
+          "status": null,
+          "http_status": null,
+          "latency_ms": null,
+          "checked_at": null
+        },
+        {
+          "id": "DeepSeek-V4.1-Flash",
+          "name": "DeepSeek-V4.1-Flash",
+          "context": null,
+          "tools": null,
+          "modalities": [
+            "text"
+          ],
+          "note": "",
+          "status": null,
+          "http_status": null,
+          "latency_ms": null,
+          "checked_at": null
+        },
+        {
+          "id": "MiniCPM-V-4.7-35B-A3B",
+          "name": "MiniCPM-V-4.7-35B-A3B",
+          "context": null,
+          "tools": null,
+          "modalities": [
+            "text"
+          ],
+          "note": "",
+          "status": null,
+          "http_status": null,
+          "latency_ms": null,
+          "checked_at": null
+        },
+        {
+          "id": "Gemma-4-31B-IT",
+          "name": "Gemma-4-31B-IT",
+          "context": null,
+          "tools": null,
+          "modalities": [
+            "text"
+          ],
+          "note": "",
+          "status": null,
+          "http_status": null,
+          "latency_ms": null,
+          "checked_at": null
+        },
+        {
+          "id": "Qwen3.8-27B",
+          "name": "Qwen3.8-27B",
+          "context": null,
+          "tools": null,
+          "modalities": [
+            "text"
+          ],
+          "note": "",
+          "status": null,
+          "http_status": null,
+          "latency_ms": null,
+          "checked_at": null
+        }
+      ],
+      "verified_at": "",
+      "sources": [
+        "https://free-llm.com/catalog.json"
+      ],
+      "notes": "free-llm.com 官方 JSON 目录（含免费模型与限额）",
+      "region": "unknown",
+      "env": "",
+      "api_style": "openai",
+      "keyless": false,
+      "gateway": false,
+      "limits": {
+        "rpm": null,
+        "rpd": null,
+        "tpm": null,
+        "tpd": null
+      },
+      "headers": {}
+    },
+    {
+      "id": "amd-token-lab",
+      "name": "AMD Token Lab",
+      "homepage": "https://developer.amd.com/member-perks/",
+      "base_url": "https://api.tokenlab.amd.com/v1",
+      "categories": [
+        "api"
+      ],
+      "free_nature": "one_time",
+      "access": {
+        "phone": "unknown",
+        "realname": "unknown",
+        "card": "unknown",
+        "email": "unknown",
+        "student": "unknown"
+      },
+      "limits_text": "20 requests/minute per key；None specified",
+      "models": [],
+      "verified_at": "",
+      "sources": [
+        "https://free-llm.com/catalog.json"
+      ],
+      "notes": "free-llm.com 官方 JSON 目录（含免费模型与限额）",
+      "region": "unknown",
+      "env": "",
+      "api_style": "openai",
+      "keyless": false,
+      "gateway": false,
+      "limits": {
+        "rpm": null,
+        "rpd": null,
+        "tpm": null,
+        "tpd": null
+      },
+      "headers": {}
+    },
+    {
+      "id": "architect-inference",
+      "name": "Architect Inference",
+      "homepage": "https://architect.co/inference/",
+      "base_url": "https://router.inference.ai.exchange/v1",
+      "categories": [
+        "api"
+      ],
+      "free_nature": "one_time",
+      "access": {
+        "phone": "unknown",
+        "realname": "unknown",
+        "card": "unknown",
+        "email": "unknown",
+        "student": "unknown"
+      },
+      "limits_text": "50 requests/day on zero-priced offers, when available (resets 00:00 UTC)；50 requests/day on zero-priced offers",
+      "models": [
+        {
+          "id": "gpt-oss-120b",
+          "name": "GPT OSS 120B",
+          "context": 131000,
+          "tools": null,
+          "modalities": [
+            "text"
+          ],
+          "note": "",
+          "status": null,
+          "http_status": null,
+          "latency_ms": null,
+          "checked_at": null
+        },
+        {
+          "id": "deepseek-v4.1-flash",
+          "name": "DeepSeek V4.1 Flash",
+          "context": 1000000,
+          "tools": null,
+          "modalities": [
+            "text"
+          ],
+          "note": "",
+          "status": null,
+          "http_status": null,
+          "latency_ms": null,
+          "checked_at": null
+        },
+        {
+          "id": "qwen3.8-27b",
+          "name": "Qwen 3.8 27B",
+          "context": 262000,
+          "tools": null,
+          "modalities": [
+            "text"
+          ],
+          "note": "",
+          "status": null,
+          "http_status": null,
+          "latency_ms": null,
+          "checked_at": null
+        },
+        {
+          "id": "glm-5.3-flash",
+          "name": "GLM 5.3 Flash",
+          "context": 1000000,
+          "tools": null,
+          "modalities": [
+            "text"
+          ],
+          "note": "",
+          "status": null,
+          "http_status": null,
+          "latency_ms": null,
+          "checked_at": null
+        },
+        {
+          "id": "aplomb-1",
+          "name": "Aplomb 1",
+          "context": 1000000,
+          "tools": null,
+          "modalities": [
+            "text"
+          ],
+          "note": "",
+          "status": null,
+          "http_status": null,
+          "latency_ms": null,
+          "checked_at": null
+        }
+      ],
+      "verified_at": "",
+      "sources": [
+        "https://free-llm.com/catalog.json"
+      ],
+      "notes": "free-llm.com 官方 JSON 目录（含免费模型与限额）",
+      "region": "unknown",
+      "env": "",
+      "api_style": "openai",
+      "keyless": false,
+      "gateway": false,
+      "limits": {
+        "rpm": null,
+        "rpd": null,
+        "tpm": null,
+        "tpd": null
+      },
+      "headers": {}
+    },
+    {
+      "id": "axforge",
+      "name": "AxForge",
+      "homepage": "https://axforge.ai/",
+      "base_url": "https://api.axforge.ai/v1",
+      "categories": [
+        "api"
+      ],
+      "free_nature": "daily",
+      "access": {
+        "phone": "unknown",
+        "realname": "unknown",
+        "card": "unknown",
+        "email": "unknown",
+        "student": "unknown"
+      },
+      "limits_text": "120 calls/minute per key for each kind of call; 1 concurrent call on free accounts；See provider",
+      "models": [
+        {
+          "id": "qwen3.8-27b",
+          "name": "Qwen3.8 27B",
+          "context": 262000,
+          "tools": null,
+          "modalities": [
+            "text"
+          ],
+          "note": "",
+          "status": null,
+          "http_status": null,
+          "latency_ms": null,
+          "checked_at": null
+        },
+        {
+          "id": "qwen3.8-flash-next",
+          "name": "Qwen3.8 Flash Next",
+          "context": 500000,
+          "tools": null,
+          "modalities": [
+            "text"
+          ],
+          "note": "",
+          "status": null,
+          "http_status": null,
+          "latency_ms": null,
+          "checked_at": null
+        },
+        {
+          "id": "glm-5.3-flash",
+          "name": "GLM-5.3-Flash",
+          "context": 500000,
+          "tools": null,
+          "modalities": [
+            "text"
+          ],
+          "note": "",
+          "status": null,
+          "http_status": null,
+          "latency_ms": null,
+          "checked_at": null
+        },
+        {
+          "id": "mimo-v2.6-flash",
+          "name": "MiMo-V2.6-Flash",
+          "context": 262000,
+          "tools": null,
+          "modalities": [
+            "text"
+          ],
+          "note": "",
+          "status": null,
+          "http_status": null,
+          "latency_ms": null,
+          "checked_at": null
+        }
+      ],
+      "verified_at": "",
+      "sources": [
+        "https://free-llm.com/catalog.json"
+      ],
+      "notes": "free-llm.com 官方 JSON 目录（含免费模型与限额）",
+      "region": "unknown",
+      "env": "",
+      "api_style": "openai",
+      "keyless": false,
+      "gateway": false,
+      "limits": {
+        "rpm": null,
+        "rpd": null,
+        "tpm": null,
+        "tpd": null
+      },
+      "headers": {}
+    },
+    {
+      "id": "baseten",
+      "name": "Baseten",
+      "homepage": "https://www.baseten.co/",
+      "base_url": "https://inference.baseten.co/v1",
+      "categories": [
+        "api"
+      ],
+      "free_nature": "one_time",
+      "access": {
+        "phone": "unknown",
+        "realname": "unknown",
+        "card": "unknown",
+        "email": "unknown",
+        "student": "unknown"
+      },
+      "limits_text": "15 RPM (Basic unverified); 120 RPM (Basic verified); may vary by model；See provider",
+      "models": [
+        {
+          "id": "zai-org/GLM-5.3",
+          "name": "GLM 5.3",
+          "context": 1048000,
+          "tools": null,
+          "modalities": [
+            "text"
+          ],
+          "note": "",
+          "status": null,
+          "http_status": null,
+          "latency_ms": null,
+          "checked_at": null
+        },
+        {
+          "id": "zai-org/GLM-5.3-Flash",
+          "name": "GLM 5.3 Flash",
+          "context": 1048000,
+          "tools": null,
+          "modalities": [
+            "text"
+          ],
+          "note": "",
+          "status": null,
+          "http_status": null,
+          "latency_ms": null,
+          "checked_at": null
+        },
+        {
+          "id": "deepseek-ai/DeepSeek-V4.1-Flash",
+          "name": "DeepSeek V4.1 Flash",
+          "context": 1048000,
+          "tools": null,
+          "modalities": [
+            "text"
+          ],
+          "note": "",
+          "status": null,
+          "http_status": null,
+          "latency_ms": null,
+          "checked_at": null
+        },
+        {
+          "id": "deepseek-ai/DeepSeek-V4-Pro-0813",
+          "name": "DeepSeek V4 Pro 0813",
+          "context": 1048000,
+          "tools": null,
+          "modalities": [
+            "text"
+          ],
+          "note": "",
+          "status": null,
+          "http_status": null,
+          "latency_ms": null,
+          "checked_at": null
+        },
+        {
+          "id": "moonshotai/Kimi-K3",
+          "name": "Kimi K3",
+          "context": 1048000,
+          "tools": null,
+          "modalities": [
+            "text"
+          ],
+          "note": "",
+          "status": null,
+          "http_status": null,
+          "latency_ms": null,
+          "checked_at": null
+        },
+        {
+          "id": "nvidia/NVIDIA-Nemotron-3-Ultra-550B-A55B",
+          "name": "Nemotron 3 Ultra",
+          "context": 202000,
+          "tools": null,
+          "modalities": [
+            "text"
+          ],
+          "note": "",
+          "status": null,
+          "http_status": null,
+          "latency_ms": null,
+          "checked_at": null
+        },
+        {
+          "id": "openai/gpt-oss-120b",
+          "name": "GPT OSS 120B",
+          "context": 128000,
+          "tools": null,
+          "modalities": [
+            "text"
+          ],
+          "note": "",
+          "status": null,
+          "http_status": null,
+          "latency_ms": null,
+          "checked_at": null
+        }
+      ],
+      "verified_at": "",
+      "sources": [
+        "https://free-llm.com/catalog.json"
+      ],
+      "notes": "free-llm.com 官方 JSON 目录（含免费模型与限额）",
+      "region": "unknown",
+      "env": "",
+      "api_style": "openai",
+      "keyless": false,
+      "gateway": false,
+      "limits": {
+        "rpm": null,
+        "rpd": null,
+        "tpm": null,
+        "tpd": null
+      },
+      "headers": {}
+    },
+    {
+      "id": "bf16",
+      "name": "BF16",
+      "homepage": "https://bf16.ai/",
+      "base_url": "https://api.bf16.ai/v1",
+      "categories": [
+        "api"
+      ],
+      "free_nature": "one_time",
+      "access": {
+        "phone": "unknown",
+        "realname": "unknown",
+        "card": "unknown",
+        "email": "unknown",
+        "student": "unknown"
+      },
+      "limits_text": "180 requests/minute, 3 concurrent requests；See provider",
+      "models": [
+        {
+          "id": "deepseek/deepseek-v4.1-flash-uncensored",
+          "name": "DeepSeek V4.1 Flash (Uncensored)",
+          "context": 1000000,
+          "tools": null,
+          "modalities": [
+            "text"
+          ],
+          "note": "",
+          "status": null,
+          "http_status": null,
+          "latency_ms": null,
+          "checked_at": null
+        },
+        {
+          "id": "deepseek/deepseek-v4.1-flash-uncensored-fast",
+          "name": "DeepSeek V4.1 Flash (Uncensored Fast)",
+          "context": 1000000,
+          "tools": null,
+          "modalities": [
+            "text"
+          ],
+          "note": "",
+          "status": null,
+          "http_status": null,
+          "latency_ms": null,
+          "checked_at": null
+        },
+        {
+          "id": "bf16/deepseek-v4.1-flash-1017-exl3-2.5bpw",
+          "name": "DeepSeek V4.1 Flash 1017 EXL3 2.5bpw",
+          "context": 1000000,
+          "tools": null,
+          "modalities": [
+            "text"
+          ],
+          "note": "",
+          "status": null,
+          "http_status": null,
+          "latency_ms": null,
+          "checked_at": null
+        },
+        {
+          "id": "zai-org/glm-5.3-flash-uncensored",
+          "name": "GLM-5.3 Flash Vision (Uncensored)",
+          "context": 1000000,
+          "tools": null,
+          "modalities": [
+            "text"
+          ],
+          "note": "",
+          "status": null,
+          "http_status": null,
+          "latency_ms": null,
+          "checked_at": null
+        },
+        {
+          "id": "zai-org/glm-5.3-uncensored",
+          "name": "GLM-5.3 (Uncensored)",
+          "context": 1000000,
+          "tools": null,
+          "modalities": [
+            "text"
+          ],
+          "note": "",
+          "status": null,
+          "http_status": null,
+          "latency_ms": null,
+          "checked_at": null
+        },
+        {
+          "id": "moonshotai/kimi-k3.1-pro-uncensored",
+          "name": "Kimi K3.1 Pro (Uncensored)",
+          "context": 1000000,
+          "tools": null,
+          "modalities": [
+            "text"
+          ],
+          "note": "",
+          "status": null,
+          "http_status": null,
+          "latency_ms": null,
+          "checked_at": null
+        },
+        {
+          "id": "qwen/qwen4-35b-a3b-uncensored",
+          "name": "Qwen4 35B-A3B (Uncensored)",
+          "context": 1000000,
+          "tools": null,
+          "modalities": [
+            "text"
+          ],
+          "note": "",
+          "status": null,
+          "http_status": null,
+          "latency_ms": null,
+          "checked_at": null
+        }
+      ],
+      "verified_at": "",
+      "sources": [
+        "https://free-llm.com/catalog.json"
+      ],
+      "notes": "free-llm.com 官方 JSON 目录（含免费模型与限额）",
+      "region": "unknown",
+      "env": "",
+      "api_style": "openai",
+      "keyless": false,
+      "gateway": false,
+      "limits": {
+        "rpm": null,
+        "rpd": null,
+        "tpm": null,
+        "tpd": null
+      },
+      "headers": {}
+    },
+    {
+      "id": "cheapllm",
+      "name": "CheapLLM",
+      "homepage": "https://cheapllm.shop/",
+      "base_url": "https://cheapllm.shop/v1",
+      "categories": [
+        "api"
+      ],
+      "free_nature": "daily",
+      "access": {
+        "phone": "unknown",
+        "realname": "unknown",
+        "card": "unknown",
+        "email": "unknown",
+        "student": "unknown"
+      },
+      "limits_text": "No per-key RPM/TPM cap; one request at a time per account；See provider",
+      "models": [
+        {
+          "id": "deepseek-v4.1-flash-1017",
+          "name": "DeepSeek V4.1 Flash 1017",
+          "context": 131072,
+          "tools": null,
+          "modalities": [
+            "text"
+          ],
+          "note": "",
+          "status": null,
+          "http_status": null,
+          "latency_ms": null,
+          "checked_at": null
+        }
+      ],
+      "verified_at": "",
+      "sources": [
+        "https://free-llm.com/catalog.json"
+      ],
+      "notes": "free-llm.com 官方 JSON 目录（含免费模型与限额）",
+      "region": "unknown",
+      "env": "",
+      "api_style": "openai",
+      "keyless": false,
+      "gateway": false,
+      "limits": {
+        "rpm": null,
+        "rpd": null,
+        "tpm": null,
+        "tpd": null
+      },
+      "headers": {}
+    },
+    {
+      "id": "hanzo",
+      "name": "Hanzo AI",
+      "homepage": "https://hanzo.ai/",
+      "base_url": "https://api.hanzo.ai/v1",
+      "categories": [
+        "cloud"
+      ],
+      "free_nature": "daily",
+      "access": {
+        "phone": "unknown",
+        "realname": "unknown",
+        "card": "unknown",
+        "email": "unknown",
+        "student": "unknown"
+      },
+      "limits_text": "See provider；50 requests/day (provider's published figure)",
+      "models": [
+        {
+          "id": "hanzo/zen",
+          "name": "Hanzo Zen",
+          "context": 1000000,
+          "tools": null,
+          "modalities": [
+            "text"
+          ],
+          "note": "",
+          "status": null,
+          "http_status": null,
+          "latency_ms": null,
+          "checked_at": null
+        },
+        {
+          "id": "zen-coder",
+          "name": "Zen Coder",
+          "context": 1000000,
+          "tools": null,
+          "modalities": [
+            "text"
+          ],
+          "note": "",
+          "status": null,
+          "http_status": null,
+          "latency_ms": null,
+          "checked_at": null
+        },
+        {
+          "id": "zen-vl",
+          "name": "Zen VL",
+          "context": 1000000,
+          "tools": null,
+          "modalities": [
+            "text"
+          ],
+          "note": "",
+          "status": null,
+          "http_status": null,
+          "latency_ms": null,
+          "checked_at": null
+        },
+        {
+          "id": "nvidia/nemotron-3-ultra-550b-a55b",
+          "name": "Nemotron 3 Ultra",
+          "context": 262000,
+          "tools": null,
+          "modalities": [
+            "text"
+          ],
+          "note": "",
+          "status": null,
+          "http_status": null,
+          "latency_ms": null,
+          "checked_at": null
+        },
+        {
+          "id": "nvidia/nemotron-3.5-lightning-30b-a3b",
+          "name": "Nemotron 3.5 Lightning 30B",
+          "context": 1000000,
+          "tools": null,
+          "modalities": [
+            "text"
+          ],
+          "note": "",
+          "status": null,
+          "http_status": null,
+          "latency_ms": null,
+          "checked_at": null
+        }
+      ],
+      "verified_at": "",
+      "sources": [
+        "https://free-llm.com/catalog.json"
+      ],
+      "notes": "free-llm.com 官方 JSON 目录（含免费模型与限额）",
+      "region": "unknown",
+      "env": "",
+      "api_style": "openai",
+      "keyless": false,
+      "gateway": false,
+      "limits": {
+        "rpm": null,
+        "rpd": null,
+        "tpm": null,
+        "tpd": null
+      },
+      "headers": {}
+    },
+    {
+      "id": "inola",
+      "name": "Inola",
+      "homepage": "https://inola.ai/",
+      "base_url": "https://api.inola.ai/v1/infer",
+      "categories": [
+        "api"
+      ],
+      "free_nature": "daily",
+      "access": {
+        "phone": "unknown",
+        "realname": "unknown",
+        "card": "unknown",
+        "email": "unknown",
+        "student": "unknown"
+      },
+      "limits_text": "Not specified；Not specified",
+      "models": [
+        {
+          "id": "decider-mini",
+          "name": "Inola Decider Mini",
+          "context": null,
+          "tools": null,
+          "modalities": [
+            "text"
+          ],
+          "note": "",
+          "status": null,
+          "http_status": null,
+          "latency_ms": null,
+          "checked_at": null
+        }
+      ],
+      "verified_at": "",
+      "sources": [
+        "https://free-llm.com/catalog.json"
+      ],
+      "notes": "free-llm.com 官方 JSON 目录（含免费模型与限额）",
+      "region": "unknown",
+      "env": "",
+      "api_style": "openai",
+      "keyless": false,
+      "gateway": false,
+      "limits": {
+        "rpm": null,
+        "rpd": null,
+        "tpm": null,
+        "tpd": null
+      },
+      "headers": {}
+    },
+    {
+      "id": "inpherio",
+      "name": "Inpherio",
+      "homepage": "https://inpherio.co.uk/",
+      "base_url": "https://inpherio.co.uk/v1",
+      "categories": [
+        "api"
+      ],
+      "free_nature": "daily",
+      "access": {
+        "phone": "unknown",
+        "realname": "unknown",
+        "card": "unknown",
+        "email": "unknown",
+        "student": "unknown"
+      },
+      "limits_text": "Up to 50 calls/hour per model (each model has its own limit); one free request at a time；Up to 100 free calls/day across all free models",
+      "models": [
+        {
+          "id": "qwen3.5:2b",
+          "name": "Qwen3.5 2B",
+          "context": 262000,
+          "tools": null,
+          "modalities": [
+            "text"
+          ],
+          "note": "",
+          "status": null,
+          "http_status": null,
+          "latency_ms": null,
+          "checked_at": null
+        },
+        {
+          "id": "qwen3.5:0.8b",
+          "name": "Qwen3.5 0.8B",
+          "context": 262000,
+          "tools": null,
+          "modalities": [
+            "text"
+          ],
+          "note": "",
+          "status": null,
+          "http_status": null,
+          "latency_ms": null,
+          "checked_at": null
+        },
+        {
+          "id": "granite3.3:2b",
+          "name": "Granite 3.3 2B",
+          "context": 131000,
+          "tools": null,
+          "modalities": [
+            "text"
+          ],
+          "note": "",
+          "status": null,
+          "http_status": null,
+          "latency_ms": null,
+          "checked_at": null
+        },
+        {
+          "id": "qwen3-embedding:0.6b",
+          "name": "Qwen3 Embedding 0.6B",
+          "context": null,
+          "tools": null,
+          "modalities": [
+            "text"
+          ],
+          "note": "",
+          "status": null,
+          "http_status": null,
+          "latency_ms": null,
+          "checked_at": null
+        },
+        {
+          "id": "embeddinggemma-2:270m",
+          "name": "EmbeddingGemma 2 270M",
+          "context": null,
+          "tools": null,
+          "modalities": [
+            "text"
+          ],
+          "note": "",
+          "status": null,
+          "http_status": null,
+          "latency_ms": null,
+          "checked_at": null
+        }
+      ],
+      "verified_at": "",
+      "sources": [
+        "https://free-llm.com/catalog.json"
+      ],
+      "notes": "free-llm.com 官方 JSON 目录（含免费模型与限额）",
+      "region": "unknown",
+      "env": "",
+      "api_style": "openai",
+      "keyless": false,
+      "gateway": false,
+      "limits": {
+        "rpm": null,
+        "rpd": null,
+        "tpm": null,
+        "tpd": null
+      },
+      "headers": {}
+    },
+    {
+      "id": "kado",
+      "name": "Kado",
+      "homepage": "https://kado.so/",
+      "base_url": "https://api.kado.so/v1",
+      "categories": [
+        "cloud"
+      ],
+      "free_nature": "permanent",
+      "access": {
+        "phone": "unknown",
+        "realname": "unknown",
+        "card": "unknown",
+        "email": "unknown",
+        "student": "unknown"
+      },
+      "limits_text": "60 requests/min and 5 concurrent requests per end user；1,000 requests per end user per UTC day (routed to overflow after 200)",
+      "models": [
+        {
+          "id": "kado",
+          "name": "Kado Standard (DeepSeek-V4.1-Flash-1017)",
+          "context": null,
+          "tools": null,
+          "modalities": [
+            "text"
+          ],
+          "note": "",
+          "status": null,
+          "http_status": null,
+          "latency_ms": null,
+          "checked_at": null
+        },
+        {
+          "id": "kado-overflow",
+          "name": "Kado Overflow (DeepSeek-V4-Flash)",
+          "context": null,
+          "tools": null,
+          "modalities": [
+            "text"
+          ],
+          "note": "",
+          "status": null,
+          "http_status": null,
+          "latency_ms": null,
+          "checked_at": null
+        }
+      ],
+      "verified_at": "",
+      "sources": [
+        "https://free-llm.com/catalog.json"
+      ],
+      "notes": "free-llm.com 官方 JSON 目录（含免费模型与限额）",
+      "region": "unknown",
+      "env": "",
+      "api_style": "openai",
+      "keyless": false,
+      "gateway": false,
+      "limits": {
+        "rpm": null,
+        "rpd": null,
+        "tpm": null,
+        "tpd": null
+      },
+      "headers": {}
+    },
+    {
+      "id": "modal",
+      "name": "Modal",
+      "homepage": "https://modal.com/",
+      "base_url": "",
+      "categories": [
+        "api"
+      ],
+      "free_nature": "daily",
+      "access": {
+        "phone": "unknown",
+        "realname": "unknown",
+        "card": "unknown",
+        "email": "unknown",
+        "student": "unknown"
+      },
+      "limits_text": "No per-token quota; Starter allows up to 10 concurrent GPUs；See provider",
+      "models": [
+        {
+          "id": "openai/gpt-oss-120b",
+          "name": "GPT-OSS 120B",
+          "context": null,
+          "tools": null,
+          "modalities": [
+            "text"
+          ],
+          "note": "",
+          "status": null,
+          "http_status": null,
+          "latency_ms": null,
+          "checked_at": null
+        },
+        {
+          "id": "Qwen/Qwen3.6-27B",
+          "name": "Qwen3.6 27B",
+          "context": 256000,
+          "tools": null,
+          "modalities": [
+            "text"
+          ],
+          "note": "",
+          "status": null,
+          "http_status": null,
+          "latency_ms": null,
+          "checked_at": null
+        },
+        {
+          "id": "google/gemma-4-26B-A4B-it",
+          "name": "Gemma 4 26B A4B IT",
+          "context": 256000,
+          "tools": null,
+          "modalities": [
+            "text"
+          ],
+          "note": "",
+          "status": null,
+          "http_status": null,
+          "latency_ms": null,
+          "checked_at": null
+        },
+        {
+          "id": "Qwen/Qwen3.5-9B",
+          "name": "Qwen3.5 9B",
+          "context": 256000,
+          "tools": null,
+          "modalities": [
+            "text"
+          ],
+          "note": "",
+          "status": null,
+          "http_status": null,
+          "latency_ms": null,
+          "checked_at": null
+        },
+        {
+          "id": "Qwen/Qwen3.5-4B",
+          "name": "Qwen3.5 4B",
+          "context": null,
+          "tools": null,
+          "modalities": [
+            "text"
+          ],
+          "note": "",
+          "status": null,
+          "http_status": null,
+          "latency_ms": null,
+          "checked_at": null
+        }
+      ],
+      "verified_at": "",
+      "sources": [
+        "https://free-llm.com/catalog.json"
+      ],
+      "notes": "free-llm.com 官方 JSON 目录（含免费模型与限额）",
+      "region": "unknown",
+      "env": "",
+      "api_style": "",
+      "keyless": false,
+      "gateway": false,
+      "limits": {
+        "rpm": null,
+        "rpd": null,
+        "tpm": null,
+        "tpd": null
+      },
+      "headers": {}
+    },
+    {
+      "id": "nlp-cloud",
+      "name": "NLP Cloud",
+      "homepage": "https://nlpcloud.com/",
+      "base_url": "https://api.nlpcloud.io/v1",
+      "categories": [
+        "api"
+      ],
+      "free_nature": "permanent",
+      "access": {
+        "phone": "unknown",
+        "realname": "unknown",
+        "card": "unknown",
+        "email": "unknown",
+        "student": "unknown"
+      },
+      "limits_text": "Variable, very limited throughput; 2 parallel requests；See provider",
+      "models": [
+        {
+          "id": "gpt-oss-120b",
+          "name": "GPT-OSS 120B",
+          "context": 128000,
+          "tools": null,
+          "modalities": [
+            "text"
+          ],
+          "note": "",
+          "status": null,
+          "http_status": null,
+          "latency_ms": null,
+          "checked_at": null
+        },
+        {
+          "id": "finetuned-llama-3-70b",
+          "name": "Fine-tuned LLaMA 3.3 70B",
+          "context": 128000,
+          "tools": null,
+          "modalities": [
+            "text"
+          ],
+          "note": "",
+          "status": null,
+          "http_status": null,
+          "latency_ms": null,
+          "checked_at": null
+        },
+        {
+          "id": "chatdolphin",
+          "name": "ChatDolphin",
+          "context": 8000,
+          "tools": null,
+          "modalities": [
+            "text"
+          ],
+          "note": "",
+          "status": null,
+          "http_status": null,
+          "latency_ms": null,
+          "checked_at": null
+        }
+      ],
+      "verified_at": "",
+      "sources": [
+        "https://free-llm.com/catalog.json"
+      ],
+      "notes": "free-llm.com 官方 JSON 目录（含免费模型与限额）",
+      "region": "unknown",
+      "env": "",
+      "api_style": "openai",
+      "keyless": false,
+      "gateway": false,
+      "limits": {
+        "rpm": null,
+        "rpd": null,
+        "tpm": null,
+        "tpd": null
+      },
+      "headers": {}
+    },
+    {
+      "id": "orcarouter",
+      "name": "OrcaRouter",
+      "homepage": "https://www.orcarouter.ai/",
+      "base_url": "https://api.orcarouter.ai/v1",
+      "categories": [
+        "cloud"
+      ],
+      "free_nature": "daily",
+      "access": {
+        "phone": "unknown",
+        "realname": "unknown",
+        "card": "unknown",
+        "email": "unknown",
+        "student": "unknown"
+      },
+      "limits_text": "10 RPM without top-up (Hy4 preview: 50 RPM)；50 requests/day without top-up (Hy4 preview: 250/day), reset at 00:00 UTC",
+      "models": [
+        {
+          "id": "deepseek/deepseek-v4.1-flash-free",
+          "name": "DeepSeek V4.1 Flash (Free)",
+          "context": 1000000,
+          "tools": null,
+          "modalities": [
+            "text"
+          ],
+          "note": "",
+          "status": null,
+          "http_status": null,
+          "latency_ms": null,
+          "checked_at": null
+        },
+        {
+          "id": "deepseek/deepseek-v4-flash-free",
+          "name": "DeepSeek V4 Flash (Free)",
+          "context": 1000000,
+          "tools": null,
+          "modalities": [
+            "text"
+          ],
+          "note": "",
+          "status": null,
+          "http_status": null,
+          "latency_ms": null,
+          "checked_at": null
+        },
+        {
+          "id": "z-ai/glm-5.3-flash-free",
+          "name": "GLM 5.3 Flash (Free)",
+          "context": 1000000,
+          "tools": null,
+          "modalities": [
+            "text"
+          ],
+          "note": "",
+          "status": null,
+          "http_status": null,
+          "latency_ms": null,
+          "checked_at": null
+        },
+        {
+          "id": "tencent/hy4-preview-free",
+          "name": "Tencent Hy4 preview (Free)",
+          "context": 1000000,
+          "tools": null,
+          "modalities": [
+            "text"
+          ],
+          "note": "",
+          "status": null,
+          "http_status": null,
+          "latency_ms": null,
+          "checked_at": null
+        },
+        {
+          "id": "tencent/hy3-free",
+          "name": "Tencent Hy3 (Free)",
+          "context": 256000,
+          "tools": null,
+          "modalities": [
+            "text"
+          ],
+          "note": "",
+          "status": null,
+          "http_status": null,
+          "latency_ms": null,
+          "checked_at": null
+        }
+      ],
+      "verified_at": "",
+      "sources": [
+        "https://free-llm.com/catalog.json"
+      ],
+      "notes": "free-llm.com 官方 JSON 目录（含免费模型与限额）",
+      "region": "unknown",
+      "env": "",
+      "api_style": "openai",
+      "keyless": false,
+      "gateway": false,
+      "limits": {
+        "rpm": null,
+        "rpd": null,
+        "tpm": null,
+        "tpd": null
+      },
+      "headers": {}
+    },
+    {
+      "id": "plugsky",
+      "name": "Plugsky",
+      "homepage": "https://plugsky.com/",
+      "base_url": "https://api.plugsky.com/v1",
+      "categories": [
+        "api"
+      ],
+      "free_nature": "permanent",
+      "access": {
+        "phone": "unknown",
+        "realname": "unknown",
+        "card": "unknown",
+        "email": "unknown",
+        "student": "unknown"
+      },
+      "limits_text": "30 RPM；500 requests/day (about 100/day for accounts created from 2 Nov 2026)",
+      "models": [
+        {
+          "id": "plugsky-micro",
+          "name": "plugsky-micro",
+          "context": 262144,
+          "tools": null,
+          "modalities": [
+            "text"
+          ],
+          "note": "",
+          "status": null,
+          "http_status": null,
+          "latency_ms": null,
+          "checked_at": null
+        },
+        {
+          "id": "plugsky-lite",
+          "name": "plugsky-lite",
+          "context": 262144,
+          "tools": null,
+          "modalities": [
+            "text"
+          ],
+          "note": "",
+          "status": null,
+          "http_status": null,
+          "latency_ms": null,
+          "checked_at": null
+        }
+      ],
+      "verified_at": "",
+      "sources": [
+        "https://free-llm.com/catalog.json"
+      ],
+      "notes": "free-llm.com 官方 JSON 目录（含免费模型与限额）",
+      "region": "unknown",
+      "env": "",
+      "api_style": "openai",
+      "keyless": false,
+      "gateway": false,
+      "limits": {
+        "rpm": null,
+        "rpd": null,
+        "tpm": null,
+        "tpd": null
+      },
+      "headers": {}
+    },
+    {
+      "id": "runcrate",
+      "name": "Runcrate (free inference)",
+      "homepage": "https://www.runcrate.ai/inference/free",
+      "base_url": "https://api.runcrate.ai/v1",
+      "categories": [
+        "api"
+      ],
+      "free_nature": "daily",
+      "access": {
+        "phone": "unknown",
+        "realname": "unknown",
+        "card": "unknown",
+        "email": "unknown",
+        "student": "unknown"
+      },
+      "limits_text": "See provider；See provider",
+      "models": [
+        {
+          "id": "openai/gpt-oss-120b",
+          "name": "gpt-oss 120B",
+          "context": null,
+          "tools": null,
+          "modalities": [
+            "text"
+          ],
+          "note": "",
+          "status": null,
+          "http_status": null,
+          "latency_ms": null,
+          "checked_at": null
+        },
+        {
+          "id": "Qwen/Qwen3.8-Flash",
+          "name": "Qwen3.8 Flash",
+          "context": null,
+          "tools": null,
+          "modalities": [
+            "text"
+          ],
+          "note": "",
+          "status": null,
+          "http_status": null,
+          "latency_ms": null,
+          "checked_at": null
+        }
+      ],
+      "verified_at": "",
+      "sources": [
+        "https://free-llm.com/catalog.json"
+      ],
+      "notes": "free-llm.com 官方 JSON 目录（含免费模型与限额）",
+      "region": "unknown",
+      "env": "",
+      "api_style": "openai",
+      "keyless": false,
+      "gateway": false,
+      "limits": {
+        "rpm": null,
+        "rpd": null,
+        "tpm": null,
+        "tpd": null
+      },
+      "headers": {}
+    },
+    {
+      "id": "uncensoredlabs",
+      "name": "UncensoredLabs",
+      "homepage": "https://uncensoredlabs.dev/",
+      "base_url": "https://uncensoredlabs.dev/v1",
+      "categories": [
+        "api"
+      ],
+      "free_nature": "one_time",
+      "access": {
+        "phone": "unknown",
+        "realname": "unknown",
+        "card": "unknown",
+        "email": "unknown",
+        "student": "unknown"
+      },
+      "limits_text": "Not published (HTTP 429 with Retry-After when limited)；No daily quota published",
+      "models": [
+        {
+          "id": "deepseek-v4.1-flash-fast",
+          "name": "DeepSeek V4.1 Flash 1017",
+          "context": 1000000,
+          "tools": null,
+          "modalities": [
+            "text"
+          ],
+          "note": "",
+          "status": null,
+          "http_status": null,
+          "latency_ms": null,
+          "checked_at": null
+        },
+        {
+          "id": "deepseek-v4.1-flash-1017-abliterated",
+          "name": "DeepSeek V4.1 Flash 1017 Abliterated",
+          "context": 1000000,
+          "tools": null,
+          "modalities": [
+            "text"
+          ],
+          "note": "",
+          "status": null,
+          "http_status": null,
+          "latency_ms": null,
+          "checked_at": null
+        },
+        {
+          "id": "deepseek-v4.1-flash-abliterated-fast",
+          "name": "DeepSeek V4.1 Flash 1017 Fast Abliterated",
+          "context": 1000000,
+          "tools": null,
+          "modalities": [
+            "text"
+          ],
+          "note": "",
+          "status": null,
+          "http_status": null,
+          "latency_ms": null,
+          "checked_at": null
+        },
+        {
+          "id": "minimax-m3.1-flash",
+          "name": "MiniMax M3.1 Flash",
+          "context": 1000000,
+          "tools": null,
+          "modalities": [
+            "text"
+          ],
+          "note": "",
+          "status": null,
+          "http_status": null,
+          "latency_ms": null,
+          "checked_at": null
+        },
+        {
+          "id": "kimi-k3.1-pro",
+          "name": "Kimi K3.1 Pro",
+          "context": 1000000,
+          "tools": null,
+          "modalities": [
+            "text"
+          ],
+          "note": "",
+          "status": null,
+          "http_status": null,
+          "latency_ms": null,
+          "checked_at": null
+        },
+        {
+          "id": "kimi-k3.1-pro-abliterated",
+          "name": "Kimi K3.1 Pro Abliterated",
+          "context": 1000000,
+          "tools": null,
+          "modalities": [
+            "text"
+          ],
+          "note": "",
+          "status": null,
+          "http_status": null,
+          "latency_ms": null,
+          "checked_at": null
+        },
+        {
+          "id": "glm-5.3-abliterated",
+          "name": "GLM-5.3 Abliterated",
+          "context": 1000000,
+          "tools": null,
+          "modalities": [
+            "text"
+          ],
+          "note": "",
+          "status": null,
+          "http_status": null,
+          "latency_ms": null,
+          "checked_at": null
+        },
+        {
+          "id": "glm-5.3-flash-abliterated",
+          "name": "GLM-5.3 Flash Abliterated",
+          "context": 1000000,
+          "tools": null,
+          "modalities": [
+            "text"
+          ],
+          "note": "",
+          "status": null,
+          "http_status": null,
+          "latency_ms": null,
+          "checked_at": null
+        }
+      ],
+      "verified_at": "",
+      "sources": [
+        "https://free-llm.com/catalog.json"
+      ],
+      "notes": "free-llm.com 官方 JSON 目录（含免费模型与限额）",
+      "region": "unknown",
+      "env": "",
+      "api_style": "openai",
+      "keyless": false,
+      "gateway": false,
+      "limits": {
+        "rpm": null,
+        "rpd": null,
+        "tpm": null,
+        "tpd": null
+      },
+      "headers": {}
+    },
+    {
+      "id": "vaaya",
+      "name": "Vaaya",
+      "homepage": "https://vaaya.ai/",
+      "base_url": "https://vaaya.ai/api/llm/v1",
+      "categories": [
+        "cloud"
+      ],
+      "free_nature": "permanent",
+      "access": {
+        "phone": "unknown",
+        "realname": "unknown",
+        "card": "unknown",
+        "email": "unknown",
+        "student": "unknown"
+      },
+      "limits_text": "30 requests per minute；200,000 tokens per day, shared across free models",
+      "models": [
+        {
+          "id": "vaaya/free",
+          "name": "Vaaya Free (default: GPT-OSS 120B)",
+          "context": 131000,
+          "tools": null,
+          "modalities": [
+            "text"
+          ],
+          "note": "",
+          "status": null,
+          "http_status": null,
+          "latency_ms": null,
+          "checked_at": null
+        },
+        {
+          "id": "openai/gpt-oss-120b:free",
+          "name": "GPT-OSS 120B",
+          "context": 131000,
+          "tools": null,
+          "modalities": [
+            "text"
+          ],
+          "note": "",
+          "status": null,
+          "http_status": null,
+          "latency_ms": null,
+          "checked_at": null
+        },
+        {
+          "id": "deepseek/deepseek-v4-flash:free",
+          "name": "DeepSeek V4 Flash",
+          "context": 1000000,
+          "tools": null,
+          "modalities": [
+            "text"
+          ],
+          "note": "",
+          "status": null,
+          "http_status": null,
+          "latency_ms": null,
+          "checked_at": null
+        },
+        {
+          "id": "google/gemma-4-26b-a4b-it:free",
+          "name": "Gemma 4 26B",
+          "context": 262000,
+          "tools": null,
+          "modalities": [
+            "text"
+          ],
+          "note": "",
+          "status": null,
+          "http_status": null,
+          "latency_ms": null,
+          "checked_at": null
+        },
+        {
+          "id": "openai/gpt-oss-20b:free",
+          "name": "GPT-OSS 20B",
+          "context": 131000,
+          "tools": null,
+          "modalities": [
+            "text"
+          ],
+          "note": "",
+          "status": null,
+          "http_status": null,
+          "latency_ms": null,
+          "checked_at": null
+        }
+      ],
+      "verified_at": "",
+      "sources": [
+        "https://free-llm.com/catalog.json"
+      ],
+      "notes": "free-llm.com 官方 JSON 目录（含免费模型与限额）",
+      "region": "unknown",
+      "env": "",
+      "api_style": "openai",
+      "keyless": false,
       "gateway": false,
       "limits": {
         "rpm": null,
