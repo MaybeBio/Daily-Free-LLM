@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T08:38:09Z",
+  "generated_at": "2026-12-15T14:42:28Z",
   "note": "aliases 由 bootstrap 生成并随更新刷新；manual 中的同名别名优先。",
   "aliases": {
     "gpt-oss": [
@@ -228,6 +228,14 @@
       {
         "provider": "nvidia",
         "model": "z-ai/glm-5.3-flash"
+      },
+      {
+        "provider": "openrouter",
+        "model": "z-ai/glm-5.3:free"
+      },
+      {
+        "provider": "openrouter",
+        "model": "~z-ai/glm-latest:free"
       },
       {
         "provider": "pollinations",

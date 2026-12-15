@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-14T08:38:09Z",
+  "updated_at": "2026-12-15T14:42:28Z",
   "note": "唯一事实源。可手动编辑；bootstrap 只补缺，不覆盖已有非空字段（--force 除外）。",
   "providers": [
     {
@@ -15,7 +15,7 @@
       ],
       "region": "global",
       "free_nature": "permanent",
-      "verified_at": "2026-12-14",
+      "verified_at": "2026-12-15",
       "sources": [
         "https://free-llm.com/",
         "https://free-llm.com/catalog.json",
@@ -199,7 +199,7 @@
       ],
       "region": "global",
       "free_nature": "permanent",
-      "verified_at": "2026-12-14",
+      "verified_at": "2026-12-15",
       "sources": [
         "https://aihorde.net",
         "https://free-llm.com/",
@@ -1606,6 +1606,20 @@
           "id": "koboldcpp/Qwen2.5-3B-Instruct",
           "name": "koboldcpp/Qwen2.5-3B-Instruct",
           "context": 4096,
+          "tools": true,
+          "modalities": [
+            "text"
+          ],
+          "note": "",
+          "status": null,
+          "http_status": null,
+          "latency_ms": null,
+          "checked_at": null
+        },
+        {
+          "id": "koboldcpp/L3-8B-Lunaris-v1.i1-IQ4_XS",
+          "name": "koboldcpp/L3-8B-Lunaris-v1.i1-IQ4_XS",
+          "context": 8192,
           "tools": true,
           "modalities": [
             "text"
@@ -4466,7 +4480,7 @@
         "email": "required",
         "student": "unknown"
       },
-      "verified_at": "2026-12-14",
+      "verified_at": "2026-12-15",
       "confidence": "partial",
       "sources": [
         "https://free-llm.com/",
@@ -4947,6 +4961,34 @@
             "image",
             "text",
             "video"
+          ],
+          "note": "OpenRouter 免费模型（prompt/completion 单价均为 0）",
+          "status": null,
+          "http_status": null,
+          "latency_ms": null,
+          "checked_at": null
+        },
+        {
+          "id": "~z-ai/glm-latest:free",
+          "name": "Z.ai: GLM Latest (free)",
+          "context": 1048576,
+          "tools": true,
+          "modalities": [
+            "text"
+          ],
+          "note": "OpenRouter 免费模型（prompt/completion 单价均为 0）",
+          "status": null,
+          "http_status": null,
+          "latency_ms": null,
+          "checked_at": null
+        },
+        {
+          "id": "z-ai/glm-5.3:free",
+          "name": "Z.ai: GLM 5.3 (free)",
+          "context": 1048576,
+          "tools": true,
+          "modalities": [
+            "text"
           ],
           "note": "OpenRouter 免费模型（prompt/completion 单价均为 0）",
           "status": null,
