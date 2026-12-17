@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-17T00:57:55Z",
+  "updated_at": "2026-12-17T22:52:32Z",
   "note": "唯一事实源。可手动编辑；bootstrap 只补缺，不覆盖已有非空字段（--force 除外）。",
   "providers": [
     {
@@ -15,7 +15,7 @@
       ],
       "region": "global",
       "free_nature": "permanent",
-      "verified_at": "2026-12-17",
+      "verified_at": "2026-12-18",
       "sources": [
         "https://free-llm.com/",
         "https://free-llm.com/catalog.json",
@@ -199,7 +199,7 @@
       ],
       "region": "global",
       "free_nature": "permanent",
-      "verified_at": "2026-12-17",
+      "verified_at": "2026-12-18",
       "sources": [
         "https://aihorde.net",
         "https://free-llm.com/",
@@ -1694,6 +1694,34 @@
           "modalities": [
             "text",
             "image"
+          ],
+          "note": "",
+          "status": null,
+          "http_status": null,
+          "latency_ms": null,
+          "checked_at": null
+        },
+        {
+          "id": "koboldcpp/Qwen3-Coder-Next",
+          "name": "koboldcpp/Qwen3-Coder-Next",
+          "context": 32768,
+          "tools": true,
+          "modalities": [
+            "text"
+          ],
+          "note": "",
+          "status": null,
+          "http_status": null,
+          "latency_ms": null,
+          "checked_at": null
+        },
+        {
+          "id": "koboldcpp/Qwen2.5-0.5B-Instruct",
+          "name": "koboldcpp/Qwen2.5-0.5B-Instruct",
+          "context": 2048,
+          "tools": true,
+          "modalities": [
+            "text"
           ],
           "note": "",
           "status": null,
@@ -4551,7 +4579,7 @@
         "email": "required",
         "student": "unknown"
       },
-      "verified_at": "2026-12-17",
+      "verified_at": "2026-12-18",
       "confidence": "partial",
       "sources": [
         "https://free-llm.com/",

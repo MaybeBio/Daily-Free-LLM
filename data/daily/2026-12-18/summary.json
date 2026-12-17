@@ -1,0 +1,92 @@
+{
+  "date": "2026-12-18",
+  "generated_at": "2026-12-17T22:52:32Z",
+  "registry": {
+    "providers": 194,
+    "models": 894,
+    "gateway_providers": 26,
+    "categories": {
+      "api": 118,
+      "cloud": 52,
+      "agent": 16,
+      "student": 6,
+      "chat": 13,
+      "event": 8,
+      "signin": 8,
+      "gpu": 3,
+      "gray": 3
+    }
+  },
+  "sources": [
+    {
+      "id": "openrouter-models",
+      "name": "OpenRouter 免费模型目录",
+      "ok": true,
+      "items": 17,
+      "baseline": false,
+      "added": 0,
+      "removed": 0
+    },
+    {
+      "id": "pollinations-models",
+      "name": "Pollinations 匿名模型目录",
+      "ok": true,
+      "items": 5,
+      "baseline": false,
+      "added": 0,
+      "removed": 0
+    },
+    {
+      "id": "aihorde-models",
+      "name": "AI Horde 免 key 模型目录",
+      "ok": true,
+      "items": 28,
+      "baseline": false,
+      "added": 3,
+      "removed": 6
+    },
+    {
+      "id": "freellm-net",
+      "name": "freellm.net 免费模型目录",
+      "ok": true,
+      "items": 31,
+      "baseline": false,
+      "added": 0,
+      "removed": 0
+    },
+    {
+      "id": "free-llm-com",
+      "name": "free-llm.com 渠道目录",
+      "ok": false,
+      "error": "内容异常: 0 < 30"
+    },
+    {
+      "id": "free-llm-catalog",
+      "name": "free-llm.com 官方 JSON 目录",
+      "ok": false,
+      "error": "HTTP 403"
+    }
+  ],
+  "changes": [
+    {
+      "at": "2026-12-17T22:52:26Z",
+      "source": "aihorde-models",
+      "name": "AI Horde 免 key 模型目录",
+      "added_count": 3,
+      "removed_count": 6,
+      "added": [
+        "koboldcpp/Qwen 3.5-4B",
+        "koboldcpp/Qwen2.5-0.5B-Instruct",
+        "koboldcpp/Qwen3-Coder-Next"
+      ],
+      "removed": [
+        "koboldcpp/Gemma-4-E4B-Uncensored-HauhauCS-Aggressive-Q2_K_P",
+        "koboldcpp/LFM3-1.7B-Q8_0.gguf",
+        "koboldcpp/Qwen3-1.7B-Q8_0",
+        "koboldcpp/Qwen3.5-2B",
+        "koboldcpp/Qwen3.5-35B-A3B-heretic-v2",
+        "koboldcpp/Qwen4-35B-A3B-RP-Uncensored.Q8_0"
+      ]
+    }
+  ]
+}

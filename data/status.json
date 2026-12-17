@@ -1,2982 +1,2999 @@
 {
-  "generated_at": "2026-12-17T00:58:17Z",
-  "generated_at_cst": "2026-12-17 08:58:17",
+  "generated_at": "2026-12-17T22:53:05Z",
+  "generated_at_cst": "2026-12-18 06:53:05",
   "summary": {
     "providers_checked": 26,
-    "models_checked": 430,
+    "models_checked": 432,
     "status_counts": {
-      "ok": 10,
-      "error": 4,
-      "not_found": 17,
-      "rate_limited": 58,
-      "server_error": 24,
-      "network_error": 2,
+      "ok": 7,
+      "not_found": 14,
+      "error": 3,
+      "server_error": 41,
+      "rate_limited": 47,
+      "bad_request": 1,
+      "network_error": 4,
       "skipped": 315
     }
   },
   "providers": {
     "pollinations": {
       "status": "ok",
-      "checked_at": "2026-12-17T00:57:56Z",
+      "checked_at": "2026-12-17T22:52:33Z",
       "models": {
         "openai-fast": {
           "status": "ok",
           "http_status": 200,
-          "latency_ms": 303,
+          "latency_ms": 273,
           "message": "",
-          "checked_at": "2026-12-17T00:57:55Z",
+          "checked_at": "2026-12-17T22:52:33Z",
           "model": "openai-fast"
         },
         "openai": {
           "status": "ok",
           "http_status": 200,
-          "latency_ms": 306,
+          "latency_ms": 273,
           "message": "",
-          "checked_at": "2026-12-17T00:57:55Z",
+          "checked_at": "2026-12-17T22:52:33Z",
           "model": "openai"
-        },
-        "moonshotai/kimi-k2.6": {
-          "status": "error",
-          "http_status": 402,
-          "latency_ms": 373,
-          "message": "Free limit reached: 1 reply every 45 seconds per network. Retry after 45s, or get unlimited replies with a Pollinations API key at https://enter.pollinations.ai/?ref=text",
-          "checked_at": "2026-12-17T00:57:55Z",
-          "model": "moonshotai/kimi-k2.6"
-        },
-        "openai/gpt-oss-20b": {
-          "status": "not_found",
-          "http_status": 404,
-          "latency_ms": 378,
-          "message": "Model \"openai/gpt-oss-20b\" isn't on the Classic API. Free models: https://text.pollinations.ai/models. Every model we offer is on https://enter.pollinations.ai/?ref=text",
-          "checked_at": "2026-12-17T00:57:55Z",
-          "model": "openai/gpt-oss-20b"
         },
         "gpt-oss": {
           "status": "ok",
           "http_status": 200,
-          "latency_ms": 452,
+          "latency_ms": 317,
           "message": "",
-          "checked_at": "2026-12-17T00:57:56Z",
+          "checked_at": "2026-12-17T22:52:33Z",
           "model": "gpt-oss"
-        },
-        "mistralai/mistral-large-3": {
-          "status": "error",
-          "http_status": 402,
-          "latency_ms": 470,
-          "message": "Free limit reached: 1 reply every 45 seconds per network. Retry after 45s, or get unlimited replies with a Pollinations API key at https://enter.pollinations.ai/?ref=text",
-          "checked_at": "2026-12-17T00:57:56Z",
-          "model": "mistralai/mistral-large-3"
-        },
-        "gpt-oss-20b": {
-          "status": "ok",
-          "http_status": 200,
-          "latency_ms": 499,
-          "message": "",
-          "checked_at": "2026-12-17T00:57:56Z",
-          "model": "gpt-oss-20b"
         },
         "ovh-reasoning": {
           "status": "ok",
           "http_status": 200,
-          "latency_ms": 508,
+          "latency_ms": 324,
           "message": "",
-          "checked_at": "2026-12-17T00:57:56Z",
+          "checked_at": "2026-12-17T22:52:33Z",
           "model": "ovh-reasoning"
         },
-        "z-ai/glm-5.3-flash": {
-          "status": "error",
-          "http_status": 402,
-          "latency_ms": 237,
-          "message": "Free limit reached: 1 reply every 45 seconds per network. Retry after 45s, or get unlimited replies with a Pollinations API key at https://enter.pollinations.ai/?ref=text",
-          "checked_at": "2026-12-17T00:57:56Z",
-          "model": "z-ai/glm-5.3-flash"
+        "gpt-oss-20b": {
+          "status": "ok",
+          "http_status": 200,
+          "latency_ms": 658,
+          "message": "",
+          "checked_at": "2026-12-17T22:52:33Z",
+          "model": "gpt-oss-20b"
+        },
+        "moonshotai/kimi-k2.6": {
+          "status": "not_found",
+          "http_status": 404,
+          "latency_ms": 757,
+          "message": "Model \"moonshotai/kimi-k2.6\" isn't on the Classic API. Free models: https://text.pollinations.ai/models. Every model we offer is on https://enter.pollinations.ai/?ref=text",
+          "checked_at": "2026-12-17T22:52:33Z",
+          "model": "moonshotai/kimi-k2.6"
         },
         "deepseek/deepseek-v4-flash": {
           "status": "error",
           "http_status": 402,
-          "latency_ms": 301,
+          "latency_ms": 494,
           "message": "Free limit reached: 1 reply every 45 seconds per network. Retry after 45s, or get unlimited replies with a Pollinations API key at https://enter.pollinations.ai/?ref=text",
-          "checked_at": "2026-12-17T00:57:56Z",
+          "checked_at": "2026-12-17T22:52:33Z",
           "model": "deepseek/deepseek-v4-flash"
+        },
+        "mistralai/mistral-large-3": {
+          "status": "error",
+          "http_status": 402,
+          "latency_ms": 761,
+          "message": "Free limit reached: 1 reply every 45 seconds per network. Retry after 45s, or get unlimited replies with a Pollinations API key at https://enter.pollinations.ai/?ref=text",
+          "checked_at": "2026-12-17T22:52:33Z",
+          "model": "mistralai/mistral-large-3"
+        },
+        "z-ai/glm-5.3-flash": {
+          "status": "server_error",
+          "http_status": 503,
+          "latency_ms": 508,
+          "message": "The Classic API is at its limit right now. Retry after 10s, or get full access to every model with a Pollinations API key at https://enter.pollinations.ai/?ref=text",
+          "checked_at": "2026-12-17T22:52:33Z",
+          "model": "z-ai/glm-5.3-flash"
+        },
+        "openai/gpt-oss-20b": {
+          "status": "error",
+          "http_status": 402,
+          "latency_ms": 778,
+          "message": "Free limit reached: 1 reply every 45 seconds per network. Retry after 45s, or get unlimited replies with a Pollinations API key at https://enter.pollinations.ai/?ref=text",
+          "checked_at": "2026-12-17T22:52:33Z",
+          "model": "openai/gpt-oss-20b"
         }
       }
     },
     "aihorde": {
       "status": "ok",
-      "checked_at": "2026-12-17T00:58:17Z",
+      "checked_at": "2026-12-17T22:53:05Z",
       "models": {
-        "koboldcpp/debug-gemma-4-E2B-Queen-it-qat-q4_0-unquantized.i1-Q4_K_M": {
-          "status": "rate_limited",
-          "http_status": 429,
-          "latency_ms": 628,
-          "message": "2 per 1 second",
-          "checked_at": "2026-12-17T00:57:56Z",
-          "model": "koboldcpp/debug-gemma-4-E2B-Queen-it-qat-q4_0-unquantized.i1-Q4_K_M"
-        },
-        "koboldcpp/Gemma-4-E4B-Uncensored-HauhauCS-Aggressive-Q4_K_M": {
-          "status": "rate_limited",
-          "http_status": 429,
-          "latency_ms": 628,
-          "message": "2 per 1 second",
-          "checked_at": "2026-12-17T00:57:56Z",
-          "model": "koboldcpp/Gemma-4-E4B-Uncensored-HauhauCS-Aggressive-Q4_K_M"
-        },
         "koboldcpp/L3-8B-Stheno-v3.2-Q4_K_M-imat": {
           "status": "server_error",
           "http_status": 503,
-          "latency_ms": 631,
+          "latency_ms": 790,
           "message": "This front holds its maximum of open requests for this client or in total; retry shortly.",
-          "checked_at": "2026-12-17T00:57:56Z",
+          "checked_at": "2026-12-17T22:52:34Z",
           "model": "koboldcpp/L3-8B-Stheno-v3.2-Q4_K_M-imat"
         },
-        "koboldcpp/Gemma-4-E4B-it-Ultra-Uncensored-Heretic": {
+        "koboldcpp/L3-8B-Stheno-v3.2": {
           "status": "server_error",
           "http_status": 503,
-          "latency_ms": 633,
+          "latency_ms": 791,
           "message": "This front holds its maximum of open requests for this client or in total; retry shortly.",
-          "checked_at": "2026-12-17T00:57:56Z",
-          "model": "koboldcpp/Gemma-4-E4B-it-Ultra-Uncensored-Heretic"
-        },
-        "koboldcpp/debug-Vesper-26B-A4B-Nocturne.i1-Q4_K_M_hb16": {
-          "status": "rate_limited",
-          "http_status": 429,
-          "latency_ms": 658,
-          "message": "2 per 1 second",
-          "checked_at": "2026-12-17T00:57:56Z",
-          "model": "koboldcpp/debug-Vesper-26B-A4B-Nocturne.i1-Q4_K_M_hb16"
-        },
-        "koboldcpp/L3-8B-Stheno-v3.2": {
-          "status": "rate_limited",
-          "http_status": 429,
-          "latency_ms": 658,
-          "message": "2 per 1 second",
-          "checked_at": "2026-12-17T00:57:56Z",
+          "checked_at": "2026-12-17T22:52:34Z",
           "model": "koboldcpp/L3-8B-Stheno-v3.2"
         },
         "koboldcpp/gemma-4-31B-it": {
           "status": "server_error",
           "http_status": 503,
-          "latency_ms": 672,
-          "message": "No worker is currently serving the model 'koboldcpp/gemma-4-31B-it'. Retry later.",
-          "checked_at": "2026-12-17T00:57:56Z",
+          "latency_ms": 805,
+          "message": "This front holds its maximum of open requests for this client or in total; retry shortly.",
+          "checked_at": "2026-12-17T22:52:34Z",
           "model": "koboldcpp/gemma-4-31B-it"
         },
-        "koboldcpp/Qwen3.5-4B": {
+        "koboldcpp/debug-Vesper-26B-A4B-Nocturne.i1-Q4_K_M_hb16": {
           "status": "rate_limited",
           "http_status": 429,
-          "latency_ms": 672,
+          "latency_ms": 859,
           "message": "2 per 1 second",
-          "checked_at": "2026-12-17T00:57:57Z",
-          "model": "koboldcpp/Qwen3.5-4B"
+          "checked_at": "2026-12-17T22:52:34Z",
+          "model": "koboldcpp/debug-Vesper-26B-A4B-Nocturne.i1-Q4_K_M_hb16"
         },
-        "koboldcpp/Llama-3.2-3B-Instruct": {
+        "koboldcpp/Gemma-4-E4B-Uncensored-HauhauCS-Aggressive-Q4_K_M": {
           "status": "rate_limited",
           "http_status": 429,
-          "latency_ms": 682,
+          "latency_ms": 870,
           "message": "2 per 1 second",
-          "checked_at": "2026-12-17T00:57:57Z",
-          "model": "koboldcpp/Llama-3.2-3B-Instruct"
+          "checked_at": "2026-12-17T22:52:34Z",
+          "model": "koboldcpp/Gemma-4-E4B-Uncensored-HauhauCS-Aggressive-Q4_K_M"
+        },
+        "koboldcpp/Gemma-4-E4B-it-Ultra-Uncensored-Heretic": {
+          "status": "rate_limited",
+          "http_status": 429,
+          "latency_ms": 876,
+          "message": "2 per 1 second",
+          "checked_at": "2026-12-17T22:52:34Z",
+          "model": "koboldcpp/Gemma-4-E4B-it-Ultra-Uncensored-Heretic"
+        },
+        "koboldcpp/debug-gemma-4-E2B-Queen-it-qat-q4_0-unquantized.i1-Q4_K_M": {
+          "status": "not_found",
+          "http_status": 404,
+          "latency_ms": 1001,
+          "message": "The model 'koboldcpp/debug-gemma-4-E2B-Queen-it-qat-q4_0-unquantized.i1-Q4_K_M' is not known to this horde: the text model reference does not list it and no online worker serves ch",
+          "checked_at": "2026-12-17T22:52:34Z",
+          "model": "koboldcpp/debug-gemma-4-E2B-Queen-it-qat-q4_0-unquantized.i1-Q4_K_M"
         },
         "koboldcpp/Llama-3-Lumimaid-8B-v0.1": {
           "status": "rate_limited",
           "http_status": 429,
-          "latency_ms": 683,
+          "latency_ms": 692,
           "message": "2 per 1 second",
-          "checked_at": "2026-12-17T00:57:57Z",
+          "checked_at": "2026-12-17T22:52:35Z",
           "model": "koboldcpp/Llama-3-Lumimaid-8B-v0.1"
         },
-        "lmstudio/Qwen3.5-9B": {
+        "koboldcpp/Llama-3.2-3B-Instruct": {
           "status": "rate_limited",
           "http_status": 429,
-          "latency_ms": 750,
+          "latency_ms": 693,
           "message": "2 per 1 second",
-          "checked_at": "2026-12-17T00:57:57Z",
-          "model": "lmstudio/Qwen3.5-9B"
-        },
-        "koboldcpp/Sao10K/L3-8B-Stheno-v3.2": {
-          "status": "rate_limited",
-          "http_status": 429,
-          "latency_ms": 754,
-          "message": "2 per 1 second",
-          "checked_at": "2026-12-17T00:57:57Z",
-          "model": "koboldcpp/Sao10K/L3-8B-Stheno-v3.2"
+          "checked_at": "2026-12-17T22:52:35Z",
+          "model": "koboldcpp/Llama-3.2-3B-Instruct"
         },
         "koboldcpp/mini-magnum-12b-v1.1": {
           "status": "rate_limited",
           "http_status": 429,
-          "latency_ms": 787,
+          "latency_ms": 804,
           "message": "2 per 1 second",
-          "checked_at": "2026-12-17T00:57:57Z",
+          "checked_at": "2026-12-17T22:52:35Z",
           "model": "koboldcpp/mini-magnum-12b-v1.1"
+        },
+        "koboldcpp/Sao10K/L3-8B-Stheno-v3.2": {
+          "status": "rate_limited",
+          "http_status": 429,
+          "latency_ms": 738,
+          "message": "2 per 1 second",
+          "checked_at": "2026-12-17T22:52:35Z",
+          "model": "koboldcpp/Sao10K/L3-8B-Stheno-v3.2"
+        },
+        "lmstudio/Qwen3.5-9B": {
+          "status": "rate_limited",
+          "http_status": 429,
+          "latency_ms": 733,
+          "message": "2 per 1 second",
+          "checked_at": "2026-12-17T22:52:35Z",
+          "model": "lmstudio/Qwen3.5-9B"
         },
         "TheDrummer/Behemoth-128B-v3": {
           "status": "rate_limited",
           "http_status": 429,
-          "latency_ms": 763,
+          "latency_ms": 610,
           "message": "2 per 1 second",
-          "checked_at": "2026-12-17T00:57:57Z",
+          "checked_at": "2026-12-17T22:52:35Z",
           "model": "TheDrummer/Behemoth-128B-v3"
         },
-        "aphrodite/TheDrummer/Behemoth-128B-v3": {
-          "status": "server_error",
-          "http_status": 503,
-          "latency_ms": 666,
-          "message": "No worker is currently serving the model 'aphrodite/TheDrummer/Behemoth-128B-v3'. Retry later.",
-          "checked_at": "2026-12-17T00:57:58Z",
-          "model": "aphrodite/TheDrummer/Behemoth-128B-v3"
-        },
-        "koboldcpp/gemma-3-4b-it-Q4_K_M": {
+        "koboldcpp/Qwen3.5-4B": {
           "status": "rate_limited",
           "http_status": 429,
-          "latency_ms": 668,
+          "latency_ms": 837,
           "message": "2 per 1 second",
-          "checked_at": "2026-12-17T00:57:58Z",
+          "checked_at": "2026-12-17T22:52:35Z",
+          "model": "koboldcpp/Qwen3.5-4B"
+        },
+        "koboldcpp/gemma-3-4b-it-Q4_K_M": {
+          "status": "server_error",
+          "http_status": 503,
+          "latency_ms": 596,
+          "message": "This front holds its maximum of open requests for this client or in total; retry shortly.",
+          "checked_at": "2026-12-17T22:52:36Z",
           "model": "koboldcpp/gemma-3-4b-it-Q4_K_M"
+        },
+        "koboldcpp/Phi-3.5-mini-instruct": {
+          "status": "server_error",
+          "http_status": 503,
+          "latency_ms": 596,
+          "message": "This front holds its maximum of open requests for this client or in total; retry shortly.",
+          "checked_at": "2026-12-17T22:52:36Z",
+          "model": "koboldcpp/Phi-3.5-mini-instruct"
+        },
+        "koboldcpp/L3-Super-Nova-RP-8B": {
+          "status": "rate_limited",
+          "http_status": 429,
+          "latency_ms": 617,
+          "message": "2 per 1 second",
+          "checked_at": "2026-12-17T22:52:36Z",
+          "model": "koboldcpp/L3-Super-Nova-RP-8B"
         },
         "koboldcpp/Qwen3-0.6B": {
           "status": "rate_limited",
           "http_status": 429,
           "latency_ms": 619,
           "message": "2 per 1 second",
-          "checked_at": "2026-12-17T00:57:58Z",
+          "checked_at": "2026-12-17T22:52:36Z",
           "model": "koboldcpp/Qwen3-0.6B"
-        },
-        "koboldcpp/L3-Super-Nova-RP-8B": {
-          "status": "rate_limited",
-          "http_status": 429,
-          "latency_ms": 630,
-          "message": "2 per 1 second",
-          "checked_at": "2026-12-17T00:57:58Z",
-          "model": "koboldcpp/L3-Super-Nova-RP-8B"
         },
         "koboldcpp/Qwen3-1.7B": {
           "status": "rate_limited",
           "http_status": 429,
-          "latency_ms": 604,
+          "latency_ms": 609,
           "message": "2 per 1 second",
-          "checked_at": "2026-12-17T00:57:58Z",
+          "checked_at": "2026-12-17T22:52:36Z",
           "model": "koboldcpp/Qwen3-1.7B"
         },
-        "koboldcpp/Phi-3.5-mini-instruct": {
+        "aphrodite/TheDrummer/Behemoth-128B-v3": {
           "status": "server_error",
           "http_status": 503,
-          "latency_ms": 627,
+          "latency_ms": 823,
+          "message": "No worker is currently serving the model 'aphrodite/TheDrummer/Behemoth-128B-v3'. Retry later.",
+          "checked_at": "2026-12-17T22:52:36Z",
+          "model": "aphrodite/TheDrummer/Behemoth-128B-v3"
+        },
+        "koboldcpp/Cydonia-24B-v4zg-Q4_K_M": {
+          "status": "server_error",
+          "http_status": 503,
+          "latency_ms": 671,
           "message": "This front holds its maximum of open requests for this client or in total; retry shortly.",
-          "checked_at": "2026-12-17T00:57:58Z",
-          "model": "koboldcpp/Phi-3.5-mini-instruct"
+          "checked_at": "2026-12-17T22:52:36Z",
+          "model": "koboldcpp/Cydonia-24B-v4zg-Q4_K_M"
         },
-        "koboldcpp/Qwen3-4B": {
-          "status": "rate_limited",
-          "http_status": 429,
-          "latency_ms": 672,
-          "message": "2 per 1 second",
-          "checked_at": "2026-12-17T00:57:58Z",
-          "model": "koboldcpp/Qwen3-4B"
-        },
-        "koboldcpp/DeepSeek-V4-Pro-Qwen3.5-9B-UNCENSORED-heretic-i1": {
-          "status": "rate_limited",
-          "http_status": 429,
-          "latency_ms": 745,
-          "message": "2 per 1 second",
-          "checked_at": "2026-12-17T00:57:58Z",
-          "model": "koboldcpp/DeepSeek-V4-Pro-Qwen3.5-9B-UNCENSORED-heretic-i1"
+        "koboldcpp/Qwen3-14B": {
+          "status": "server_error",
+          "http_status": 503,
+          "latency_ms": 677,
+          "message": "This front holds its maximum of open requests for this client or in total; retry shortly.",
+          "checked_at": "2026-12-17T22:52:36Z",
+          "model": "koboldcpp/Qwen3-14B"
         },
         "koboldcpp/gemma-4-E4B-it": {
           "status": "rate_limited",
           "http_status": 429,
-          "latency_ms": 742,
+          "latency_ms": 781,
           "message": "2 per 1 second",
-          "checked_at": "2026-12-17T00:57:58Z",
+          "checked_at": "2026-12-17T22:52:36Z",
           "model": "koboldcpp/gemma-4-E4B-it"
         },
-        "koboldcpp/Qwen3-14B": {
+        "koboldcpp/DeepSeek-V4-Pro-Qwen3.5-9B-UNCENSORED-heretic-i1": {
           "status": "rate_limited",
           "http_status": 429,
-          "latency_ms": 764,
+          "latency_ms": 807,
           "message": "2 per 1 second",
-          "checked_at": "2026-12-17T00:57:59Z",
-          "model": "koboldcpp/Qwen3-14B"
-        },
-        "koboldcpp/Cydonia-24B-v4zg-Q4_K_M": {
-          "status": "rate_limited",
-          "http_status": 429,
-          "latency_ms": 771,
-          "message": "2 per 1 second",
-          "checked_at": "2026-12-17T00:57:59Z",
-          "model": "koboldcpp/Cydonia-24B-v4zg-Q4_K_M"
+          "checked_at": "2026-12-17T22:52:36Z",
+          "model": "koboldcpp/DeepSeek-V4-Pro-Qwen3.5-9B-UNCENSORED-heretic-i1"
         },
         "koboldcpp/Rocinante-XL-16B-v1": {
           "status": "rate_limited",
           "http_status": 429,
-          "latency_ms": 865,
+          "latency_ms": 820,
           "message": "2 per 1 second",
-          "checked_at": "2026-12-17T00:57:59Z",
+          "checked_at": "2026-12-17T22:52:36Z",
           "model": "koboldcpp/Rocinante-XL-16B-v1"
         },
-        "lmstudio/Qwen3.6-35B-A3B": {
+        "koboldcpp/Qwen3-4B": {
           "status": "rate_limited",
           "http_status": 429,
-          "latency_ms": 705,
+          "latency_ms": 837,
           "message": "2 per 1 second",
-          "checked_at": "2026-12-17T00:57:59Z",
+          "checked_at": "2026-12-17T22:52:36Z",
+          "model": "koboldcpp/Qwen3-4B"
+        },
+        "koboldcpp/Glistening-Gem-31B-v2.2.IQ4_XS": {
+          "status": "server_error",
+          "http_status": 503,
+          "latency_ms": 1012,
+          "message": "This front holds its maximum of open requests for this client or in total; retry shortly.",
+          "checked_at": "2026-12-17T22:52:37Z",
+          "model": "koboldcpp/Glistening-Gem-31B-v2.2.IQ4_XS"
+        },
+        "Nimbz/Gemma-4-Dark-Orthia-31B": {
+          "status": "server_error",
+          "http_status": 503,
+          "latency_ms": 965,
+          "message": "This front holds its maximum of open requests for this client or in total; retry shortly.",
+          "checked_at": "2026-12-17T22:52:37Z",
+          "model": "Nimbz/Gemma-4-Dark-Orthia-31B"
+        },
+        "lmstudio/Qwen3.6-35B-A3B": {
+          "status": "server_error",
+          "http_status": 503,
+          "latency_ms": 1055,
+          "message": "This front holds its maximum of open requests for this client or in total; retry shortly.",
+          "checked_at": "2026-12-17T22:52:37Z",
           "model": "lmstudio/Qwen3.6-35B-A3B"
         },
         "koboldcpp/Qwen/Qwen2.5-0.5B": {
           "status": "rate_limited",
           "http_status": 429,
-          "latency_ms": 658,
+          "latency_ms": 1097,
           "message": "2 per 1 second",
-          "checked_at": "2026-12-17T00:57:59Z",
+          "checked_at": "2026-12-17T22:52:37Z",
           "model": "koboldcpp/Qwen/Qwen2.5-0.5B"
         },
         "koboldcpp/TheDrummer/Rocinante-XL-16B-v1": {
-          "status": "server_error",
-          "http_status": 503,
-          "latency_ms": 654,
-          "message": "This front holds its maximum of open requests for this client or in total; retry shortly.",
-          "checked_at": "2026-12-17T00:57:59Z",
+          "status": "not_found",
+          "http_status": 404,
+          "latency_ms": 1079,
+          "message": "The model 'koboldcpp/TheDrummer/Rocinante-XL-16B-v1' is not known to this horde: the text model reference does not list it and no online worker serves chat jobs with it.",
+          "checked_at": "2026-12-17T22:52:37Z",
           "model": "koboldcpp/TheDrummer/Rocinante-XL-16B-v1"
-        },
-        "koboldcpp/Glistening-Gem-31B-v2.2.IQ4_XS": {
-          "status": "server_error",
-          "http_status": 503,
-          "latency_ms": 786,
-          "message": "No worker is currently serving the model 'koboldcpp/Glistening-Gem-31B-v2.2.IQ4_XS'. Retry later.",
-          "checked_at": "2026-12-17T00:57:59Z",
-          "model": "koboldcpp/Glistening-Gem-31B-v2.2.IQ4_XS"
-        },
-        "Nimbz/Gemma-4-Dark-Orthia-31B": {
-          "status": "rate_limited",
-          "http_status": 429,
-          "latency_ms": 616,
-          "message": "2 per 1 second",
-          "checked_at": "2026-12-17T00:57:59Z",
-          "model": "Nimbz/Gemma-4-Dark-Orthia-31B"
         },
         "koboldcpp/gemma-4-E4B-it-Q4_K_M": {
           "status": "server_error",
           "http_status": 503,
-          "latency_ms": 708,
+          "latency_ms": 545,
           "message": "This front holds its maximum of open requests for this client or in total; retry shortly.",
-          "checked_at": "2026-12-17T00:58:00Z",
+          "checked_at": "2026-12-17T22:52:38Z",
           "model": "koboldcpp/gemma-4-E4B-it-Q4_K_M"
-        },
-        "koboldcpp/TheDrummer/Cydonia-24B-v4.3": {
-          "status": "server_error",
-          "http_status": 503,
-          "latency_ms": 672,
-          "message": "This front holds its maximum of open requests for this client or in total; retry shortly.",
-          "checked_at": "2026-12-17T00:58:00Z",
-          "model": "koboldcpp/TheDrummer/Cydonia-24B-v4.3"
         },
         "koboldcpp/Rocinante-X-12B-v1": {
           "status": "rate_limited",
           "http_status": 429,
-          "latency_ms": 734,
+          "latency_ms": 559,
           "message": "2 per 1 second",
-          "checked_at": "2026-12-17T00:58:00Z",
+          "checked_at": "2026-12-17T22:52:38Z",
           "model": "koboldcpp/Rocinante-X-12B-v1"
         },
         "koboldcpp/Orion-26B-A4B-v1.1": {
           "status": "rate_limited",
           "http_status": 429,
-          "latency_ms": 791,
+          "latency_ms": 600,
           "message": "2 per 1 second",
-          "checked_at": "2026-12-17T00:58:00Z",
+          "checked_at": "2026-12-17T22:52:38Z",
           "model": "koboldcpp/Orion-26B-A4B-v1.1"
         },
         "koboldcpp/LFM3-1.7B-Uncensored-AD-Q6_K": {
           "status": "rate_limited",
           "http_status": 429,
-          "latency_ms": 779,
+          "latency_ms": 537,
           "message": "2 per 1 second",
-          "checked_at": "2026-12-17T00:58:00Z",
+          "checked_at": "2026-12-17T22:52:38Z",
           "model": "koboldcpp/LFM3-1.7B-Uncensored-AD-Q6_K"
         },
-        "koboldcpp/Skyfall-31B-v4.2": {
-          "status": "server_error",
-          "http_status": 503,
-          "latency_ms": 1259,
-          "message": "This front holds its maximum of open requests for this client or in total; retry shortly.",
-          "checked_at": "2026-12-17T00:58:01Z",
-          "model": "koboldcpp/Skyfall-31B-v4.2"
-        },
-        "Qwen/Qwen3.8-Flash-Next": {
-          "status": "server_error",
-          "http_status": 503,
-          "latency_ms": 1679,
-          "message": "This front holds its maximum of open requests for this client or in total; retry shortly.",
-          "checked_at": "2026-12-17T00:58:02Z",
-          "model": "Qwen/Qwen3.8-Flash-Next"
+        "koboldcpp/TheDrummer/Cydonia-24B-v4.3": {
+          "status": "rate_limited",
+          "http_status": 429,
+          "latency_ms": 539,
+          "message": "2 per 1 second",
+          "checked_at": "2026-12-17T22:52:38Z",
+          "model": "koboldcpp/TheDrummer/Cydonia-24B-v4.3"
         },
         "koboldcpp/Gemma-4-E4B-Uncensored-HauhauCS-Aggressive-IQ3_M": {
           "status": "not_found",
           "http_status": 404,
-          "latency_ms": 1771,
+          "latency_ms": 706,
           "message": "The model 'koboldcpp/Gemma-4-E4B-Uncensored-HauhauCS-Aggressive-IQ3_M' is not known to this horde: the text model reference does not list it and no online worker serves chat jobs w",
-          "checked_at": "2026-12-17T00:58:02Z",
+          "checked_at": "2026-12-17T22:52:39Z",
           "model": "koboldcpp/Gemma-4-E4B-Uncensored-HauhauCS-Aggressive-IQ3_M"
         },
         "ReadyArt/Wicked-Tutu-31B-Final": {
           "status": "not_found",
           "http_status": 404,
-          "latency_ms": 1799,
+          "latency_ms": 720,
           "message": "The model 'ReadyArt/Wicked-Tutu-31B-Final' is not known to this horde: the text model reference does not list it and no online worker serves chat jobs with it.",
-          "checked_at": "2026-12-17T00:58:02Z",
+          "checked_at": "2026-12-17T22:52:39Z",
           "model": "ReadyArt/Wicked-Tutu-31B-Final"
         },
         "Qwen/Qwen3.5-397B-A17B::dumbstupiddecisions#522132": {
           "status": "not_found",
           "http_status": 404,
-          "latency_ms": 3003,
+          "latency_ms": 840,
           "message": "The model 'Qwen/Qwen3.5-397B-A17B::dumbstupiddecisions#522132' does not exist on the AI Horde.",
-          "checked_at": "2026-12-17T00:58:03Z",
+          "checked_at": "2026-12-17T22:52:39Z",
           "model": "Qwen/Qwen3.5-397B-A17B::dumbstupiddecisions#522132"
         },
+        "koboldcpp/Skyfall-31B-v4.2": {
+          "status": "rate_limited",
+          "http_status": 429,
+          "latency_ms": 890,
+          "message": "2 per 1 second",
+          "checked_at": "2026-12-17T22:52:39Z",
+          "model": "koboldcpp/Skyfall-31B-v4.2"
+        },
+        "Qwen/Qwen3.8-Flash-Next": {
+          "status": "rate_limited",
+          "http_status": 429,
+          "latency_ms": 817,
+          "message": "2 per 1 second",
+          "checked_at": "2026-12-17T22:52:39Z",
+          "model": "Qwen/Qwen3.8-Flash-Next"
+        },
+        "koboldcpp/debug-HauhauCS/Qwen3.5-9B-Uncensored-HauhauCS-Aggressive": {
+          "status": "rate_limited",
+          "http_status": 429,
+          "latency_ms": 803,
+          "message": "2 per 1 second",
+          "checked_at": "2026-12-17T22:52:39Z",
+          "model": "koboldcpp/debug-HauhauCS/Qwen3.5-9B-Uncensored-HauhauCS-Aggressive"
+        },
         "koboldcpp/Rocinante-X-12B": {
-          "status": "not_found",
-          "http_status": 404,
-          "latency_ms": 1826,
-          "message": "The model 'koboldcpp/Rocinante-X-12B' is not known to this horde: the text model reference does not list it and no online worker serves chat jobs with it.",
-          "checked_at": "2026-12-17T00:58:03Z",
+          "status": "rate_limited",
+          "http_status": 429,
+          "latency_ms": 808,
+          "message": "2 per 1 second",
+          "checked_at": "2026-12-17T22:52:39Z",
           "model": "koboldcpp/Rocinante-X-12B"
         },
         "llamacpp/Qwen3.6-35B-A3B-Uncensored-HauhauCS-Aggressive": {
-          "status": "rate_limited",
-          "http_status": 429,
-          "latency_ms": 1852,
-          "message": "2 per 1 second",
-          "checked_at": "2026-12-17T00:58:04Z",
-          "model": "llamacpp/Qwen3.6-35B-A3B-Uncensored-HauhauCS-Aggressive"
-        },
-        "koboldcpp/HauhauCS/Qwen3.5-9B-Uncensored-HauhauCS-Aggressive": {
           "status": "server_error",
           "http_status": 503,
-          "latency_ms": 1843,
+          "latency_ms": 771,
           "message": "This front holds its maximum of open requests for this client or in total; retry shortly.",
-          "checked_at": "2026-12-17T00:58:04Z",
-          "model": "koboldcpp/HauhauCS/Qwen3.5-9B-Uncensored-HauhauCS-Aggressive"
-        },
-        "koboldcpp/L3-8B-Stheno-v3.2-Q4_K_S": {
-          "status": "ok",
-          "http_status": 200,
-          "latency_ms": 5122,
-          "message": "",
-          "checked_at": "2026-12-17T00:58:04Z",
-          "model": "koboldcpp/L3-8B-Stheno-v3.2-Q4_K_S"
-        },
-        "koboldcpp/debug-HauhauCS/Qwen3.5-9B-Uncensored-HauhauCS-Aggressive": {
-          "status": "not_found",
-          "http_status": 404,
-          "latency_ms": 2027,
-          "message": "The model 'koboldcpp/debug-HauhauCS/Qwen3.5-9B-Uncensored-HauhauCS-Aggressive' is not known to this horde: the text model reference does not list it and no online worker serves cha",
-          "checked_at": "2026-12-17T00:58:04Z",
-          "model": "koboldcpp/debug-HauhauCS/Qwen3.5-9B-Uncensored-HauhauCS-Aggressive"
-        },
-        "koboldcpp/Llama-3.2-1B-Instruct-Q4_K_M": {
-          "status": "not_found",
-          "http_status": 404,
-          "latency_ms": 1481,
-          "message": "The model 'koboldcpp/Llama-3.2-1B-Instruct-Q4_K_M' is not known to this horde: the text model reference does not list it and no online worker serves chat jobs with it.",
-          "checked_at": "2026-12-17T00:58:04Z",
-          "model": "koboldcpp/Llama-3.2-1B-Instruct-Q4_K_M"
+          "checked_at": "2026-12-17T22:52:40Z",
+          "model": "llamacpp/Qwen3.6-35B-A3B-Uncensored-HauhauCS-Aggressive"
         },
         "koboldcpp/.\\LFM3-1.7B-Q8_0.gguf": {
           "status": "not_found",
           "http_status": 404,
-          "latency_ms": 1597,
+          "latency_ms": 817,
           "message": "The model 'koboldcpp/.\\LFM3-1.7B-Q8_0.gguf' is not known to this horde: the text model reference does not list it and no online worker serves chat jobs with it.",
-          "checked_at": "2026-12-17T00:58:05Z",
+          "checked_at": "2026-12-17T22:52:40Z",
           "model": "koboldcpp/.\\LFM3-1.7B-Q8_0.gguf"
         },
-        "koboldcpp/Qwen3.5-4B-Uncensored-HauhauCS-Aggressive": {
+        "koboldcpp/HauhauCS/Qwen3.5-9B-Uncensored-HauhauCS-Aggressive": {
+          "status": "not_found",
+          "http_status": 404,
+          "latency_ms": 880,
+          "message": "The model 'koboldcpp/HauhauCS/Qwen3.5-9B-Uncensored-HauhauCS-Aggressive' is not known to this horde: the text model reference does not list it and no online worker serves chat jobs",
+          "checked_at": "2026-12-17T22:52:40Z",
+          "model": "koboldcpp/HauhauCS/Qwen3.5-9B-Uncensored-HauhauCS-Aggressive"
+        },
+        "koboldcpp/Muse-12B": {
           "status": "rate_limited",
           "http_status": 429,
-          "latency_ms": 1336,
+          "latency_ms": 873,
           "message": "2 per 1 second",
-          "checked_at": "2026-12-17T00:58:05Z",
-          "model": "koboldcpp/Qwen3.5-4B-Uncensored-HauhauCS-Aggressive"
+          "checked_at": "2026-12-17T22:52:40Z",
+          "model": "koboldcpp/Muse-12B"
+        },
+        "koboldcpp/Llama-3.2-1B-Instruct-Q4_K_M": {
+          "status": "rate_limited",
+          "http_status": 429,
+          "latency_ms": 878,
+          "message": "2 per 1 second",
+          "checked_at": "2026-12-17T22:52:40Z",
+          "model": "koboldcpp/Llama-3.2-1B-Instruct-Q4_K_M"
         },
         "lmstudio/Qwen3.5-9B-Uncensored-HauhauCS-Aggressive": {
           "status": "rate_limited",
           "http_status": 429,
-          "latency_ms": 1556,
+          "latency_ms": 768,
           "message": "2 per 1 second",
-          "checked_at": "2026-12-17T00:58:05Z",
+          "checked_at": "2026-12-17T22:52:40Z",
           "model": "lmstudio/Qwen3.5-9B-Uncensored-HauhauCS-Aggressive"
         },
-        "koboldcpp/Muse-12B": {
+        "koboldcpp/Qwen3.5-4B-Uncensored-HauhauCS-Aggressive": {
           "status": "server_error",
           "http_status": 503,
-          "latency_ms": 1635,
-          "message": "No worker is currently serving the model 'koboldcpp/Muse-12B'. Retry later.",
-          "checked_at": "2026-12-17T00:58:05Z",
-          "model": "koboldcpp/Muse-12B"
+          "latency_ms": 816,
+          "message": "This front holds its maximum of open requests for this client or in total; retry shortly.",
+          "checked_at": "2026-12-17T22:52:40Z",
+          "model": "koboldcpp/Qwen3.5-4B-Uncensored-HauhauCS-Aggressive"
         },
         "lmstudio/Qwen3.6-35B-A3B-Uncensored-HauhauCS-Aggressive": {
-          "status": "not_found",
-          "http_status": 404,
-          "latency_ms": 1970,
-          "message": "The model 'lmstudio/Qwen3.6-35B-A3B-Uncensored-HauhauCS-Aggressive' is not known to this horde: the text model reference does not list it and no online worker serves chat jobs with",
-          "checked_at": "2026-12-17T00:58:06Z",
+          "status": "rate_limited",
+          "http_status": 429,
+          "latency_ms": 707,
+          "message": "2 per 1 second",
+          "checked_at": "2026-12-17T22:52:40Z",
           "model": "lmstudio/Qwen3.6-35B-A3B-Uncensored-HauhauCS-Aggressive"
-        },
-        "Qwen3.8-Flash-Next-IQ3_S": {
-          "status": "rate_limited",
-          "http_status": 429,
-          "latency_ms": 1445,
-          "message": "2 per 1 second",
-          "checked_at": "2026-12-17T00:58:06Z",
-          "model": "Qwen3.8-Flash-Next-IQ3_S"
-        },
-        "koboldcpp/Llama-3.2-1B-Instruct-Uncensored.": {
-          "status": "rate_limited",
-          "http_status": 429,
-          "latency_ms": 1079,
-          "message": "2 per 1 second",
-          "checked_at": "2026-12-17T00:58:06Z",
-          "model": "koboldcpp/Llama-3.2-1B-Instruct-Uncensored."
-        },
-        "koboldcpp/Artemis-31B-v1.2": {
-          "status": "rate_limited",
-          "http_status": 429,
-          "latency_ms": 1425,
-          "message": "2 per 1 second",
-          "checked_at": "2026-12-17T00:58:06Z",
-          "model": "koboldcpp/Artemis-31B-v1.2"
         },
         "koboldcpp/gemma-4-31B-it-Q4_K_M.gguf": {
           "status": "server_error",
           "http_status": 503,
-          "latency_ms": 1139,
-          "message": "No worker is currently serving the model 'koboldcpp/gemma-4-31B-it-Q4_K_M.gguf'. Retry later.",
-          "checked_at": "2026-12-17T00:58:06Z",
+          "latency_ms": 588,
+          "message": "This front holds its maximum of open requests for this client or in total; retry shortly.",
+          "checked_at": "2026-12-17T22:52:41Z",
           "model": "koboldcpp/gemma-4-31B-it-Q4_K_M.gguf"
         },
-        "koboldcpp/Gemma-4-E4B-Uncensored-HauhauCS-Aggressive-Q2_K_P": {
-          "status": "rate_limited",
-          "http_status": 429,
-          "latency_ms": 720,
-          "message": "2 per 1 second",
-          "checked_at": "2026-12-17T00:58:06Z",
-          "model": "koboldcpp/Gemma-4-E4B-Uncensored-HauhauCS-Aggressive-Q2_K_P"
-        },
-        "koboldcpp/Llama-3.2-3B-Instruct-Q4_K_M": {
+        "koboldcpp/Llama-3.2-1B-Instruct-Uncensored.": {
           "status": "server_error",
           "http_status": 503,
-          "latency_ms": 682,
+          "latency_ms": 589,
           "message": "This front holds its maximum of open requests for this client or in total; retry shortly.",
-          "checked_at": "2026-12-17T00:58:07Z",
+          "checked_at": "2026-12-17T22:52:41Z",
+          "model": "koboldcpp/Llama-3.2-1B-Instruct-Uncensored."
+        },
+        "koboldcpp/LFM3-1.7B-Q8_0.gguf": {
+          "status": "server_error",
+          "http_status": 503,
+          "latency_ms": 589,
+          "message": "This front holds its maximum of open requests for this client or in total; retry shortly.",
+          "checked_at": "2026-12-17T22:52:41Z",
+          "model": "koboldcpp/LFM3-1.7B-Q8_0.gguf"
+        },
+        "Qwen3.8-Flash-Next-IQ3_S": {
+          "status": "not_found",
+          "http_status": 404,
+          "latency_ms": 699,
+          "message": "The model 'Qwen3.8-Flash-Next-IQ3_S' is not known to this horde: the text model reference does not list it and no online worker serves chat jobs with it.",
+          "checked_at": "2026-12-17T22:52:41Z",
+          "model": "Qwen3.8-Flash-Next-IQ3_S"
+        },
+        "koboldcpp/Artemis-31B-v1.2": {
+          "status": "server_error",
+          "http_status": 503,
+          "latency_ms": 886,
+          "message": "No worker is currently serving the model 'koboldcpp/Artemis-31B-v1.2'. Retry later.",
+          "checked_at": "2026-12-17T22:52:41Z",
+          "model": "koboldcpp/Artemis-31B-v1.2"
+        },
+        "koboldcpp/Llama-3.2-3B-Instruct-Q4_K_M": {
+          "status": "rate_limited",
+          "http_status": 429,
+          "latency_ms": 616,
+          "message": "2 per 1 second",
+          "checked_at": "2026-12-17T22:52:42Z",
           "model": "koboldcpp/Llama-3.2-3B-Instruct-Q4_K_M"
         },
         "koboldcpp/Qwen/Qwen3.8-27B": {
           "status": "rate_limited",
           "http_status": 429,
-          "latency_ms": 744,
+          "latency_ms": 631,
           "message": "2 per 1 second",
-          "checked_at": "2026-12-17T00:58:07Z",
+          "checked_at": "2026-12-17T22:52:42Z",
           "model": "koboldcpp/Qwen/Qwen3.8-27B"
+        },
+        "koboldcpp/Gemma-4-E4B-Uncensored-HauhauCS-Aggressive-Q2_K_P": {
+          "status": "rate_limited",
+          "http_status": 429,
+          "latency_ms": 771,
+          "message": "2 per 1 second",
+          "checked_at": "2026-12-17T22:52:42Z",
+          "model": "koboldcpp/Gemma-4-E4B-Uncensored-HauhauCS-Aggressive-Q2_K_P"
         },
         "koboldcpp/Llama-3.2-1B-Instruct-Uncensored": {
           "status": "rate_limited",
           "http_status": 429,
-          "latency_ms": 781,
+          "latency_ms": 1037,
           "message": "2 per 1 second",
-          "checked_at": "2026-12-17T00:58:07Z",
+          "checked_at": "2026-12-17T22:52:42Z",
           "model": "koboldcpp/Llama-3.2-1B-Instruct-Uncensored"
         },
         "koboldcpp/Valkyrie-49B-v2.1": {
-          "status": "rate_limited",
-          "http_status": 429,
-          "latency_ms": 672,
-          "message": "2 per 1 second",
-          "checked_at": "2026-12-17T00:58:07Z",
+          "status": "server_error",
+          "http_status": 503,
+          "latency_ms": 866,
+          "message": "No worker is currently serving the model 'koboldcpp/Valkyrie-49B-v2.1'. Retry later.",
+          "checked_at": "2026-12-17T22:52:42Z",
           "model": "koboldcpp/Valkyrie-49B-v2.1"
         },
         "koboldcpp/Wicked-Stuff-26B-A4B-v3.0-Final": {
           "status": "not_found",
           "http_status": 404,
-          "latency_ms": 798,
+          "latency_ms": 705,
           "message": "The model 'koboldcpp/Wicked-Stuff-26B-A4B-v3.0-Final' is not known to this horde: the text model reference does not list it and no online worker serves chat jobs with it.",
-          "checked_at": "2026-12-17T00:58:07Z",
+          "checked_at": "2026-12-17T22:52:42Z",
           "model": "koboldcpp/Wicked-Stuff-26B-A4B-v3.0-Final"
         },
         "koboldcpp/Angelic_Eclipse-12B": {
-          "status": "not_found",
-          "http_status": 404,
-          "latency_ms": 785,
-          "message": "The model 'koboldcpp/Angelic_Eclipse-12B' is not known to this horde: the text model reference does not list it and no online worker serves chat jobs with it.",
-          "checked_at": "2026-12-17T00:58:07Z",
+          "status": "rate_limited",
+          "http_status": 429,
+          "latency_ms": 706,
+          "message": "2 per 1 second",
+          "checked_at": "2026-12-17T22:52:42Z",
           "model": "koboldcpp/Angelic_Eclipse-12B"
         },
         "koboldcpp/anthracite-org/magnum-v2-4b": {
           "status": "rate_limited",
           "http_status": 429,
-          "latency_ms": 734,
+          "latency_ms": 637,
           "message": "2 per 1 second",
-          "checked_at": "2026-12-17T00:58:07Z",
+          "checked_at": "2026-12-17T22:52:42Z",
           "model": "koboldcpp/anthracite-org/magnum-v2-4b"
         },
         "koboldcpp/BigFreakyGoon-9000-Q4_K_M.gguf": {
-          "status": "server_error",
-          "http_status": 503,
-          "latency_ms": 724,
-          "message": "This front holds its maximum of open requests for this client or in total; retry shortly.",
-          "checked_at": "2026-12-17T00:58:07Z",
+          "status": "rate_limited",
+          "http_status": 429,
+          "latency_ms": 752,
+          "message": "2 per 1 second",
+          "checked_at": "2026-12-17T22:52:43Z",
           "model": "koboldcpp/BigFreakyGoon-9000-Q4_K_M.gguf"
         },
         "koboldcpp/Llama-3.2-3B": {
           "status": "rate_limited",
           "http_status": 429,
-          "latency_ms": 868,
+          "latency_ms": 728,
           "message": "2 per 1 second",
-          "checked_at": "2026-12-17T00:58:08Z",
+          "checked_at": "2026-12-17T22:52:43Z",
           "model": "koboldcpp/Llama-3.2-3B"
         },
         "Huihui-NeoHorse-1-4B-abliterated-q8_0": {
-          "status": "rate_limited",
-          "http_status": 429,
-          "latency_ms": 849,
-          "message": "2 per 1 second",
-          "checked_at": "2026-12-17T00:58:08Z",
+          "status": "not_found",
+          "http_status": 404,
+          "latency_ms": 887,
+          "message": "The model 'Huihui-NeoHorse-1-4B-abliterated-q8_0' is not known to this horde: the text model reference does not list it and no online worker serves chat jobs with it.",
+          "checked_at": "2026-12-17T22:52:43Z",
           "model": "Huihui-NeoHorse-1-4B-abliterated-q8_0"
         },
-        "koboldcpp/Inkling-2-Mini": {
+        "koboldcpp/L3-8B-Stheno-v3.2-Q5_K_M": {
           "status": "server_error",
           "http_status": 503,
-          "latency_ms": 994,
+          "latency_ms": 996,
           "message": "This front holds its maximum of open requests for this client or in total; retry shortly.",
-          "checked_at": "2026-12-17T00:58:08Z",
-          "model": "koboldcpp/Inkling-2-Mini"
-        },
-        "koboldcpp/debug-Negentropy-Opus4.7-9B-Q5_K_M": {
-          "status": "not_found",
-          "http_status": 404,
-          "latency_ms": 1251,
-          "message": "The model 'koboldcpp/debug-Negentropy-Opus4.7-9B-Q5_K_M' is not known to this horde: the text model reference does not list it and no online worker serves chat jobs with it.",
-          "checked_at": "2026-12-17T00:58:09Z",
-          "model": "koboldcpp/debug-Negentropy-Opus4.7-9B-Q5_K_M"
-        },
-        "koboldcpp/L3-8B-Stheno-v3.2-Q5_K_M": {
-          "status": "not_found",
-          "http_status": 404,
-          "latency_ms": 1267,
-          "message": "The model 'koboldcpp/L3-8B-Stheno-v3.2-Q5_K_M' is not known to this horde: the text model reference does not list it and no online worker serves chat jobs with it.",
-          "checked_at": "2026-12-17T00:58:09Z",
+          "checked_at": "2026-12-17T22:52:43Z",
           "model": "koboldcpp/L3-8B-Stheno-v3.2-Q5_K_M"
         },
         "koboldcpp/Qwen3-8B": {
+          "status": "server_error",
+          "http_status": 503,
+          "latency_ms": 661,
+          "message": "This front holds its maximum of open requests for this client or in total; retry shortly.",
+          "checked_at": "2026-12-17T22:52:43Z",
+          "model": "koboldcpp/Qwen3-8B"
+        },
+        "koboldcpp/debug-Negentropy-Opus4.7-9B-Q5_K_M": {
           "status": "rate_limited",
           "http_status": 429,
-          "latency_ms": 996,
+          "latency_ms": 686,
           "message": "2 per 1 second",
-          "checked_at": "2026-12-17T00:58:09Z",
-          "model": "koboldcpp/Qwen3-8B"
+          "checked_at": "2026-12-17T22:52:43Z",
+          "model": "koboldcpp/debug-Negentropy-Opus4.7-9B-Q5_K_M"
+        },
+        "koboldcpp/Inkling-2-Mini": {
+          "status": "bad_request",
+          "http_status": 400,
+          "latency_ms": 1354,
+          "message": "No worker eligible for this request currently declares a context length that high; the largest any online worker for the model declares now is 1536 tokens. The request was cancelle",
+          "checked_at": "2026-12-17T22:52:44Z",
+          "model": "koboldcpp/Inkling-2-Mini"
         },
         "Qwen/Qwen3.6-35B-A3B": {
           "status": "rate_limited",
           "http_status": 429,
-          "latency_ms": 895,
+          "latency_ms": 829,
           "message": "2 per 1 second",
-          "checked_at": "2026-12-17T00:58:09Z",
+          "checked_at": "2026-12-17T22:52:44Z",
           "model": "Qwen/Qwen3.6-35B-A3B"
         },
         "koboldcpp/Pantheon-Proto-RP-1.8-30B-A3B": {
-          "status": "rate_limited",
-          "http_status": 429,
-          "latency_ms": 712,
-          "message": "2 per 1 second",
-          "checked_at": "2026-12-17T00:58:09Z",
+          "status": "server_error",
+          "http_status": 503,
+          "latency_ms": 946,
+          "message": "No worker is currently serving the model 'koboldcpp/Pantheon-Proto-RP-1.8-30B-A3B'. Retry later.",
+          "checked_at": "2026-12-17T22:52:44Z",
           "model": "koboldcpp/Pantheon-Proto-RP-1.8-30B-A3B"
         },
-        "koboldcpp/LFM3-1.7B-Q8_0.gguf": {
-          "status": "ok",
-          "http_status": 200,
-          "latency_ms": 4305,
-          "message": "",
-          "checked_at": "2026-12-17T00:58:09Z",
-          "model": "koboldcpp/LFM3-1.7B-Q8_0.gguf"
-        },
-        "koboldcpp/Apertus-v1.5-8B": {
+        "Qwen/Qwen3.8-27B": {
           "status": "rate_limited",
           "http_status": 429,
-          "latency_ms": 712,
+          "latency_ms": 1024,
           "message": "2 per 1 second",
-          "checked_at": "2026-12-17T00:58:10Z",
-          "model": "koboldcpp/Apertus-v1.5-8B"
+          "checked_at": "2026-12-17T22:52:44Z",
+          "model": "Qwen/Qwen3.8-27B"
         },
         "koboldcpp/Qwen3-VL-8B-Instruct-Q4_K_S": {
           "status": "not_found",
           "http_status": 404,
-          "latency_ms": 829,
+          "latency_ms": 1065,
           "message": "The model 'koboldcpp/Qwen3-VL-8B-Instruct-Q4_K_S' is not known to this horde: the text model reference does not list it and no online worker serves chat jobs with it.",
-          "checked_at": "2026-12-17T00:58:10Z",
+          "checked_at": "2026-12-17T22:52:44Z",
           "model": "koboldcpp/Qwen3-VL-8B-Instruct-Q4_K_S"
         },
-        "Qwen/Qwen3.8-27B": {
-          "status": "server_error",
-          "http_status": 503,
-          "latency_ms": 829,
-          "message": "No worker is currently serving the model 'Qwen/Qwen3.8-27B'. Retry later.",
-          "checked_at": "2026-12-17T00:58:10Z",
-          "model": "Qwen/Qwen3.8-27B"
+        "koboldcpp/Apertus-v1.5-8B": {
+          "status": "rate_limited",
+          "http_status": 429,
+          "latency_ms": 796,
+          "message": "2 per 1 second",
+          "checked_at": "2026-12-17T22:52:45Z",
+          "model": "koboldcpp/Apertus-v1.5-8B"
         },
         "koboldcpp/qwen2.5-1.5b-instruct-q4_k_m": {
           "status": "rate_limited",
           "http_status": 429,
-          "latency_ms": 606,
+          "latency_ms": 584,
           "message": "2 per 1 second",
-          "checked_at": "2026-12-17T00:58:10Z",
+          "checked_at": "2026-12-17T22:52:45Z",
           "model": "koboldcpp/qwen2.5-1.5b-instruct-q4_k_m"
         },
         "koboldcpp/Qwen3.5-35B-A3B-heretic-v2": {
           "status": "rate_limited",
           "http_status": 429,
-          "latency_ms": 754,
+          "latency_ms": 619,
           "message": "2 per 1 second",
-          "checked_at": "2026-12-17T00:58:10Z",
+          "checked_at": "2026-12-17T22:52:45Z",
           "model": "koboldcpp/Qwen3.5-35B-A3B-heretic-v2"
         },
+        "koboldcpp/debug-Qwen4-35B-A3B": {
+          "status": "server_error",
+          "http_status": 503,
+          "latency_ms": 608,
+          "message": "This front holds its maximum of open requests for this client or in total; retry shortly.",
+          "checked_at": "2026-12-17T22:52:45Z",
+          "model": "koboldcpp/debug-Qwen4-35B-A3B"
+        },
         "Qwen/Qwen4-35B-A3B": {
-          "status": "rate_limited",
-          "http_status": 429,
-          "latency_ms": 656,
-          "message": "2 per 1 second",
-          "checked_at": "2026-12-17T00:58:10Z",
+          "status": "server_error",
+          "http_status": 503,
+          "latency_ms": 759,
+          "message": "This front holds its maximum of open requests for this client or in total; retry shortly.",
+          "checked_at": "2026-12-17T22:52:45Z",
           "model": "Qwen/Qwen4-35B-A3B"
         },
-        "koboldcpp/Qwen_Qwen3-0.6B-IQ4_XS": {
-          "status": "rate_limited",
-          "http_status": 429,
-          "latency_ms": 697,
-          "message": "2 per 1 second",
-          "checked_at": "2026-12-17T00:58:10Z",
-          "model": "koboldcpp/Qwen_Qwen3-0.6B-IQ4_XS"
+        "koboldcpp/Cydonia-24B-v4zg-Q3_K_M": {
+          "status": "not_found",
+          "http_status": 404,
+          "latency_ms": 825,
+          "message": "The model 'koboldcpp/Cydonia-24B-v4zg-Q3_K_M' is not known to this horde: the text model reference does not list it and no online worker serves chat jobs with it.",
+          "checked_at": "2026-12-17T22:52:45Z",
+          "model": "koboldcpp/Cydonia-24B-v4zg-Q3_K_M"
         },
         "koboldcpp/Inkling-2-Mini-GSQ-RCO-IQ3_S": {
           "status": "rate_limited",
           "http_status": 429,
-          "latency_ms": 692,
+          "latency_ms": 666,
           "message": "2 per 1 second",
-          "checked_at": "2026-12-17T00:58:10Z",
+          "checked_at": "2026-12-17T22:52:46Z",
           "model": "koboldcpp/Inkling-2-Mini-GSQ-RCO-IQ3_S"
         },
-        "koboldcpp/debug-Qwen4-35B-A3B": {
+        "koboldcpp/debug-Gemma-4-E2B-it-ARA-Abliterated.i1": {
           "status": "rate_limited",
           "http_status": 429,
-          "latency_ms": 725,
+          "latency_ms": 575,
           "message": "2 per 1 second",
-          "checked_at": "2026-12-17T00:58:10Z",
-          "model": "koboldcpp/debug-Qwen4-35B-A3B"
+          "checked_at": "2026-12-17T22:52:46Z",
+          "model": "koboldcpp/debug-Gemma-4-E2B-it-ARA-Abliterated.i1"
         },
-        "koboldcpp/Cydonia-24B-v4zg-Q3_K_M": {
-          "status": "rate_limited",
-          "http_status": 429,
-          "latency_ms": 728,
-          "message": "2 per 1 second",
-          "checked_at": "2026-12-17T00:58:10Z",
-          "model": "koboldcpp/Cydonia-24B-v4zg-Q3_K_M"
-        },
-        "koboldcpp/gemma-4-12B-it": {
+        "koboldcpp/hamzah0asadullah/Schauspieler-1B": {
           "status": "server_error",
           "http_status": 503,
-          "latency_ms": 785,
+          "latency_ms": 616,
           "message": "This front holds its maximum of open requests for this client or in total; retry shortly.",
-          "checked_at": "2026-12-17T00:58:11Z",
-          "model": "koboldcpp/gemma-4-12B-it"
+          "checked_at": "2026-12-17T22:52:46Z",
+          "model": "koboldcpp/hamzah0asadullah/Schauspieler-1B"
         },
         "koboldcpp/google/gemma-4-12b-it": {
           "status": "rate_limited",
           "http_status": 429,
-          "latency_ms": 866,
+          "latency_ms": 597,
           "message": "2 per 1 second",
-          "checked_at": "2026-12-17T00:58:11Z",
+          "checked_at": "2026-12-17T22:52:46Z",
           "model": "koboldcpp/google/gemma-4-12b-it"
         },
         "koboldcpp/Qwen4-35B-A3B": {
           "status": "server_error",
           "http_status": 503,
-          "latency_ms": 912,
-          "message": "This front holds its maximum of open requests for this client or in total; retry shortly.",
-          "checked_at": "2026-12-17T00:58:11Z",
+          "latency_ms": 813,
+          "message": "No worker is currently serving the model 'koboldcpp/Qwen4-35B-A3B'. Retry later.",
+          "checked_at": "2026-12-17T22:52:46Z",
           "model": "koboldcpp/Qwen4-35B-A3B"
         },
         "koboldcpp/debug-LFM3-1.7B-Q8_0": {
-          "status": "rate_limited",
-          "http_status": 429,
-          "latency_ms": 925,
-          "message": "2 per 1 second",
-          "checked_at": "2026-12-17T00:58:11Z",
+          "status": "server_error",
+          "http_status": 503,
+          "latency_ms": 613,
+          "message": "This front holds its maximum of open requests for this client or in total; retry shortly.",
+          "checked_at": "2026-12-17T22:52:46Z",
           "model": "koboldcpp/debug-LFM3-1.7B-Q8_0"
         },
         "koboldcpp/L3-8B-Lunaris-v1.i1-Q4_K_M": {
           "status": "server_error",
           "http_status": 503,
-          "latency_ms": 688,
+          "latency_ms": 538,
           "message": "This front holds its maximum of open requests for this client or in total; retry shortly.",
-          "checked_at": "2026-12-17T00:58:12Z",
+          "checked_at": "2026-12-17T22:52:46Z",
           "model": "koboldcpp/L3-8B-Lunaris-v1.i1-Q4_K_M"
+        },
+        "koboldcpp/Magidonia-24B-heretic-": {
+          "status": "server_error",
+          "http_status": 503,
+          "latency_ms": 592,
+          "message": "This front holds its maximum of open requests for this client or in total; retry shortly.",
+          "checked_at": "2026-12-17T22:52:47Z",
+          "model": "koboldcpp/Magidonia-24B-heretic-"
         },
         "koboldcpp/ScarletKc-3.0-Flash-Q8_0-00001-of-00002": {
           "status": "server_error",
           "http_status": 503,
-          "latency_ms": 583,
+          "latency_ms": 630,
           "message": "This front holds its maximum of open requests for this client or in total; retry shortly.",
-          "checked_at": "2026-12-17T00:58:12Z",
+          "checked_at": "2026-12-17T22:52:47Z",
           "model": "koboldcpp/ScarletKc-3.0-Flash-Q8_0-00001-of-00002"
         },
         "koboldcpp/Cydonia-24B-v4.3-heretic-Q4_K_M": {
           "status": "server_error",
           "http_status": 503,
-          "latency_ms": 579,
+          "latency_ms": 647,
           "message": "This front holds its maximum of open requests for this client or in total; retry shortly.",
-          "checked_at": "2026-12-17T00:58:12Z",
+          "checked_at": "2026-12-17T22:52:47Z",
           "model": "koboldcpp/Cydonia-24B-v4.3-heretic-Q4_K_M"
         },
-        "koboldcpp/Magidonia-24B-heretic-": {
-          "status": "not_found",
-          "http_status": 404,
-          "latency_ms": 801,
-          "message": "The model 'koboldcpp/Magidonia-24B-heretic-' is not known to this horde: the text model reference does not list it and no online worker serves chat jobs with it.",
-          "checked_at": "2026-12-17T00:58:12Z",
-          "model": "koboldcpp/Magidonia-24B-heretic-"
+        "Nanbeige/Nanbeige4.3-3B": {
+          "status": "server_error",
+          "http_status": 503,
+          "latency_ms": 808,
+          "message": "This front holds its maximum of open requests for this client or in total; retry shortly.",
+          "checked_at": "2026-12-17T22:52:48Z",
+          "model": "Nanbeige/Nanbeige4.3-3B"
         },
-        "koboldcpp/hamzah0asadullah/Schauspieler-1B": {
-          "status": "ok",
-          "http_status": 200,
-          "latency_ms": 2115,
-          "message": "",
-          "checked_at": "2026-12-17T00:58:12Z",
-          "model": "koboldcpp/hamzah0asadullah/Schauspieler-1B"
+        "koboldcpp/Qwen2.5-1.5B-Instruct": {
+          "status": "server_error",
+          "http_status": 503,
+          "latency_ms": 942,
+          "message": "This front holds its maximum of open requests for this client or in total; retry shortly.",
+          "checked_at": "2026-12-17T22:52:48Z",
+          "model": "koboldcpp/Qwen2.5-1.5B-Instruct"
         },
         "koboldcpp/Qwen2.5-3B-Instruct": {
           "status": "server_error",
           "http_status": 503,
-          "latency_ms": 600,
+          "latency_ms": 882,
           "message": "This front holds its maximum of open requests for this client or in total; retry shortly.",
-          "checked_at": "2026-12-17T00:58:12Z",
+          "checked_at": "2026-12-17T22:52:48Z",
           "model": "koboldcpp/Qwen2.5-3B-Instruct"
         },
-        "koboldcpp/Qwen2.5-1.5B-Instruct": {
-          "status": "rate_limited",
-          "http_status": 429,
-          "latency_ms": 663,
-          "message": "2 per 1 second",
-          "checked_at": "2026-12-17T00:58:12Z",
-          "model": "koboldcpp/Qwen2.5-1.5B-Instruct"
-        },
         "koboldcpp/L3-8B-Lunaris-v1.i1-IQ4_XS": {
-          "status": "rate_limited",
-          "http_status": 429,
-          "latency_ms": 690,
-          "message": "2 per 1 second",
-          "checked_at": "2026-12-17T00:58:13Z",
+          "status": "server_error",
+          "http_status": 503,
+          "latency_ms": 622,
+          "message": "This front holds its maximum of open requests for this client or in total; retry shortly.",
+          "checked_at": "2026-12-17T22:52:49Z",
           "model": "koboldcpp/L3-8B-Lunaris-v1.i1-IQ4_XS"
         },
-        "koboldcpp/debug-Gemma-4-E2B-it-ARA-Abliterated.i1": {
-          "status": "ok",
-          "http_status": 200,
-          "latency_ms": 2481,
-          "message": "",
-          "checked_at": "2026-12-17T00:58:13Z",
-          "model": "koboldcpp/debug-Gemma-4-E2B-it-ARA-Abliterated.i1"
-        },
         "koboldcpp/qwen2.5-0.5b-instruct-q4_k_m": {
-          "status": "not_found",
-          "http_status": 404,
-          "latency_ms": 901,
-          "message": "The model 'koboldcpp/qwen2.5-0.5b-instruct-q4_k_m' is not known to this horde: the text model reference does not list it and no online worker serves chat jobs with it.",
-          "checked_at": "2026-12-17T00:58:13Z",
+          "status": "server_error",
+          "http_status": 503,
+          "latency_ms": 625,
+          "message": "This front holds its maximum of open requests for this client or in total; retry shortly.",
+          "checked_at": "2026-12-17T22:52:49Z",
           "model": "koboldcpp/qwen2.5-0.5b-instruct-q4_k_m"
         },
-        "koboldcpp/Qwen3-1.7B-Q8_0": {
-          "status": "rate_limited",
-          "http_status": 429,
-          "latency_ms": 641,
-          "message": "2 per 1 second",
-          "checked_at": "2026-12-17T00:58:13Z",
-          "model": "koboldcpp/Qwen3-1.7B-Q8_0"
-        },
         "koboldcpp/Qwen 3.5-4B": {
-          "status": "not_found",
-          "http_status": 404,
-          "latency_ms": 739,
-          "message": "The model 'koboldcpp/Qwen 3.5-4B' is not known to this horde: the text model reference does not list it and no online worker serves chat jobs with it.",
-          "checked_at": "2026-12-17T00:58:13Z",
+          "status": "server_error",
+          "http_status": 503,
+          "latency_ms": 658,
+          "message": "This front holds its maximum of open requests for this client or in total; retry shortly.",
+          "checked_at": "2026-12-17T22:52:49Z",
           "model": "koboldcpp/Qwen 3.5-4B"
         },
+        "koboldcpp/gemma-4-12B-it": {
+          "status": "ok",
+          "http_status": 200,
+          "latency_ms": 3268,
+          "message": "",
+          "checked_at": "2026-12-17T22:52:49Z",
+          "model": "koboldcpp/gemma-4-12B-it"
+        },
         "koboldcpp/Qwen3.5-2B": {
-          "status": "rate_limited",
-          "http_status": 429,
-          "latency_ms": 664,
-          "message": "2 per 1 second",
-          "checked_at": "2026-12-17T00:58:13Z",
+          "status": "server_error",
+          "http_status": 503,
+          "latency_ms": 910,
+          "message": "This front holds its maximum of open requests for this client or in total; retry shortly.",
+          "checked_at": "2026-12-17T22:52:49Z",
           "model": "koboldcpp/Qwen3.5-2B"
         },
         "koboldcpp/Qwen4-35B-A3B-RP-Uncensored.Q8_0": {
-          "status": "rate_limited",
-          "http_status": 429,
-          "latency_ms": 623,
-          "message": "2 per 1 second",
-          "checked_at": "2026-12-17T00:58:13Z",
+          "status": "server_error",
+          "http_status": 503,
+          "latency_ms": 826,
+          "message": "This front holds its maximum of open requests for this client or in total; retry shortly.",
+          "checked_at": "2026-12-17T22:52:50Z",
           "model": "koboldcpp/Qwen4-35B-A3B-RP-Uncensored.Q8_0"
         },
-        "Nanbeige/Nanbeige4.3-3B": {
+        "koboldcpp/Qwen3-1.7B-Q8_0": {
+          "status": "not_found",
+          "http_status": 404,
+          "latency_ms": 1014,
+          "message": "The model 'koboldcpp/Qwen3-1.7B-Q8_0' is not known to this horde: the text model reference does not list it and no online worker serves chat jobs with it.",
+          "checked_at": "2026-12-17T22:52:50Z",
+          "model": "koboldcpp/Qwen3-1.7B-Q8_0"
+        },
+        "koboldcpp/Qwen2.5-0.5B-Instruct": {
+          "status": "server_error",
+          "http_status": 503,
+          "latency_ms": 699,
+          "message": "This front holds its maximum of open requests for this client or in total; retry shortly.",
+          "checked_at": "2026-12-17T22:52:50Z",
+          "model": "koboldcpp/Qwen2.5-0.5B-Instruct"
+        },
+        "koboldcpp/Qwen3-Coder-Next": {
           "status": "ok",
           "http_status": 200,
-          "latency_ms": 3170,
+          "latency_ms": 3725,
           "message": "",
-          "checked_at": "2026-12-17T00:58:15Z",
-          "model": "Nanbeige/Nanbeige4.3-3B"
+          "checked_at": "2026-12-17T22:52:53Z",
+          "model": "koboldcpp/Qwen3-Coder-Next"
         },
         "koboldcpp/Llama-3.2-1B-Instruct": {
           "status": "network_error",
           "http_status": null,
-          "latency_ms": 20358,
+          "latency_ms": 20505,
           "message": "timeout",
-          "checked_at": "2026-12-17T00:58:16Z",
+          "checked_at": "2026-12-17T22:52:54Z",
           "model": "koboldcpp/Llama-3.2-1B-Instruct"
         },
         "koboldcpp/G4-MeroMero-26B-A4B-it-uncensored-heretic": {
           "status": "network_error",
           "http_status": null,
-          "latency_ms": 20420,
+          "latency_ms": 20361,
           "message": "timeout",
-          "checked_at": "2026-12-17T00:58:17Z",
+          "checked_at": "2026-12-17T22:52:55Z",
           "model": "koboldcpp/G4-MeroMero-26B-A4B-it-uncensored-heretic"
+        },
+        "koboldcpp/L3-8B-Stheno-v3.2-Q4_K_S": {
+          "status": "network_error",
+          "http_status": null,
+          "latency_ms": 20430,
+          "message": "timeout",
+          "checked_at": "2026-12-17T22:52:57Z",
+          "model": "koboldcpp/L3-8B-Stheno-v3.2-Q4_K_S"
+        },
+        "koboldcpp/Qwen_Qwen3-0.6B-IQ4_XS": {
+          "status": "network_error",
+          "http_status": null,
+          "latency_ms": 20321,
+          "message": "timeout",
+          "checked_at": "2026-12-17T22:53:05Z",
+          "model": "koboldcpp/Qwen_Qwen3-0.6B-IQ4_XS"
         }
       }
     },
     "zhipu": {
       "status": "skipped",
-      "checked_at": "2026-12-17T00:58:17Z",
+      "checked_at": "2026-12-17T22:53:05Z",
       "models": {
-        "GLM-4.5-Flash": {
+        "glm-4.5-flash": {
           "status": "skipped",
           "message": "未配置 ZHIPU_KEY",
-          "checked_at": "2026-12-17T00:58:17Z",
-          "model": "GLM-4.5-Flash"
+          "checked_at": "2026-12-17T22:53:05Z",
+          "model": "glm-4.5-flash"
         },
         "GLM-4.5-Air": {
           "status": "skipped",
           "message": "未配置 ZHIPU_KEY",
-          "checked_at": "2026-12-17T00:58:17Z",
+          "checked_at": "2026-12-17T22:53:05Z",
           "model": "GLM-4.5-Air"
+        },
+        "GLM-4.5-Flash": {
+          "status": "skipped",
+          "message": "未配置 ZHIPU_KEY",
+          "checked_at": "2026-12-17T22:53:05Z",
+          "model": "GLM-4.5-Flash"
+        },
+        "glm-4.6v-flash": {
+          "status": "skipped",
+          "message": "未配置 ZHIPU_KEY",
+          "checked_at": "2026-12-17T22:53:05Z",
+          "model": "glm-4.6v-flash"
+        },
+        "glm-z1-flash": {
+          "status": "skipped",
+          "message": "未配置 ZHIPU_KEY",
+          "checked_at": "2026-12-17T22:53:05Z",
+          "model": "glm-z1-flash"
         },
         "glm-4.7-flash": {
           "status": "skipped",
           "message": "未配置 ZHIPU_KEY",
-          "checked_at": "2026-12-17T00:58:17Z",
+          "checked_at": "2026-12-17T22:53:05Z",
           "model": "glm-4.7-flash"
         },
         "GLM-4.7-Flash": {
           "status": "skipped",
           "message": "未配置 ZHIPU_KEY",
-          "checked_at": "2026-12-17T00:58:17Z",
+          "checked_at": "2026-12-17T22:53:05Z",
           "model": "GLM-4.7-Flash"
-        },
-        "glm-4.5-flash": {
-          "status": "skipped",
-          "message": "未配置 ZHIPU_KEY",
-          "checked_at": "2026-12-17T00:58:17Z",
-          "model": "glm-4.5-flash"
-        },
-        "glm-4-flash-250414": {
-          "status": "skipped",
-          "message": "未配置 ZHIPU_KEY",
-          "checked_at": "2026-12-17T00:58:17Z",
-          "model": "glm-4-flash-250414"
-        },
-        "glm-4v-flash": {
-          "status": "skipped",
-          "message": "未配置 ZHIPU_KEY",
-          "checked_at": "2026-12-17T00:58:17Z",
-          "model": "glm-4v-flash"
-        },
-        "GLM-4.6V-Flash": {
-          "status": "skipped",
-          "message": "未配置 ZHIPU_KEY",
-          "checked_at": "2026-12-17T00:58:17Z",
-          "model": "GLM-4.6V-Flash"
-        },
-        "glm-z1-flash": {
-          "status": "skipped",
-          "message": "未配置 ZHIPU_KEY",
-          "checked_at": "2026-12-17T00:58:17Z",
-          "model": "glm-z1-flash"
-        },
-        "glm-4.6v-flash": {
-          "status": "skipped",
-          "message": "未配置 ZHIPU_KEY",
-          "checked_at": "2026-12-17T00:58:17Z",
-          "model": "glm-4.6v-flash"
         },
         "glm-4.1v-thinking-flash": {
           "status": "skipped",
           "message": "未配置 ZHIPU_KEY",
-          "checked_at": "2026-12-17T00:58:17Z",
+          "checked_at": "2026-12-17T22:53:05Z",
           "model": "glm-4.1v-thinking-flash"
+        },
+        "GLM-4.6V-Flash": {
+          "status": "skipped",
+          "message": "未配置 ZHIPU_KEY",
+          "checked_at": "2026-12-17T22:53:05Z",
+          "model": "GLM-4.6V-Flash"
+        },
+        "glm-4v-flash": {
+          "status": "skipped",
+          "message": "未配置 ZHIPU_KEY",
+          "checked_at": "2026-12-17T22:53:05Z",
+          "model": "glm-4v-flash"
+        },
+        "glm-4-flash-250414": {
+          "status": "skipped",
+          "message": "未配置 ZHIPU_KEY",
+          "checked_at": "2026-12-17T22:53:05Z",
+          "model": "glm-4-flash-250414"
         }
       }
     },
     "moonshot": {
       "status": "skipped",
-      "checked_at": "2026-12-17T00:58:17Z",
+      "checked_at": "2026-12-17T22:53:05Z",
       "models": {
+        "kimi-k2.5": {
+          "status": "skipped",
+          "message": "未配置 MOONSHOT_KEY",
+          "checked_at": "2026-12-17T22:53:05Z",
+          "model": "kimi-k2.5"
+        },
         "kimi-k3": {
           "status": "skipped",
           "message": "未配置 MOONSHOT_KEY",
-          "checked_at": "2026-12-17T00:58:17Z",
+          "checked_at": "2026-12-17T22:53:05Z",
           "model": "kimi-k3"
         },
         "kimi-k2.7-code": {
           "status": "skipped",
           "message": "未配置 MOONSHOT_KEY",
-          "checked_at": "2026-12-17T00:58:17Z",
+          "checked_at": "2026-12-17T22:53:05Z",
           "model": "kimi-k2.7-code"
-        },
-        "kimi-k2.5": {
-          "status": "skipped",
-          "message": "未配置 MOONSHOT_KEY",
-          "checked_at": "2026-12-17T00:58:17Z",
-          "model": "kimi-k2.5"
         }
       }
     },
     "dashscope": {
       "status": "skipped",
-      "checked_at": "2026-12-17T00:58:17Z",
+      "checked_at": "2026-12-17T22:53:05Z",
       "models": {
-        "qwen-turbo": {
-          "status": "skipped",
-          "message": "未配置 DASHSCOPE_KEY",
-          "checked_at": "2026-12-17T00:58:17Z",
-          "model": "qwen-turbo"
-        },
-        "qwen-long": {
-          "status": "skipped",
-          "message": "未配置 DASHSCOPE_KEY",
-          "checked_at": "2026-12-17T00:58:17Z",
-          "model": "qwen-long"
-        },
         "qwen-plus": {
           "status": "skipped",
           "message": "未配置 DASHSCOPE_KEY",
-          "checked_at": "2026-12-17T00:58:17Z",
+          "checked_at": "2026-12-17T22:53:05Z",
           "model": "qwen-plus"
         },
-        "qwen3.8-flash": {
+        "qwen-turbo": {
           "status": "skipped",
           "message": "未配置 DASHSCOPE_KEY",
-          "checked_at": "2026-12-17T00:58:17Z",
-          "model": "qwen3.8-flash"
+          "checked_at": "2026-12-17T22:53:05Z",
+          "model": "qwen-turbo"
         },
         "qwen3.8-max": {
           "status": "skipped",
           "message": "未配置 DASHSCOPE_KEY",
-          "checked_at": "2026-12-17T00:58:17Z",
+          "checked_at": "2026-12-17T22:53:05Z",
           "model": "qwen3.8-max"
+        },
+        "qwen-long": {
+          "status": "skipped",
+          "message": "未配置 DASHSCOPE_KEY",
+          "checked_at": "2026-12-17T22:53:05Z",
+          "model": "qwen-long"
+        },
+        "qwen3.8-flash": {
+          "status": "skipped",
+          "message": "未配置 DASHSCOPE_KEY",
+          "checked_at": "2026-12-17T22:53:05Z",
+          "model": "qwen3.8-flash"
         }
       }
     },
     "siliconflow": {
       "status": "skipped",
-      "checked_at": "2026-12-17T00:58:17Z",
+      "checked_at": "2026-12-17T22:53:05Z",
       "models": {
-        "Qwen/Qwen3.5-4B": {
-          "status": "skipped",
-          "message": "未配置 SILICONFLOW_KEY",
-          "checked_at": "2026-12-17T00:58:17Z",
-          "model": "Qwen/Qwen3.5-4B"
-        },
         "Qwen/Qwen3-8B": {
           "status": "skipped",
           "message": "未配置 SILICONFLOW_KEY",
-          "checked_at": "2026-12-17T00:58:17Z",
+          "checked_at": "2026-12-17T22:53:05Z",
           "model": "Qwen/Qwen3-8B"
         },
-        "deepseek-ai/DeepSeek-R1-0528-Qwen3-8B": {
+        "Qwen/Qwen3.5-4B": {
           "status": "skipped",
           "message": "未配置 SILICONFLOW_KEY",
-          "checked_at": "2026-12-17T00:58:17Z",
-          "model": "deepseek-ai/DeepSeek-R1-0528-Qwen3-8B"
+          "checked_at": "2026-12-17T22:53:05Z",
+          "model": "Qwen/Qwen3.5-4B"
         },
         "Qwen/Qwen2.5-7B-Instruct": {
           "status": "skipped",
           "message": "未配置 SILICONFLOW_KEY",
-          "checked_at": "2026-12-17T00:58:17Z",
+          "checked_at": "2026-12-17T22:53:05Z",
           "model": "Qwen/Qwen2.5-7B-Instruct"
         },
         "Abbreviation": {
           "status": "skipped",
           "message": "未配置 SILICONFLOW_KEY",
-          "checked_at": "2026-12-17T00:58:17Z",
+          "checked_at": "2026-12-17T22:53:05Z",
           "model": "Abbreviation"
         },
         "tencent/Hunyuan-MT-7B": {
           "status": "skipped",
           "message": "未配置 SILICONFLOW_KEY",
-          "checked_at": "2026-12-17T00:58:17Z",
+          "checked_at": "2026-12-17T22:53:05Z",
           "model": "tencent/Hunyuan-MT-7B"
         },
         "THUDM/GLM-Z1-9B-0414": {
           "status": "skipped",
           "message": "未配置 SILICONFLOW_KEY",
-          "checked_at": "2026-12-17T00:58:17Z",
+          "checked_at": "2026-12-17T22:53:05Z",
           "model": "THUDM/GLM-Z1-9B-0414"
+        },
+        "deepseek-ai/DeepSeek-R1-0528-Qwen3-8B": {
+          "status": "skipped",
+          "message": "未配置 SILICONFLOW_KEY",
+          "checked_at": "2026-12-17T22:53:05Z",
+          "model": "deepseek-ai/DeepSeek-R1-0528-Qwen3-8B"
         },
         "XingChenAGI/Xing4.0-29B": {
           "status": "skipped",
           "message": "未配置 SILICONFLOW_KEY",
-          "checked_at": "2026-12-17T00:58:17Z",
+          "checked_at": "2026-12-17T22:53:05Z",
           "model": "XingChenAGI/Xing4.0-29B"
         },
         "THUDM/GLM-4-9B-0414": {
           "status": "skipped",
           "message": "未配置 SILICONFLOW_KEY",
-          "checked_at": "2026-12-17T00:58:17Z",
+          "checked_at": "2026-12-17T22:53:05Z",
           "model": "THUDM/GLM-4-9B-0414"
         }
       }
     },
     "modelscope": {
       "status": "skipped",
-      "checked_at": "2026-12-17T00:58:17Z",
+      "checked_at": "2026-12-17T22:53:05Z",
       "models": {
-        "MedAIBase/AntAngelMed": {
-          "status": "skipped",
-          "message": "未配置 MODELSCOPE_KEY",
-          "checked_at": "2026-12-17T00:58:17Z",
-          "model": "MedAIBase/AntAngelMed"
-        },
-        "Qwen/Qwen3.8-Flash-Next": {
-          "status": "skipped",
-          "message": "未配置 MODELSCOPE_KEY",
-          "checked_at": "2026-12-17T00:58:17Z",
-          "model": "Qwen/Qwen3.8-Flash-Next"
-        },
-        "MiniMax-M3": {
-          "status": "skipped",
-          "message": "未配置 MODELSCOPE_KEY",
-          "checked_at": "2026-12-17T00:58:17Z",
-          "model": "MiniMax-M3"
-        },
-        "Qwen/Qwen3.5-122B-A10B": {
-          "status": "skipped",
-          "message": "未配置 MODELSCOPE_KEY",
-          "checked_at": "2026-12-17T00:58:17Z",
-          "model": "Qwen/Qwen3.5-122B-A10B"
-        },
-        "stepfun-ai/Step-3.5-Flash": {
-          "status": "skipped",
-          "message": "未配置 MODELSCOPE_KEY",
-          "checked_at": "2026-12-17T00:58:17Z",
-          "model": "stepfun-ai/Step-3.5-Flash"
-        },
         "nex-agi/Nex-N2.5-Pro": {
           "status": "skipped",
           "message": "未配置 MODELSCOPE_KEY",
-          "checked_at": "2026-12-17T00:58:17Z",
+          "checked_at": "2026-12-17T22:53:05Z",
           "model": "nex-agi/Nex-N2.5-Pro"
-        },
-        "opencompass/CompassJudger-1-32B-Instruct": {
-          "status": "skipped",
-          "message": "未配置 MODELSCOPE_KEY",
-          "checked_at": "2026-12-17T00:58:17Z",
-          "model": "opencompass/CompassJudger-1-32B-Instruct"
-        },
-        "deepseek-ai/DeepSeek-V4-Pro-0813": {
-          "status": "skipped",
-          "message": "未配置 MODELSCOPE_KEY",
-          "checked_at": "2026-12-17T00:58:17Z",
-          "model": "deepseek-ai/DeepSeek-V4-Pro-0813"
-        },
-        "GLM-4.7-FlashX": {
-          "status": "skipped",
-          "message": "未配置 MODELSCOPE_KEY",
-          "checked_at": "2026-12-17T00:58:17Z",
-          "model": "GLM-4.7-FlashX"
-        },
-        "XGenerationLab/XiYanSQL-QwenCoder-32B-2504": {
-          "status": "skipped",
-          "message": "未配置 MODELSCOPE_KEY",
-          "checked_at": "2026-12-17T00:58:17Z",
-          "model": "XGenerationLab/XiYanSQL-QwenCoder-32B-2504"
-        },
-        "stepfun-ai/Step-3.7-Flash": {
-          "status": "skipped",
-          "message": "未配置 MODELSCOPE_KEY",
-          "checked_at": "2026-12-17T00:58:17Z",
-          "model": "stepfun-ai/Step-3.7-Flash"
-        },
-        "Qwen/Qwen3.8-27B": {
-          "status": "skipped",
-          "message": "未配置 MODELSCOPE_KEY",
-          "checked_at": "2026-12-17T00:58:17Z",
-          "model": "Qwen/Qwen3.8-27B"
-        },
-        "deepseek-ai/DeepSeek-V4-Flash": {
-          "status": "skipped",
-          "message": "未配置 MODELSCOPE_KEY",
-          "checked_at": "2026-12-17T00:58:17Z",
-          "model": "deepseek-ai/DeepSeek-V4-Flash"
-        },
-        "Qwen/Qwen3.5-397B-A17B": {
-          "status": "skipped",
-          "message": "未配置 MODELSCOPE_KEY",
-          "checked_at": "2026-12-17T00:58:17Z",
-          "model": "Qwen/Qwen3.5-397B-A17B"
-        },
-        "GLM-5.1": {
-          "status": "skipped",
-          "message": "未配置 MODELSCOPE_KEY",
-          "checked_at": "2026-12-17T00:58:17Z",
-          "model": "GLM-5.1"
-        },
-        "XGenerationLab/XiYanSQL-QwenCoder-32B-2412": {
-          "status": "skipped",
-          "message": "未配置 MODELSCOPE_KEY",
-          "checked_at": "2026-12-17T00:58:17Z",
-          "model": "XGenerationLab/XiYanSQL-QwenCoder-32B-2412"
         },
         "deepseek-ai/DeepSeek-V4-Pro": {
           "status": "skipped",
           "message": "未配置 MODELSCOPE_KEY",
-          "checked_at": "2026-12-17T00:58:17Z",
+          "checked_at": "2026-12-17T22:53:05Z",
           "model": "deepseek-ai/DeepSeek-V4-Pro"
         },
         "ZhipuAI/GLM-4.7-Flash": {
           "status": "skipped",
           "message": "未配置 MODELSCOPE_KEY",
-          "checked_at": "2026-12-17T00:58:17Z",
+          "checked_at": "2026-12-17T22:53:05Z",
           "model": "ZhipuAI/GLM-4.7-Flash"
         },
         "deepseek-ai/DeepSeek-V4.1-Flash": {
           "status": "skipped",
           "message": "未配置 MODELSCOPE_KEY",
-          "checked_at": "2026-12-17T00:58:17Z",
+          "checked_at": "2026-12-17T22:53:05Z",
           "model": "deepseek-ai/DeepSeek-V4.1-Flash"
+        },
+        "deepseek-ai/DeepSeek-V4-Pro-0813": {
+          "status": "skipped",
+          "message": "未配置 MODELSCOPE_KEY",
+          "checked_at": "2026-12-17T22:53:05Z",
+          "model": "deepseek-ai/DeepSeek-V4-Pro-0813"
+        },
+        "GLM-5.1": {
+          "status": "skipped",
+          "message": "未配置 MODELSCOPE_KEY",
+          "checked_at": "2026-12-17T22:53:05Z",
+          "model": "GLM-5.1"
+        },
+        "Qwen/Qwen3.8-27B": {
+          "status": "skipped",
+          "message": "未配置 MODELSCOPE_KEY",
+          "checked_at": "2026-12-17T22:53:05Z",
+          "model": "Qwen/Qwen3.8-27B"
+        },
+        "opencompass/CompassJudger-1-32B-Instruct": {
+          "status": "skipped",
+          "message": "未配置 MODELSCOPE_KEY",
+          "checked_at": "2026-12-17T22:53:05Z",
+          "model": "opencompass/CompassJudger-1-32B-Instruct"
+        },
+        "XGenerationLab/XiYanSQL-QwenCoder-32B-2412": {
+          "status": "skipped",
+          "message": "未配置 MODELSCOPE_KEY",
+          "checked_at": "2026-12-17T22:53:05Z",
+          "model": "XGenerationLab/XiYanSQL-QwenCoder-32B-2412"
+        },
+        "stepfun-ai/Step-3.7-Flash": {
+          "status": "skipped",
+          "message": "未配置 MODELSCOPE_KEY",
+          "checked_at": "2026-12-17T22:53:05Z",
+          "model": "stepfun-ai/Step-3.7-Flash"
+        },
+        "deepseek-ai/DeepSeek-V4-Flash": {
+          "status": "skipped",
+          "message": "未配置 MODELSCOPE_KEY",
+          "checked_at": "2026-12-17T22:53:05Z",
+          "model": "deepseek-ai/DeepSeek-V4-Flash"
+        },
+        "Qwen/Qwen3.5-397B-A17B": {
+          "status": "skipped",
+          "message": "未配置 MODELSCOPE_KEY",
+          "checked_at": "2026-12-17T22:53:05Z",
+          "model": "Qwen/Qwen3.5-397B-A17B"
+        },
+        "Qwen/Qwen3.8-Flash-Next": {
+          "status": "skipped",
+          "message": "未配置 MODELSCOPE_KEY",
+          "checked_at": "2026-12-17T22:53:05Z",
+          "model": "Qwen/Qwen3.8-Flash-Next"
+        },
+        "Qwen/Qwen3.5-122B-A10B": {
+          "status": "skipped",
+          "message": "未配置 MODELSCOPE_KEY",
+          "checked_at": "2026-12-17T22:53:05Z",
+          "model": "Qwen/Qwen3.5-122B-A10B"
+        },
+        "MiniMax-M3": {
+          "status": "skipped",
+          "message": "未配置 MODELSCOPE_KEY",
+          "checked_at": "2026-12-17T22:53:05Z",
+          "model": "MiniMax-M3"
+        },
+        "XGenerationLab/XiYanSQL-QwenCoder-32B-2504": {
+          "status": "skipped",
+          "message": "未配置 MODELSCOPE_KEY",
+          "checked_at": "2026-12-17T22:53:05Z",
+          "model": "XGenerationLab/XiYanSQL-QwenCoder-32B-2504"
+        },
+        "stepfun-ai/Step-3.5-Flash": {
+          "status": "skipped",
+          "message": "未配置 MODELSCOPE_KEY",
+          "checked_at": "2026-12-17T22:53:05Z",
+          "model": "stepfun-ai/Step-3.5-Flash"
+        },
+        "GLM-4.7-FlashX": {
+          "status": "skipped",
+          "message": "未配置 MODELSCOPE_KEY",
+          "checked_at": "2026-12-17T22:53:05Z",
+          "model": "GLM-4.7-FlashX"
+        },
+        "MedAIBase/AntAngelMed": {
+          "status": "skipped",
+          "message": "未配置 MODELSCOPE_KEY",
+          "checked_at": "2026-12-17T22:53:05Z",
+          "model": "MedAIBase/AntAngelMed"
         },
         "MusePublic/Qwen-Image-Edit": {
           "status": "skipped",
           "message": "未配置 MODELSCOPE_KEY",
-          "checked_at": "2026-12-17T00:58:17Z",
+          "checked_at": "2026-12-17T22:53:05Z",
           "model": "MusePublic/Qwen-Image-Edit"
         },
         "OpenGVLab/InternVL3_5-241B-A28B": {
           "status": "skipped",
           "message": "未配置 MODELSCOPE_KEY",
-          "checked_at": "2026-12-17T00:58:17Z",
+          "checked_at": "2026-12-17T22:53:05Z",
           "model": "OpenGVLab/InternVL3_5-241B-A28B"
         },
         "PaddlePaddle/ERNIE-4.5-21B-A3B-PT": {
           "status": "skipped",
           "message": "未配置 MODELSCOPE_KEY",
-          "checked_at": "2026-12-17T00:58:17Z",
+          "checked_at": "2026-12-17T22:53:05Z",
           "model": "PaddlePaddle/ERNIE-4.5-21B-A3B-PT"
         },
         "PaddlePaddle/ERNIE-4.5-300B-A47B-PT": {
           "status": "skipped",
           "message": "未配置 MODELSCOPE_KEY",
-          "checked_at": "2026-12-17T00:58:17Z",
+          "checked_at": "2026-12-17T22:53:05Z",
           "model": "PaddlePaddle/ERNIE-4.5-300B-A47B-PT"
         },
         "PaddlePaddle/ERNIE-4.5-VL-28B-A3B-PT": {
           "status": "skipped",
           "message": "未配置 MODELSCOPE_KEY",
-          "checked_at": "2026-12-17T00:58:17Z",
+          "checked_at": "2026-12-17T22:53:05Z",
           "model": "PaddlePaddle/ERNIE-4.5-VL-28B-A3B-PT"
         },
         "Qwen/Qwen-Image-Edit": {
           "status": "skipped",
           "message": "未配置 MODELSCOPE_KEY",
-          "checked_at": "2026-12-17T00:58:17Z",
+          "checked_at": "2026-12-17T22:53:05Z",
           "model": "Qwen/Qwen-Image-Edit"
         },
         "Shanghai_AI_Laboratory/Intern-S1": {
           "status": "skipped",
           "message": "未配置 MODELSCOPE_KEY",
-          "checked_at": "2026-12-17T00:58:17Z",
+          "checked_at": "2026-12-17T22:53:05Z",
           "model": "Shanghai_AI_Laboratory/Intern-S1"
         },
         "Shanghai_AI_Laboratory/Intern-S2-Preview": {
           "status": "skipped",
           "message": "未配置 MODELSCOPE_KEY",
-          "checked_at": "2026-12-17T00:58:17Z",
+          "checked_at": "2026-12-17T22:53:05Z",
           "model": "Shanghai_AI_Laboratory/Intern-S2-Preview"
         },
         "early-access/EA-29B-A4B": {
           "status": "skipped",
           "message": "未配置 MODELSCOPE_KEY",
-          "checked_at": "2026-12-17T00:58:17Z",
+          "checked_at": "2026-12-17T22:53:05Z",
           "model": "early-access/EA-29B-A4B"
         },
         "Shanghai_AI_Laboratory/Intern-S1-mini": {
           "status": "skipped",
           "message": "未配置 MODELSCOPE_KEY",
-          "checked_at": "2026-12-17T00:58:17Z",
+          "checked_at": "2026-12-17T22:53:05Z",
           "model": "Shanghai_AI_Laboratory/Intern-S1-mini"
         },
         "nex-agi/Nex-N2.5-mini": {
           "status": "skipped",
           "message": "未配置 MODELSCOPE_KEY",
-          "checked_at": "2026-12-17T00:58:17Z",
+          "checked_at": "2026-12-17T22:53:05Z",
           "model": "nex-agi/Nex-N2.5-mini"
         },
         "meituan-longcat/LongCat-Flash-Lite": {
           "status": "skipped",
           "message": "未配置 MODELSCOPE_KEY",
-          "checked_at": "2026-12-17T00:58:17Z",
+          "checked_at": "2026-12-17T22:53:05Z",
           "model": "meituan-longcat/LongCat-Flash-Lite"
         },
         "MiniMax/MiniMax-M1-80k": {
           "status": "skipped",
           "message": "未配置 MODELSCOPE_KEY",
-          "checked_at": "2026-12-17T00:58:17Z",
+          "checked_at": "2026-12-17T22:53:05Z",
           "model": "MiniMax/MiniMax-M1-80k"
         },
         "PaddlePaddle/ERNIE-4.5-0.3B-PT": {
           "status": "skipped",
           "message": "未配置 MODELSCOPE_KEY",
-          "checked_at": "2026-12-17T00:58:17Z",
+          "checked_at": "2026-12-17T22:53:05Z",
           "model": "PaddlePaddle/ERNIE-4.5-0.3B-PT"
         },
         "mistralai/Mistral-Large-Instruct-2407": {
           "status": "skipped",
           "message": "未配置 MODELSCOPE_KEY",
-          "checked_at": "2026-12-17T00:58:17Z",
+          "checked_at": "2026-12-17T22:53:05Z",
           "model": "mistralai/Mistral-Large-Instruct-2407"
         },
         "Qwen/Qwen3.5-35B-A3B": {
           "status": "skipped",
           "message": "未配置 MODELSCOPE_KEY",
-          "checked_at": "2026-12-17T00:58:17Z",
+          "checked_at": "2026-12-17T22:53:05Z",
           "model": "Qwen/Qwen3.5-35B-A3B"
         },
         "Qwen/Qwen3.5-27B": {
           "status": "skipped",
           "message": "未配置 MODELSCOPE_KEY",
-          "checked_at": "2026-12-17T00:58:17Z",
+          "checked_at": "2026-12-17T22:53:05Z",
           "model": "Qwen/Qwen3.5-27B"
         },
         "deepseek-ai/DeepSeek-V4-Flash-0731": {
           "status": "skipped",
           "message": "未配置 MODELSCOPE_KEY",
-          "checked_at": "2026-12-17T00:58:17Z",
+          "checked_at": "2026-12-17T22:53:05Z",
           "model": "deepseek-ai/DeepSeek-V4-Flash-0731"
         },
         "stepfun-ai/Step-5-Preview": {
           "status": "skipped",
           "message": "未配置 MODELSCOPE_KEY",
-          "checked_at": "2026-12-17T00:58:17Z",
+          "checked_at": "2026-12-17T22:53:05Z",
           "model": "stepfun-ai/Step-5-Preview"
         },
         "deepseek-ai/DeepSeek-V4.1-Flash-1017": {
           "status": "skipped",
           "message": "未配置 MODELSCOPE_KEY",
-          "checked_at": "2026-12-17T00:58:17Z",
+          "checked_at": "2026-12-17T22:53:05Z",
           "model": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
         },
         "MiniMax/MiniMax-M3": {
           "status": "skipped",
           "message": "未配置 MODELSCOPE_KEY",
-          "checked_at": "2026-12-17T00:58:17Z",
+          "checked_at": "2026-12-17T22:53:05Z",
           "model": "MiniMax/MiniMax-M3"
         },
         "ZhipuAI/GLM-5.2": {
           "status": "skipped",
           "message": "未配置 MODELSCOPE_KEY",
-          "checked_at": "2026-12-17T00:58:17Z",
+          "checked_at": "2026-12-17T22:53:05Z",
           "model": "ZhipuAI/GLM-5.2"
         }
       }
     },
     "hunyuan": {
       "status": "skipped",
-      "checked_at": "2026-12-17T00:58:17Z",
+      "checked_at": "2026-12-17T22:53:05Z",
       "models": {
         "hy4-preview": {
           "status": "skipped",
           "message": "未配置 HUNYUAN_KEY",
-          "checked_at": "2026-12-17T00:58:17Z",
+          "checked_at": "2026-12-17T22:53:05Z",
           "model": "hy4-preview"
         },
         "hy3-preview": {
           "status": "skipped",
           "message": "未配置 HUNYUAN_KEY",
-          "checked_at": "2026-12-17T00:58:17Z",
+          "checked_at": "2026-12-17T22:53:05Z",
           "model": "hy3-preview"
         }
       }
     },
     "qianfan": {
       "status": "skipped",
-      "checked_at": "2026-12-17T00:58:17Z",
+      "checked_at": "2026-12-17T22:53:05Z",
       "models": {
-        "DeepSeek-R1": {
-          "status": "skipped",
-          "message": "未配置 QIANFAN_KEY",
-          "checked_at": "2026-12-17T00:58:17Z",
-          "model": "DeepSeek-R1"
-        },
         "ERNIE-4.5-Turbo-128K": {
           "status": "skipped",
           "message": "未配置 QIANFAN_KEY",
-          "checked_at": "2026-12-17T00:58:17Z",
+          "checked_at": "2026-12-17T22:53:05Z",
           "model": "ERNIE-4.5-Turbo-128K"
+        },
+        "DeepSeek-R1": {
+          "status": "skipped",
+          "message": "未配置 QIANFAN_KEY",
+          "checked_at": "2026-12-17T22:53:05Z",
+          "model": "DeepSeek-R1"
         },
         "ERNIE-4.5-Turbo-32K": {
           "status": "skipped",
           "message": "未配置 QIANFAN_KEY",
-          "checked_at": "2026-12-17T00:58:17Z",
+          "checked_at": "2026-12-17T22:53:05Z",
           "model": "ERNIE-4.5-Turbo-32K"
         },
         "Kimi-K2-Instruct": {
           "status": "skipped",
           "message": "未配置 QIANFAN_KEY",
-          "checked_at": "2026-12-17T00:58:17Z",
+          "checked_at": "2026-12-17T22:53:05Z",
           "model": "Kimi-K2-Instruct"
         }
       }
     },
     "volc-ark": {
       "status": "skipped",
-      "checked_at": "2026-12-17T00:58:17Z",
+      "checked_at": "2026-12-17T22:53:05Z",
       "models": {
-        "doubao-seed-evolving": {
+        "glm-5-3-flash-260828": {
           "status": "skipped",
           "message": "未配置 VOLC_ARK_KEY",
-          "checked_at": "2026-12-17T00:58:17Z",
-          "model": "doubao-seed-evolving"
-        },
-        "doubao-seed-2-1-turbo-260628": {
-          "status": "skipped",
-          "message": "未配置 VOLC_ARK_KEY",
-          "checked_at": "2026-12-17T00:58:17Z",
-          "model": "doubao-seed-2-1-turbo-260628"
-        },
-        "deepseek-v4-1-flash-261017": {
-          "status": "skipped",
-          "message": "未配置 VOLC_ARK_KEY",
-          "checked_at": "2026-12-17T00:58:17Z",
-          "model": "deepseek-v4-1-flash-261017"
-        },
-        "doubao-seed-2-1-pro-260628": {
-          "status": "skipped",
-          "message": "未配置 VOLC_ARK_KEY",
-          "checked_at": "2026-12-17T00:58:17Z",
-          "model": "doubao-seed-2-1-pro-260628"
+          "checked_at": "2026-12-17T22:53:05Z",
+          "model": "glm-5-3-flash-260828"
         },
         "kimi-k3-1-pro-261024": {
           "status": "skipped",
           "message": "未配置 VOLC_ARK_KEY",
-          "checked_at": "2026-12-17T00:58:17Z",
+          "checked_at": "2026-12-17T22:53:05Z",
           "model": "kimi-k3-1-pro-261024"
         },
-        "glm-5-3-flash-260828": {
+        "doubao-seed-2-1-turbo-260628": {
           "status": "skipped",
           "message": "未配置 VOLC_ARK_KEY",
-          "checked_at": "2026-12-17T00:58:17Z",
-          "model": "glm-5-3-flash-260828"
+          "checked_at": "2026-12-17T22:53:05Z",
+          "model": "doubao-seed-2-1-turbo-260628"
         },
-        "doubao-seed-2-1-pro-260915": {
+        "doubao-seed-2-1-pro-260628": {
           "status": "skipped",
           "message": "未配置 VOLC_ARK_KEY",
-          "checked_at": "2026-12-17T00:58:17Z",
-          "model": "doubao-seed-2-1-pro-260915"
+          "checked_at": "2026-12-17T22:53:05Z",
+          "model": "doubao-seed-2-1-pro-260628"
         },
         "doubao-seed-2-1-lite-260915": {
           "status": "skipped",
           "message": "未配置 VOLC_ARK_KEY",
-          "checked_at": "2026-12-17T00:58:17Z",
+          "checked_at": "2026-12-17T22:53:05Z",
           "model": "doubao-seed-2-1-lite-260915"
+        },
+        "deepseek-v4-1-flash-261017": {
+          "status": "skipped",
+          "message": "未配置 VOLC_ARK_KEY",
+          "checked_at": "2026-12-17T22:53:05Z",
+          "model": "deepseek-v4-1-flash-261017"
+        },
+        "doubao-seed-2-1-pro-260915": {
+          "status": "skipped",
+          "message": "未配置 VOLC_ARK_KEY",
+          "checked_at": "2026-12-17T22:53:05Z",
+          "model": "doubao-seed-2-1-pro-260915"
+        },
+        "doubao-seed-evolving": {
+          "status": "skipped",
+          "message": "未配置 VOLC_ARK_KEY",
+          "checked_at": "2026-12-17T22:53:05Z",
+          "model": "doubao-seed-evolving"
         }
       }
     },
     "spark": {
       "status": "skipped",
-      "checked_at": "2026-12-17T00:58:17Z",
+      "checked_at": "2026-12-17T22:53:05Z",
       "models": {
         "lite": {
           "status": "skipped",
           "message": "未配置 SPARK_KEY",
-          "checked_at": "2026-12-17T00:58:17Z",
+          "checked_at": "2026-12-17T22:53:05Z",
           "model": "lite"
         }
       }
     },
     "minimax": {
       "status": "skipped",
-      "checked_at": "2026-12-17T00:58:17Z",
+      "checked_at": "2026-12-17T22:53:05Z",
       "models": {
-        "MiniMax-M2.7": {
-          "status": "skipped",
-          "message": "未配置 MINIMAX_KEY",
-          "checked_at": "2026-12-17T00:58:17Z",
-          "model": "MiniMax-M2.7"
-        },
         "MiniMax-M2.5": {
           "status": "skipped",
           "message": "未配置 MINIMAX_KEY",
-          "checked_at": "2026-12-17T00:58:17Z",
+          "checked_at": "2026-12-17T22:53:05Z",
           "model": "MiniMax-M2.5"
         },
         "MiniMax-M3": {
           "status": "skipped",
           "message": "未配置 MINIMAX_KEY",
-          "checked_at": "2026-12-17T00:58:17Z",
+          "checked_at": "2026-12-17T22:53:05Z",
           "model": "MiniMax-M3"
+        },
+        "MiniMax-M2.7": {
+          "status": "skipped",
+          "message": "未配置 MINIMAX_KEY",
+          "checked_at": "2026-12-17T22:53:05Z",
+          "model": "MiniMax-M2.7"
         }
       }
     },
     "stepfun": {
       "status": "skipped",
-      "checked_at": "2026-12-17T00:58:17Z",
+      "checked_at": "2026-12-17T22:53:05Z",
       "models": {
         "step-gui": {
           "status": "skipped",
           "message": "未配置 STEPFUN_KEY",
-          "checked_at": "2026-12-17T00:58:17Z",
+          "checked_at": "2026-12-17T22:53:05Z",
           "model": "step-gui"
         }
       }
     },
     "yi": {
       "status": "skipped",
-      "checked_at": "2026-12-17T00:58:17Z",
+      "checked_at": "2026-12-17T22:53:05Z",
       "models": {
         "yi-lightning": {
           "status": "skipped",
           "message": "未配置 YI_KEY",
-          "checked_at": "2026-12-17T00:58:17Z",
+          "checked_at": "2026-12-17T22:53:05Z",
           "model": "yi-lightning"
         },
         "yi-vision-v2": {
           "status": "skipped",
           "message": "未配置 YI_KEY",
-          "checked_at": "2026-12-17T00:58:17Z",
+          "checked_at": "2026-12-17T22:53:05Z",
           "model": "yi-vision-v2"
         }
       }
     },
     "baichuan": {
       "status": "skipped",
-      "checked_at": "2026-12-17T00:58:17Z",
+      "checked_at": "2026-12-17T22:53:05Z",
       "models": {
-        "Baichuan4-Air": {
-          "status": "skipped",
-          "message": "未配置 BAICHUAN_KEY",
-          "checked_at": "2026-12-17T00:58:17Z",
-          "model": "Baichuan4-Air"
-        },
         "Baichuan-M3-Plus": {
           "status": "skipped",
           "message": "未配置 BAICHUAN_KEY",
-          "checked_at": "2026-12-17T00:58:17Z",
+          "checked_at": "2026-12-17T22:53:05Z",
           "model": "Baichuan-M3-Plus"
-        },
-        "Baichuan4": {
-          "status": "skipped",
-          "message": "未配置 BAICHUAN_KEY",
-          "checked_at": "2026-12-17T00:58:17Z",
-          "model": "Baichuan4"
-        },
-        "Baichuan3-Turbo-128k": {
-          "status": "skipped",
-          "message": "未配置 BAICHUAN_KEY",
-          "checked_at": "2026-12-17T00:58:17Z",
-          "model": "Baichuan3-Turbo-128k"
         },
         "Baichuan-M3": {
           "status": "skipped",
           "message": "未配置 BAICHUAN_KEY",
-          "checked_at": "2026-12-17T00:58:17Z",
+          "checked_at": "2026-12-17T22:53:05Z",
           "model": "Baichuan-M3"
+        },
+        "Baichuan4-Air": {
+          "status": "skipped",
+          "message": "未配置 BAICHUAN_KEY",
+          "checked_at": "2026-12-17T22:53:05Z",
+          "model": "Baichuan4-Air"
+        },
+        "Baichuan4": {
+          "status": "skipped",
+          "message": "未配置 BAICHUAN_KEY",
+          "checked_at": "2026-12-17T22:53:05Z",
+          "model": "Baichuan4"
         },
         "Baichuan4-Turbo": {
           "status": "skipped",
           "message": "未配置 BAICHUAN_KEY",
-          "checked_at": "2026-12-17T00:58:17Z",
+          "checked_at": "2026-12-17T22:53:05Z",
           "model": "Baichuan4-Turbo"
+        },
+        "Baichuan3-Turbo-128k": {
+          "status": "skipped",
+          "message": "未配置 BAICHUAN_KEY",
+          "checked_at": "2026-12-17T22:53:05Z",
+          "model": "Baichuan3-Turbo-128k"
         }
       }
     },
     "openrouter": {
       "status": "skipped",
-      "checked_at": "2026-12-17T00:58:17Z",
+      "checked_at": "2026-12-17T22:53:05Z",
       "models": {
         "qwen/qwen3.8-27b:free": {
           "status": "skipped",
           "message": "未配置 OPENROUTER_KEY",
-          "checked_at": "2026-12-17T00:58:17Z",
+          "checked_at": "2026-12-17T22:53:05Z",
           "model": "qwen/qwen3.8-27b:free"
-        },
-        "openrouter/free": {
-          "status": "skipped",
-          "message": "未配置 OPENROUTER_KEY",
-          "checked_at": "2026-12-17T00:58:17Z",
-          "model": "openrouter/free"
         },
         "liquid/lfm-2.5-2.6b:free": {
           "status": "skipped",
           "message": "未配置 OPENROUTER_KEY",
-          "checked_at": "2026-12-17T00:58:17Z",
+          "checked_at": "2026-12-17T22:53:05Z",
           "model": "liquid/lfm-2.5-2.6b:free"
         },
-        "baidu/ernie-5.5-flash-preview:free": {
+        "openrouter/free": {
           "status": "skipped",
           "message": "未配置 OPENROUTER_KEY",
-          "checked_at": "2026-12-17T00:58:17Z",
-          "model": "baidu/ernie-5.5-flash-preview:free"
-        },
-        "nvidia/nemotron-3.5-super-vl:free": {
-          "status": "skipped",
-          "message": "未配置 OPENROUTER_KEY",
-          "checked_at": "2026-12-17T00:58:17Z",
-          "model": "nvidia/nemotron-3.5-super-vl:free"
-        },
-        "stealth/crouton-alpha": {
-          "status": "skipped",
-          "message": "未配置 OPENROUTER_KEY",
-          "checked_at": "2026-12-17T00:58:17Z",
-          "model": "stealth/crouton-alpha"
-        },
-        "recursive/flint-v1.0:free": {
-          "status": "skipped",
-          "message": "未配置 OPENROUTER_KEY",
-          "checked_at": "2026-12-17T00:58:17Z",
-          "model": "recursive/flint-v1.0:free"
-        },
-        "xingchen-agi/xing4.0-29b-a4b:free": {
-          "status": "skipped",
-          "message": "未配置 OPENROUTER_KEY",
-          "checked_at": "2026-12-17T00:58:17Z",
-          "model": "xingchen-agi/xing4.0-29b-a4b:free"
+          "checked_at": "2026-12-17T22:53:05Z",
+          "model": "openrouter/free"
         },
         "nvidia/nemotron-3.5-lightning:free": {
           "status": "skipped",
           "message": "未配置 OPENROUTER_KEY",
-          "checked_at": "2026-12-17T00:58:17Z",
+          "checked_at": "2026-12-17T22:53:05Z",
           "model": "nvidia/nemotron-3.5-lightning:free"
-        },
-        "nvidia/nemotron-3-ultra-550b-a55b:free": {
-          "status": "skipped",
-          "message": "未配置 OPENROUTER_KEY",
-          "checked_at": "2026-12-17T00:58:17Z",
-          "model": "nvidia/nemotron-3-ultra-550b-a55b:free"
-        },
-        "dots-studio/dots-3-note-preview:free": {
-          "status": "skipped",
-          "message": "未配置 OPENROUTER_KEY",
-          "checked_at": "2026-12-17T00:58:17Z",
-          "model": "dots-studio/dots-3-note-preview:free"
-        },
-        "google/lyria-3-pro-preview": {
-          "status": "skipped",
-          "message": "未配置 OPENROUTER_KEY",
-          "checked_at": "2026-12-17T00:58:17Z",
-          "model": "google/lyria-3-pro-preview"
-        },
-        "liquid/lfm-3-1.7b:free": {
-          "status": "skipped",
-          "message": "未配置 OPENROUTER_KEY",
-          "checked_at": "2026-12-17T00:58:17Z",
-          "model": "liquid/lfm-3-1.7b:free"
-        },
-        "google/gemma-4-26b-a4b-it:free": {
-          "status": "skipped",
-          "message": "未配置 OPENROUTER_KEY",
-          "checked_at": "2026-12-17T00:58:17Z",
-          "model": "google/gemma-4-26b-a4b-it:free"
-        },
-        "google/lyria-3-clip-preview": {
-          "status": "skipped",
-          "message": "未配置 OPENROUTER_KEY",
-          "checked_at": "2026-12-17T00:58:17Z",
-          "model": "google/lyria-3-clip-preview"
         },
         "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free": {
           "status": "skipped",
           "message": "未配置 OPENROUTER_KEY",
-          "checked_at": "2026-12-17T00:58:17Z",
+          "checked_at": "2026-12-17T22:53:05Z",
           "model": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free"
         },
         "google/gemma-4-31b-it:free": {
           "status": "skipped",
           "message": "未配置 OPENROUTER_KEY",
-          "checked_at": "2026-12-17T00:58:17Z",
+          "checked_at": "2026-12-17T22:53:05Z",
           "model": "google/gemma-4-31b-it:free"
+        },
+        "nvidia/nemotron-3-ultra-550b-a55b:free": {
+          "status": "skipped",
+          "message": "未配置 OPENROUTER_KEY",
+          "checked_at": "2026-12-17T22:53:05Z",
+          "model": "nvidia/nemotron-3-ultra-550b-a55b:free"
+        },
+        "liquid/lfm-3-1.7b:free": {
+          "status": "skipped",
+          "message": "未配置 OPENROUTER_KEY",
+          "checked_at": "2026-12-17T22:53:05Z",
+          "model": "liquid/lfm-3-1.7b:free"
         },
         "thinkingmachines/inkling-2-small:free": {
           "status": "skipped",
           "message": "未配置 OPENROUTER_KEY",
-          "checked_at": "2026-12-17T00:58:17Z",
+          "checked_at": "2026-12-17T22:53:05Z",
           "model": "thinkingmachines/inkling-2-small:free"
         },
         "cohere/north-mini-code:free": {
           "status": "skipped",
           "message": "未配置 OPENROUTER_KEY",
-          "checked_at": "2026-12-17T00:58:17Z",
+          "checked_at": "2026-12-17T22:53:05Z",
           "model": "cohere/north-mini-code:free"
+        },
+        "google/gemma-4-26b-a4b-it:free": {
+          "status": "skipped",
+          "message": "未配置 OPENROUTER_KEY",
+          "checked_at": "2026-12-17T22:53:05Z",
+          "model": "google/gemma-4-26b-a4b-it:free"
+        },
+        "recursive/flint-v1.0:free": {
+          "status": "skipped",
+          "message": "未配置 OPENROUTER_KEY",
+          "checked_at": "2026-12-17T22:53:05Z",
+          "model": "recursive/flint-v1.0:free"
+        },
+        "nvidia/nemotron-3.5-super-vl:free": {
+          "status": "skipped",
+          "message": "未配置 OPENROUTER_KEY",
+          "checked_at": "2026-12-17T22:53:05Z",
+          "model": "nvidia/nemotron-3.5-super-vl:free"
+        },
+        "baidu/ernie-5.5-flash-preview:free": {
+          "status": "skipped",
+          "message": "未配置 OPENROUTER_KEY",
+          "checked_at": "2026-12-17T22:53:05Z",
+          "model": "baidu/ernie-5.5-flash-preview:free"
+        },
+        "dots-studio/dots-3-note-preview:free": {
+          "status": "skipped",
+          "message": "未配置 OPENROUTER_KEY",
+          "checked_at": "2026-12-17T22:53:05Z",
+          "model": "dots-studio/dots-3-note-preview:free"
+        },
+        "google/lyria-3-pro-preview": {
+          "status": "skipped",
+          "message": "未配置 OPENROUTER_KEY",
+          "checked_at": "2026-12-17T22:53:05Z",
+          "model": "google/lyria-3-pro-preview"
+        },
+        "google/lyria-3-clip-preview": {
+          "status": "skipped",
+          "message": "未配置 OPENROUTER_KEY",
+          "checked_at": "2026-12-17T22:53:05Z",
+          "model": "google/lyria-3-clip-preview"
+        },
+        "xingchen-agi/xing4.0-29b-a4b:free": {
+          "status": "skipped",
+          "message": "未配置 OPENROUTER_KEY",
+          "checked_at": "2026-12-17T22:53:05Z",
+          "model": "xingchen-agi/xing4.0-29b-a4b:free"
+        },
+        "stealth/crouton-alpha": {
+          "status": "skipped",
+          "message": "未配置 OPENROUTER_KEY",
+          "checked_at": "2026-12-17T22:53:05Z",
+          "model": "stealth/crouton-alpha"
         },
         "particle-ai/particle-1:free": {
           "status": "skipped",
           "message": "未配置 OPENROUTER_KEY",
-          "checked_at": "2026-12-17T00:58:17Z",
+          "checked_at": "2026-12-17T22:53:05Z",
           "model": "particle-ai/particle-1:free"
         },
         "apodex/apodex-1.1-mini:free": {
           "status": "skipped",
           "message": "未配置 OPENROUTER_KEY",
-          "checked_at": "2026-12-17T00:58:17Z",
+          "checked_at": "2026-12-17T22:53:05Z",
           "model": "apodex/apodex-1.1-mini:free"
         },
         "inclusionai/ling-3.2-flash:free": {
           "status": "skipped",
           "message": "未配置 OPENROUTER_KEY",
-          "checked_at": "2026-12-17T00:58:17Z",
+          "checked_at": "2026-12-17T22:53:05Z",
           "model": "inclusionai/ling-3.2-flash:free"
         },
         "scaledown/toolcall:free": {
           "status": "skipped",
           "message": "未配置 OPENROUTER_KEY",
-          "checked_at": "2026-12-17T00:58:17Z",
+          "checked_at": "2026-12-17T22:53:05Z",
           "model": "scaledown/toolcall:free"
         },
         "~recursive/flint-latest:free": {
           "status": "skipped",
           "message": "未配置 OPENROUTER_KEY",
-          "checked_at": "2026-12-17T00:58:17Z",
+          "checked_at": "2026-12-17T22:53:05Z",
           "model": "~recursive/flint-latest:free"
         },
         "recursive/flint-v1.1:free": {
           "status": "skipped",
           "message": "未配置 OPENROUTER_KEY",
-          "checked_at": "2026-12-17T00:58:17Z",
+          "checked_at": "2026-12-17T22:53:05Z",
           "model": "recursive/flint-v1.1:free"
         },
         "stealth/tinsel-alpha": {
           "status": "skipped",
           "message": "未配置 OPENROUTER_KEY",
-          "checked_at": "2026-12-17T00:58:17Z",
+          "checked_at": "2026-12-17T22:53:05Z",
           "model": "stealth/tinsel-alpha"
         },
         "meta/muse-ember-1.1:free": {
           "status": "skipped",
           "message": "未配置 OPENROUTER_KEY",
-          "checked_at": "2026-12-17T00:58:17Z",
+          "checked_at": "2026-12-17T22:53:05Z",
           "model": "meta/muse-ember-1.1:free"
         },
         "~z-ai/glm-latest:free": {
           "status": "skipped",
           "message": "未配置 OPENROUTER_KEY",
-          "checked_at": "2026-12-17T00:58:17Z",
+          "checked_at": "2026-12-17T22:53:05Z",
           "model": "~z-ai/glm-latest:free"
         },
         "z-ai/glm-5.3:free": {
           "status": "skipped",
           "message": "未配置 OPENROUTER_KEY",
-          "checked_at": "2026-12-17T00:58:17Z",
+          "checked_at": "2026-12-17T22:53:05Z",
           "model": "z-ai/glm-5.3:free"
         },
         "google/lyria-4": {
           "status": "skipped",
           "message": "未配置 OPENROUTER_KEY",
-          "checked_at": "2026-12-17T00:58:17Z",
+          "checked_at": "2026-12-17T22:53:05Z",
           "model": "google/lyria-4"
         },
         "scaledown/toolcall-fast:free": {
           "status": "skipped",
           "message": "未配置 OPENROUTER_KEY",
-          "checked_at": "2026-12-17T00:58:17Z",
+          "checked_at": "2026-12-17T22:53:05Z",
           "model": "scaledown/toolcall-fast:free"
         }
       }
     },
     "groq": {
       "status": "skipped",
-      "checked_at": "2026-12-17T00:58:17Z",
+      "checked_at": "2026-12-17T22:53:05Z",
       "models": {
-        "openai/gpt-oss-120b": {
-          "status": "skipped",
-          "message": "未配置 GROQ_KEY",
-          "checked_at": "2026-12-17T00:58:17Z",
-          "model": "openai/gpt-oss-120b"
-        },
         "openai/gpt-oss-safeguard-20b": {
           "status": "skipped",
           "message": "未配置 GROQ_KEY",
-          "checked_at": "2026-12-17T00:58:17Z",
+          "checked_at": "2026-12-17T22:53:05Z",
           "model": "openai/gpt-oss-safeguard-20b"
-        },
-        "openai/gpt-oss-20b": {
-          "status": "skipped",
-          "message": "未配置 GROQ_KEY",
-          "checked_at": "2026-12-17T00:58:17Z",
-          "model": "openai/gpt-oss-20b"
-        },
-        "meta-llama/llama-prompt-guard-2-86m": {
-          "status": "skipped",
-          "message": "未配置 GROQ_KEY",
-          "checked_at": "2026-12-17T00:58:17Z",
-          "model": "meta-llama/llama-prompt-guard-2-86m"
-        },
-        "qwen/qwen3.8-27b": {
-          "status": "skipped",
-          "message": "未配置 GROQ_KEY",
-          "checked_at": "2026-12-17T00:58:17Z",
-          "model": "qwen/qwen3.8-27b"
-        },
-        "meta-llama/llama-prompt-guard-2-22m": {
-          "status": "skipped",
-          "message": "未配置 GROQ_KEY",
-          "checked_at": "2026-12-17T00:58:17Z",
-          "model": "meta-llama/llama-prompt-guard-2-22m"
-        },
-        "whisper-large-v3": {
-          "status": "skipped",
-          "message": "未配置 GROQ_KEY",
-          "checked_at": "2026-12-17T00:58:17Z",
-          "model": "whisper-large-v3"
         },
         "whisper-large-v3-turbo": {
           "status": "skipped",
           "message": "未配置 GROQ_KEY",
-          "checked_at": "2026-12-17T00:58:17Z",
+          "checked_at": "2026-12-17T22:53:05Z",
           "model": "whisper-large-v3-turbo"
+        },
+        "whisper-large-v3": {
+          "status": "skipped",
+          "message": "未配置 GROQ_KEY",
+          "checked_at": "2026-12-17T22:53:05Z",
+          "model": "whisper-large-v3"
+        },
+        "meta-llama/llama-prompt-guard-2-22m": {
+          "status": "skipped",
+          "message": "未配置 GROQ_KEY",
+          "checked_at": "2026-12-17T22:53:05Z",
+          "model": "meta-llama/llama-prompt-guard-2-22m"
         },
         "allam-2-7b": {
           "status": "skipped",
           "message": "未配置 GROQ_KEY",
-          "checked_at": "2026-12-17T00:58:17Z",
+          "checked_at": "2026-12-17T22:53:05Z",
           "model": "allam-2-7b"
+        },
+        "meta-llama/llama-prompt-guard-2-86m": {
+          "status": "skipped",
+          "message": "未配置 GROQ_KEY",
+          "checked_at": "2026-12-17T22:53:05Z",
+          "model": "meta-llama/llama-prompt-guard-2-86m"
+        },
+        "openai/gpt-oss-120b": {
+          "status": "skipped",
+          "message": "未配置 GROQ_KEY",
+          "checked_at": "2026-12-17T22:53:05Z",
+          "model": "openai/gpt-oss-120b"
+        },
+        "openai/gpt-oss-20b": {
+          "status": "skipped",
+          "message": "未配置 GROQ_KEY",
+          "checked_at": "2026-12-17T22:53:05Z",
+          "model": "openai/gpt-oss-20b"
+        },
+        "qwen/qwen3.8-27b": {
+          "status": "skipped",
+          "message": "未配置 GROQ_KEY",
+          "checked_at": "2026-12-17T22:53:05Z",
+          "model": "qwen/qwen3.8-27b"
         }
       }
     },
     "gemini": {
       "status": "skipped",
-      "checked_at": "2026-12-17T00:58:17Z",
+      "checked_at": "2026-12-17T22:53:05Z",
       "models": {
+        "gemma-4-31b-it": {
+          "status": "skipped",
+          "message": "未配置 GEMINI_KEY",
+          "checked_at": "2026-12-17T22:53:05Z",
+          "model": "gemma-4-31b-it"
+        },
+        "aion-labs/aion-2.0": {
+          "status": "skipped",
+          "message": "未配置 GEMINI_KEY",
+          "checked_at": "2026-12-17T22:53:05Z",
+          "model": "aion-labs/aion-2.0"
+        },
+        "gemini-2.5-flash-lite": {
+          "status": "skipped",
+          "message": "未配置 GEMINI_KEY",
+          "checked_at": "2026-12-17T22:53:05Z",
+          "model": "gemini-2.5-flash-lite"
+        },
+        "aion-labs/aion-rp-llama-3.1-8b": {
+          "status": "skipped",
+          "message": "未配置 GEMINI_KEY",
+          "checked_at": "2026-12-17T22:53:05Z",
+          "model": "aion-labs/aion-rp-llama-3.1-8b"
+        },
         "gemma-4-26b-a4b-it": {
           "status": "skipped",
           "message": "未配置 GEMINI_KEY",
-          "checked_at": "2026-12-17T00:58:17Z",
+          "checked_at": "2026-12-17T22:53:05Z",
           "model": "gemma-4-26b-a4b-it"
+        },
+        "gemini-3.1-flash-lite": {
+          "status": "skipped",
+          "message": "未配置 GEMINI_KEY",
+          "checked_at": "2026-12-17T22:53:05Z",
+          "model": "gemini-3.1-flash-lite"
+        },
+        "gemini-4-hydrogen": {
+          "status": "skipped",
+          "message": "未配置 GEMINI_KEY",
+          "checked_at": "2026-12-17T22:53:05Z",
+          "model": "gemini-4-hydrogen"
+        },
+        "aion-labs/aion-3.5-mini": {
+          "status": "skipped",
+          "message": "未配置 GEMINI_KEY",
+          "checked_at": "2026-12-17T22:53:05Z",
+          "model": "aion-labs/aion-3.5-mini"
+        },
+        "gemini-2.5-pro": {
+          "status": "skipped",
+          "message": "未配置 GEMINI_KEY",
+          "checked_at": "2026-12-17T22:53:05Z",
+          "model": "gemini-2.5-pro"
         },
         "aion-labs/aion-3.0": {
           "status": "skipped",
           "message": "未配置 GEMINI_KEY",
-          "checked_at": "2026-12-17T00:58:17Z",
+          "checked_at": "2026-12-17T22:53:05Z",
           "model": "aion-labs/aion-3.0"
         },
         "gemini-3.6-flash": {
           "status": "skipped",
           "message": "未配置 GEMINI_KEY",
-          "checked_at": "2026-12-17T00:58:17Z",
+          "checked_at": "2026-12-17T22:53:05Z",
           "model": "gemini-3.6-flash"
         },
-        "gemini-2.5-flash-lite": {
+        "gemini-2.5-flash": {
           "status": "skipped",
           "message": "未配置 GEMINI_KEY",
-          "checked_at": "2026-12-17T00:58:17Z",
-          "model": "gemini-2.5-flash-lite"
+          "checked_at": "2026-12-17T22:53:05Z",
+          "model": "gemini-2.5-flash"
         },
-        "aion-labs/aion-3.0-mini": {
+        "gemini-3.5-flash": {
           "status": "skipped",
           "message": "未配置 GEMINI_KEY",
-          "checked_at": "2026-12-17T00:58:17Z",
-          "model": "aion-labs/aion-3.0-mini"
+          "checked_at": "2026-12-17T22:53:05Z",
+          "model": "gemini-3.5-flash"
         },
         "gemini-3.8-flash": {
           "status": "skipped",
           "message": "未配置 GEMINI_KEY",
-          "checked_at": "2026-12-17T00:58:17Z",
+          "checked_at": "2026-12-17T22:53:05Z",
           "model": "gemini-3.8-flash"
         },
         "gemini-3.5-flash-lite": {
           "status": "skipped",
           "message": "未配置 GEMINI_KEY",
-          "checked_at": "2026-12-17T00:58:17Z",
+          "checked_at": "2026-12-17T22:53:05Z",
           "model": "gemini-3.5-flash-lite"
-        },
-        "gemma-4-31b-it": {
-          "status": "skipped",
-          "message": "未配置 GEMINI_KEY",
-          "checked_at": "2026-12-17T00:58:17Z",
-          "model": "gemma-4-31b-it"
-        },
-        "gemini-3.5-flash": {
-          "status": "skipped",
-          "message": "未配置 GEMINI_KEY",
-          "checked_at": "2026-12-17T00:58:17Z",
-          "model": "gemini-3.5-flash"
-        },
-        "aion-labs/aion-3.5-mini": {
-          "status": "skipped",
-          "message": "未配置 GEMINI_KEY",
-          "checked_at": "2026-12-17T00:58:17Z",
-          "model": "aion-labs/aion-3.5-mini"
-        },
-        "aion-labs/aion-rp-llama-3.1-8b": {
-          "status": "skipped",
-          "message": "未配置 GEMINI_KEY",
-          "checked_at": "2026-12-17T00:58:17Z",
-          "model": "aion-labs/aion-rp-llama-3.1-8b"
-        },
-        "gemini-3.1-flash-lite": {
-          "status": "skipped",
-          "message": "未配置 GEMINI_KEY",
-          "checked_at": "2026-12-17T00:58:17Z",
-          "model": "gemini-3.1-flash-lite"
-        },
-        "aion-labs/aion-2.0": {
-          "status": "skipped",
-          "message": "未配置 GEMINI_KEY",
-          "checked_at": "2026-12-17T00:58:17Z",
-          "model": "aion-labs/aion-2.0"
-        },
-        "gemini-2.5-flash": {
-          "status": "skipped",
-          "message": "未配置 GEMINI_KEY",
-          "checked_at": "2026-12-17T00:58:17Z",
-          "model": "gemini-2.5-flash"
         },
         "gemini-3-flash-preview": {
           "status": "skipped",
           "message": "未配置 GEMINI_KEY",
-          "checked_at": "2026-12-17T00:58:17Z",
+          "checked_at": "2026-12-17T22:53:05Z",
           "model": "gemini-3-flash-preview"
         },
-        "gemini-2.5-pro": {
+        "aion-labs/aion-3.0-mini": {
           "status": "skipped",
           "message": "未配置 GEMINI_KEY",
-          "checked_at": "2026-12-17T00:58:17Z",
-          "model": "gemini-2.5-pro"
-        },
-        "gemini-4-hydrogen": {
-          "status": "skipped",
-          "message": "未配置 GEMINI_KEY",
-          "checked_at": "2026-12-17T00:58:17Z",
-          "model": "gemini-4-hydrogen"
+          "checked_at": "2026-12-17T22:53:05Z",
+          "model": "aion-labs/aion-3.0-mini"
         }
       }
     },
     "cerebras": {
       "status": "skipped",
-      "checked_at": "2026-12-17T00:58:17Z",
+      "checked_at": "2026-12-17T22:53:05Z",
       "models": {
         "gpt-oss-120b": {
           "status": "skipped",
           "message": "未配置 CEREBRAS_KEY",
-          "checked_at": "2026-12-17T00:58:17Z",
+          "checked_at": "2026-12-17T22:53:05Z",
           "model": "gpt-oss-120b"
         },
         "qwen-3.8-27b": {
           "status": "skipped",
           "message": "未配置 CEREBRAS_KEY",
-          "checked_at": "2026-12-17T00:58:17Z",
+          "checked_at": "2026-12-17T22:53:05Z",
           "model": "qwen-3.8-27b"
         }
       }
     },
     "mistral": {
       "status": "skipped",
-      "checked_at": "2026-12-17T00:58:17Z",
+      "checked_at": "2026-12-17T22:53:05Z",
       "models": {
-        "mistral-large-4": {
-          "status": "skipped",
-          "message": "未配置 MISTRAL_KEY",
-          "checked_at": "2026-12-17T00:58:17Z",
-          "model": "mistral-large-4"
-        },
-        "mistral-moderation-2603": {
-          "status": "skipped",
-          "message": "未配置 MISTRAL_KEY",
-          "checked_at": "2026-12-17T00:58:17Z",
-          "model": "mistral-moderation-2603"
-        },
-        "codestral-2508": {
-          "status": "skipped",
-          "message": "未配置 MISTRAL_KEY",
-          "checked_at": "2026-12-17T00:58:17Z",
-          "model": "codestral-2508"
-        },
-        "ministral-14b-2512": {
-          "status": "skipped",
-          "message": "未配置 MISTRAL_KEY",
-          "checked_at": "2026-12-17T00:58:17Z",
-          "model": "ministral-14b-2512"
-        },
         "mistral-large-latest": {
           "status": "skipped",
           "message": "未配置 MISTRAL_KEY",
-          "checked_at": "2026-12-17T00:58:17Z",
+          "checked_at": "2026-12-17T22:53:05Z",
           "model": "mistral-large-latest"
-        },
-        "Codestral": {
-          "status": "skipped",
-          "message": "未配置 MISTRAL_KEY",
-          "checked_at": "2026-12-17T00:58:17Z",
-          "model": "Codestral"
-        },
-        "mistral-small-latest": {
-          "status": "skipped",
-          "message": "未配置 MISTRAL_KEY",
-          "checked_at": "2026-12-17T00:58:17Z",
-          "model": "mistral-small-latest"
-        },
-        "ministral-8b-2512": {
-          "status": "skipped",
-          "message": "未配置 MISTRAL_KEY",
-          "checked_at": "2026-12-17T00:58:17Z",
-          "model": "ministral-8b-2512"
         },
         "mistral-large-2512": {
           "status": "skipped",
           "message": "未配置 MISTRAL_KEY",
-          "checked_at": "2026-12-17T00:58:17Z",
+          "checked_at": "2026-12-17T22:53:05Z",
           "model": "mistral-large-2512"
-        },
-        "mistral-small-2603": {
-          "status": "skipped",
-          "message": "未配置 MISTRAL_KEY",
-          "checked_at": "2026-12-17T00:58:17Z",
-          "model": "mistral-small-2603"
-        },
-        "mistral-medium-3-5": {
-          "status": "skipped",
-          "message": "未配置 MISTRAL_KEY",
-          "checked_at": "2026-12-17T00:58:17Z",
-          "model": "mistral-medium-3-5"
         },
         "codestral-latest": {
           "status": "skipped",
           "message": "未配置 MISTRAL_KEY",
-          "checked_at": "2026-12-17T00:58:17Z",
+          "checked_at": "2026-12-17T22:53:05Z",
           "model": "codestral-latest"
+        },
+        "Codestral": {
+          "status": "skipped",
+          "message": "未配置 MISTRAL_KEY",
+          "checked_at": "2026-12-17T22:53:05Z",
+          "model": "Codestral"
+        },
+        "ministral-14b-2512": {
+          "status": "skipped",
+          "message": "未配置 MISTRAL_KEY",
+          "checked_at": "2026-12-17T22:53:05Z",
+          "model": "ministral-14b-2512"
+        },
+        "codestral-2508": {
+          "status": "skipped",
+          "message": "未配置 MISTRAL_KEY",
+          "checked_at": "2026-12-17T22:53:05Z",
+          "model": "codestral-2508"
+        },
+        "mistral-large-4": {
+          "status": "skipped",
+          "message": "未配置 MISTRAL_KEY",
+          "checked_at": "2026-12-17T22:53:05Z",
+          "model": "mistral-large-4"
+        },
+        "mistral-small-2603": {
+          "status": "skipped",
+          "message": "未配置 MISTRAL_KEY",
+          "checked_at": "2026-12-17T22:53:05Z",
+          "model": "mistral-small-2603"
+        },
+        "ministral-8b-2512": {
+          "status": "skipped",
+          "message": "未配置 MISTRAL_KEY",
+          "checked_at": "2026-12-17T22:53:05Z",
+          "model": "ministral-8b-2512"
+        },
+        "mistral-medium-3-5": {
+          "status": "skipped",
+          "message": "未配置 MISTRAL_KEY",
+          "checked_at": "2026-12-17T22:53:05Z",
+          "model": "mistral-medium-3-5"
+        },
+        "mistral-moderation-2603": {
+          "status": "skipped",
+          "message": "未配置 MISTRAL_KEY",
+          "checked_at": "2026-12-17T22:53:05Z",
+          "model": "mistral-moderation-2603"
+        },
+        "mistral-small-latest": {
+          "status": "skipped",
+          "message": "未配置 MISTRAL_KEY",
+          "checked_at": "2026-12-17T22:53:05Z",
+          "model": "mistral-small-latest"
         }
       }
     },
     "together": {
       "status": "skipped",
-      "checked_at": "2026-12-17T00:58:17Z",
+      "checked_at": "2026-12-17T22:53:05Z",
       "models": {
         "Prism-ML/Ternary-Bonsai-27B": {
           "status": "skipped",
           "message": "未配置 TOGETHER_KEY",
-          "checked_at": "2026-12-17T00:58:17Z",
+          "checked_at": "2026-12-17T22:53:05Z",
           "model": "Prism-ML/Ternary-Bonsai-27B"
         },
         "together/Tev1-4B-experimental": {
           "status": "skipped",
           "message": "未配置 TOGETHER_KEY",
-          "checked_at": "2026-12-17T00:58:17Z",
+          "checked_at": "2026-12-17T22:53:05Z",
           "model": "together/Tev1-4B-experimental"
         }
       }
     },
     "nvidia": {
       "status": "skipped",
-      "checked_at": "2026-12-17T00:58:17Z",
+      "checked_at": "2026-12-17T22:53:05Z",
       "models": {
-        "minimaxai/minimax-m3.1-flash": {
+        "nvidia/llama3-chatqa-1.5-70b": {
           "status": "skipped",
           "message": "未配置 NVIDIA_KEY",
-          "checked_at": "2026-12-17T00:58:17Z",
-          "model": "minimaxai/minimax-m3.1-flash"
-        },
-        "openai/gpt-oss-20b": {
-          "status": "skipped",
-          "message": "未配置 NVIDIA_KEY",
-          "checked_at": "2026-12-17T00:58:17Z",
-          "model": "openai/gpt-oss-20b"
-        },
-        "moonshotai/kimi-k3": {
-          "status": "skipped",
-          "message": "未配置 NVIDIA_KEY",
-          "checked_at": "2026-12-17T00:58:17Z",
-          "model": "moonshotai/kimi-k3"
-        },
-        "writer/palmyra-fin-70b-32k": {
-          "status": "skipped",
-          "message": "未配置 NVIDIA_KEY",
-          "checked_at": "2026-12-17T00:58:17Z",
-          "model": "writer/palmyra-fin-70b-32k"
-        },
-        "writer/palmyra-med-70b-32k": {
-          "status": "skipped",
-          "message": "未配置 NVIDIA_KEY",
-          "checked_at": "2026-12-17T00:58:17Z",
-          "model": "writer/palmyra-med-70b-32k"
-        },
-        "mistralai/mistral-large-4-1t-a52b": {
-          "status": "skipped",
-          "message": "未配置 NVIDIA_KEY",
-          "checked_at": "2026-12-17T00:58:17Z",
-          "model": "mistralai/mistral-large-4-1t-a52b"
+          "checked_at": "2026-12-17T22:53:05Z",
+          "model": "nvidia/llama3-chatqa-1.5-70b"
         },
         "nvidia/nemotron-3-ultra-550b-a55b": {
           "status": "skipped",
           "message": "未配置 NVIDIA_KEY",
-          "checked_at": "2026-12-17T00:58:17Z",
+          "checked_at": "2026-12-17T22:53:05Z",
           "model": "nvidia/nemotron-3-ultra-550b-a55b"
-        },
-        "moonshotai/kimi-k2.6": {
-          "status": "skipped",
-          "message": "未配置 NVIDIA_KEY",
-          "checked_at": "2026-12-17T00:58:17Z",
-          "model": "moonshotai/kimi-k2.6"
-        },
-        "stepfun-ai/step-5-preview": {
-          "status": "skipped",
-          "message": "未配置 NVIDIA_KEY",
-          "checked_at": "2026-12-17T00:58:17Z",
-          "model": "stepfun-ai/step-5-preview"
-        },
-        "bigcode/starcoder2-15b": {
-          "status": "skipped",
-          "message": "未配置 NVIDIA_KEY",
-          "checked_at": "2026-12-17T00:58:17Z",
-          "model": "bigcode/starcoder2-15b"
-        },
-        "z-ai/glm-5.3-flash": {
-          "status": "skipped",
-          "message": "未配置 NVIDIA_KEY",
-          "checked_at": "2026-12-17T00:58:17Z",
-          "model": "z-ai/glm-5.3-flash"
         },
         "z-ai/glm-5-3": {
           "status": "skipped",
           "message": "未配置 NVIDIA_KEY",
-          "checked_at": "2026-12-17T00:58:17Z",
+          "checked_at": "2026-12-17T22:53:05Z",
           "model": "z-ai/glm-5-3"
         },
-        "deepseek-ai/deepseek-v4.1-flash": {
+        "writer/palmyra-fin-70b-32k": {
           "status": "skipped",
           "message": "未配置 NVIDIA_KEY",
-          "checked_at": "2026-12-17T00:58:17Z",
-          "model": "deepseek-ai/deepseek-v4.1-flash"
+          "checked_at": "2026-12-17T22:53:05Z",
+          "model": "writer/palmyra-fin-70b-32k"
         },
-        "nvidia/llama3-chatqa-1.5-70b": {
+        "minimaxai/minimax-m3.1-flash": {
           "status": "skipped",
           "message": "未配置 NVIDIA_KEY",
-          "checked_at": "2026-12-17T00:58:17Z",
-          "model": "nvidia/llama3-chatqa-1.5-70b"
+          "checked_at": "2026-12-17T22:53:05Z",
+          "model": "minimaxai/minimax-m3.1-flash"
         },
         "01-ai/yi-large": {
           "status": "skipped",
           "message": "未配置 NVIDIA_KEY",
-          "checked_at": "2026-12-17T00:58:17Z",
+          "checked_at": "2026-12-17T22:53:05Z",
           "model": "01-ai/yi-large"
         },
-        "ibm/granite-34b-code-instruct": {
+        "moonshotai/kimi-k2.6": {
           "status": "skipped",
           "message": "未配置 NVIDIA_KEY",
-          "checked_at": "2026-12-17T00:58:17Z",
-          "model": "ibm/granite-34b-code-instruct"
+          "checked_at": "2026-12-17T22:53:05Z",
+          "model": "moonshotai/kimi-k2.6"
         },
-        "meta/codellama-70b": {
+        "moonshotai/kimi-k3": {
           "status": "skipped",
           "message": "未配置 NVIDIA_KEY",
-          "checked_at": "2026-12-17T00:58:17Z",
-          "model": "meta/codellama-70b"
+          "checked_at": "2026-12-17T22:53:05Z",
+          "model": "moonshotai/kimi-k3"
+        },
+        "stepfun-ai/step-5-preview": {
+          "status": "skipped",
+          "message": "未配置 NVIDIA_KEY",
+          "checked_at": "2026-12-17T22:53:05Z",
+          "model": "stepfun-ai/step-5-preview"
         },
         "writer/palmyra-med-70b": {
           "status": "skipped",
           "message": "未配置 NVIDIA_KEY",
-          "checked_at": "2026-12-17T00:58:17Z",
+          "checked_at": "2026-12-17T22:53:05Z",
           "model": "writer/palmyra-med-70b"
         },
-        "google/deplot": {
+        "deepseek-ai/deepseek-v4.1-flash": {
           "status": "skipped",
           "message": "未配置 NVIDIA_KEY",
-          "checked_at": "2026-12-17T00:58:17Z",
-          "model": "google/deplot"
+          "checked_at": "2026-12-17T22:53:05Z",
+          "model": "deepseek-ai/deepseek-v4.1-flash"
+        },
+        "z-ai/glm-5.3-flash": {
+          "status": "skipped",
+          "message": "未配置 NVIDIA_KEY",
+          "checked_at": "2026-12-17T22:53:05Z",
+          "model": "z-ai/glm-5.3-flash"
+        },
+        "openai/gpt-oss-20b": {
+          "status": "skipped",
+          "message": "未配置 NVIDIA_KEY",
+          "checked_at": "2026-12-17T22:53:05Z",
+          "model": "openai/gpt-oss-20b"
+        },
+        "writer/palmyra-med-70b-32k": {
+          "status": "skipped",
+          "message": "未配置 NVIDIA_KEY",
+          "checked_at": "2026-12-17T22:53:05Z",
+          "model": "writer/palmyra-med-70b-32k"
+        },
+        "meta/codellama-70b": {
+          "status": "skipped",
+          "message": "未配置 NVIDIA_KEY",
+          "checked_at": "2026-12-17T22:53:05Z",
+          "model": "meta/codellama-70b"
         },
         "poolside/laguna-xs-2.1": {
           "status": "skipped",
           "message": "未配置 NVIDIA_KEY",
-          "checked_at": "2026-12-17T00:58:17Z",
+          "checked_at": "2026-12-17T22:53:05Z",
           "model": "poolside/laguna-xs-2.1"
+        },
+        "mistralai/mistral-large-4-1t-a52b": {
+          "status": "skipped",
+          "message": "未配置 NVIDIA_KEY",
+          "checked_at": "2026-12-17T22:53:05Z",
+          "model": "mistralai/mistral-large-4-1t-a52b"
+        },
+        "ibm/granite-34b-code-instruct": {
+          "status": "skipped",
+          "message": "未配置 NVIDIA_KEY",
+          "checked_at": "2026-12-17T22:53:05Z",
+          "model": "ibm/granite-34b-code-instruct"
+        },
+        "bigcode/starcoder2-15b": {
+          "status": "skipped",
+          "message": "未配置 NVIDIA_KEY",
+          "checked_at": "2026-12-17T22:53:05Z",
+          "model": "bigcode/starcoder2-15b"
+        },
+        "google/deplot": {
+          "status": "skipped",
+          "message": "未配置 NVIDIA_KEY",
+          "checked_at": "2026-12-17T22:53:05Z",
+          "model": "google/deplot"
         },
         "google/gemma-2b": {
           "status": "skipped",
           "message": "未配置 NVIDIA_KEY",
-          "checked_at": "2026-12-17T00:58:17Z",
+          "checked_at": "2026-12-17T22:53:05Z",
           "model": "google/gemma-2b"
         },
         "google/recurrentgemma-2b": {
           "status": "skipped",
           "message": "未配置 NVIDIA_KEY",
-          "checked_at": "2026-12-17T00:58:17Z",
+          "checked_at": "2026-12-17T22:53:05Z",
           "model": "google/recurrentgemma-2b"
         },
         "microsoft/kosmos-2": {
           "status": "skipped",
           "message": "未配置 NVIDIA_KEY",
-          "checked_at": "2026-12-17T00:58:17Z",
+          "checked_at": "2026-12-17T22:53:05Z",
           "model": "microsoft/kosmos-2"
         },
         "microsoft/phi-3-vision-128k-instruct": {
           "status": "skipped",
           "message": "未配置 NVIDIA_KEY",
-          "checked_at": "2026-12-17T00:58:17Z",
+          "checked_at": "2026-12-17T22:53:05Z",
           "model": "microsoft/phi-3-vision-128k-instruct"
         },
         "microsoft/phi-3.5-moe-instruct": {
           "status": "skipped",
           "message": "未配置 NVIDIA_KEY",
-          "checked_at": "2026-12-17T00:58:17Z",
+          "checked_at": "2026-12-17T22:53:05Z",
           "model": "microsoft/phi-3.5-moe-instruct"
         },
         "mistralai/mixtral-8x22b-v0.1": {
           "status": "skipped",
           "message": "未配置 NVIDIA_KEY",
-          "checked_at": "2026-12-17T00:58:17Z",
+          "checked_at": "2026-12-17T22:53:05Z",
           "model": "mistralai/mixtral-8x22b-v0.1"
         },
         "nvidia/llama-3.1-nemotron-51b-instruct": {
           "status": "skipped",
           "message": "未配置 NVIDIA_KEY",
-          "checked_at": "2026-12-17T00:58:17Z",
+          "checked_at": "2026-12-17T22:53:05Z",
           "model": "nvidia/llama-3.1-nemotron-51b-instruct"
         },
         "nvidia/nemotron-4-340b-instruct": {
           "status": "skipped",
           "message": "未配置 NVIDIA_KEY",
-          "checked_at": "2026-12-17T00:58:17Z",
+          "checked_at": "2026-12-17T22:53:05Z",
           "model": "nvidia/nemotron-4-340b-instruct"
         },
         "nvidia/nemotron-4-340b-reward": {
           "status": "skipped",
           "message": "未配置 NVIDIA_KEY",
-          "checked_at": "2026-12-17T00:58:17Z",
+          "checked_at": "2026-12-17T22:53:05Z",
           "model": "nvidia/nemotron-4-340b-reward"
         },
         "nvidia/nemotron-parse": {
           "status": "skipped",
           "message": "未配置 NVIDIA_KEY",
-          "checked_at": "2026-12-17T00:58:17Z",
+          "checked_at": "2026-12-17T22:53:05Z",
           "model": "nvidia/nemotron-parse"
         },
         "nvidia/neva-22b": {
           "status": "skipped",
           "message": "未配置 NVIDIA_KEY",
-          "checked_at": "2026-12-17T00:58:17Z",
+          "checked_at": "2026-12-17T22:53:05Z",
           "model": "nvidia/neva-22b"
         },
         "nvidia/nvclip": {
           "status": "skipped",
           "message": "未配置 NVIDIA_KEY",
-          "checked_at": "2026-12-17T00:58:17Z",
+          "checked_at": "2026-12-17T22:53:05Z",
           "model": "nvidia/nvclip"
         },
         "nvidia/riva-translate-4b-instruct": {
           "status": "skipped",
           "message": "未配置 NVIDIA_KEY",
-          "checked_at": "2026-12-17T00:58:17Z",
+          "checked_at": "2026-12-17T22:53:05Z",
           "model": "nvidia/riva-translate-4b-instruct"
         },
         "nvidia/vila": {
           "status": "skipped",
           "message": "未配置 NVIDIA_KEY",
-          "checked_at": "2026-12-17T00:58:17Z",
+          "checked_at": "2026-12-17T22:53:05Z",
           "model": "nvidia/vila"
         },
         "writer/palmyra-creative-122b": {
           "status": "skipped",
           "message": "未配置 NVIDIA_KEY",
-          "checked_at": "2026-12-17T00:58:17Z",
+          "checked_at": "2026-12-17T22:53:05Z",
           "model": "writer/palmyra-creative-122b"
         },
         "adept/fuyu-8b": {
           "status": "skipped",
           "message": "未配置 NVIDIA_KEY",
-          "checked_at": "2026-12-17T00:58:17Z",
+          "checked_at": "2026-12-17T22:53:05Z",
           "model": "adept/fuyu-8b"
         },
         "aisingapore/sea-lion-7b-instruct": {
           "status": "skipped",
           "message": "未配置 NVIDIA_KEY",
-          "checked_at": "2026-12-17T00:58:17Z",
+          "checked_at": "2026-12-17T22:53:05Z",
           "model": "aisingapore/sea-lion-7b-instruct"
         },
         "deepseek-ai/deepseek-coder-6.7b-instruct": {
           "status": "skipped",
           "message": "未配置 NVIDIA_KEY",
-          "checked_at": "2026-12-17T00:58:17Z",
+          "checked_at": "2026-12-17T22:53:05Z",
           "model": "deepseek-ai/deepseek-coder-6.7b-instruct"
         },
         "google/codegemma-1.1-7b": {
           "status": "skipped",
           "message": "未配置 NVIDIA_KEY",
-          "checked_at": "2026-12-17T00:58:17Z",
+          "checked_at": "2026-12-17T22:53:05Z",
           "model": "google/codegemma-1.1-7b"
         },
         "google/codegemma-7b": {
           "status": "skipped",
           "message": "未配置 NVIDIA_KEY",
-          "checked_at": "2026-12-17T00:58:17Z",
+          "checked_at": "2026-12-17T22:53:05Z",
           "model": "google/codegemma-7b"
         },
         "ibm/granite-3.0-8b-instruct": {
           "status": "skipped",
           "message": "未配置 NVIDIA_KEY",
-          "checked_at": "2026-12-17T00:58:17Z",
+          "checked_at": "2026-12-17T22:53:05Z",
           "model": "ibm/granite-3.0-8b-instruct"
         },
         "ibm/granite-8b-code-instruct": {
           "status": "skipped",
           "message": "未配置 NVIDIA_KEY",
-          "checked_at": "2026-12-17T00:58:17Z",
+          "checked_at": "2026-12-17T22:53:05Z",
           "model": "ibm/granite-8b-code-instruct"
         },
         "nv-mistralai/mistral-nemo-12b-instruct": {
           "status": "skipped",
           "message": "未配置 NVIDIA_KEY",
-          "checked_at": "2026-12-17T00:58:17Z",
+          "checked_at": "2026-12-17T22:53:05Z",
           "model": "nv-mistralai/mistral-nemo-12b-instruct"
         },
         "nvidia/mistral-nemo-minitron-8b-8k-instruct": {
           "status": "skipped",
           "message": "未配置 NVIDIA_KEY",
-          "checked_at": "2026-12-17T00:58:17Z",
+          "checked_at": "2026-12-17T22:53:05Z",
           "model": "nvidia/mistral-nemo-minitron-8b-8k-instruct"
         },
         "zyphra/zamba2-7b-instruct": {
           "status": "skipped",
           "message": "未配置 NVIDIA_KEY",
-          "checked_at": "2026-12-17T00:58:17Z",
+          "checked_at": "2026-12-17T22:53:05Z",
           "model": "zyphra/zamba2-7b-instruct"
         },
         "google/diffusiongemma-26b-a4b-it": {
           "status": "skipped",
           "message": "未配置 NVIDIA_KEY",
-          "checked_at": "2026-12-17T00:58:17Z",
+          "checked_at": "2026-12-17T22:53:05Z",
           "model": "google/diffusiongemma-26b-a4b-it"
         },
         "mistralai/codestral-22b-instruct-v0.1": {
           "status": "skipped",
           "message": "未配置 NVIDIA_KEY",
-          "checked_at": "2026-12-17T00:58:17Z",
+          "checked_at": "2026-12-17T22:53:05Z",
           "model": "mistralai/codestral-22b-instruct-v0.1"
         },
         "nvidia/cosmos-reason2-8b": {
           "status": "skipped",
           "message": "未配置 NVIDIA_KEY",
-          "checked_at": "2026-12-17T00:58:17Z",
+          "checked_at": "2026-12-17T22:53:05Z",
           "model": "nvidia/cosmos-reason2-8b"
         },
         "nvidia/ising-calibration-1.5-31b": {
           "status": "skipped",
           "message": "未配置 NVIDIA_KEY",
-          "checked_at": "2026-12-17T00:58:17Z",
+          "checked_at": "2026-12-17T22:53:05Z",
           "model": "nvidia/ising-calibration-1.5-31b"
         },
         "nvidia/riva-translate-4b-instruct-v2": {
           "status": "skipped",
           "message": "未配置 NVIDIA_KEY",
-          "checked_at": "2026-12-17T00:58:17Z",
+          "checked_at": "2026-12-17T22:53:05Z",
           "model": "nvidia/riva-translate-4b-instruct-v2"
         },
         "nvidia/nemotron-3.5-lightning-30b-a3b": {
           "status": "skipped",
           "message": "未配置 NVIDIA_KEY",
-          "checked_at": "2026-12-17T00:58:17Z",
+          "checked_at": "2026-12-17T22:53:05Z",
           "model": "nvidia/nemotron-3.5-lightning-30b-a3b"
         },
         "nvidia/nemotron-parse-2.0": {
           "status": "skipped",
           "message": "未配置 NVIDIA_KEY",
-          "checked_at": "2026-12-17T00:58:17Z",
+          "checked_at": "2026-12-17T22:53:05Z",
           "model": "nvidia/nemotron-parse-2.0"
         },
         "nvidia/nemotron-3.5-bolt-e4b": {
           "status": "skipped",
           "message": "未配置 NVIDIA_KEY",
-          "checked_at": "2026-12-17T00:58:17Z",
+          "checked_at": "2026-12-17T22:53:05Z",
           "model": "nvidia/nemotron-3.5-bolt-e4b"
         },
         "ibm/granite-3.0-3b-a800m-instruct": {
           "status": "skipped",
           "message": "未配置 NVIDIA_KEY",
-          "checked_at": "2026-12-17T00:58:17Z",
+          "checked_at": "2026-12-17T22:53:05Z",
           "model": "ibm/granite-3.0-3b-a800m-instruct"
         },
         "nvidia/nemotron-3.5-content-safety": {
           "status": "skipped",
           "message": "未配置 NVIDIA_KEY",
-          "checked_at": "2026-12-17T00:58:17Z",
+          "checked_at": "2026-12-17T22:53:05Z",
           "model": "nvidia/nemotron-3.5-content-safety"
         },
         "mistralai/mistral-large-2-instruct": {
           "status": "skipped",
           "message": "未配置 NVIDIA_KEY",
-          "checked_at": "2026-12-17T00:58:17Z",
+          "checked_at": "2026-12-17T22:53:05Z",
           "model": "mistralai/mistral-large-2-instruct"
         },
         "nvidia/llama-3.1-nemotron-ultra-253b-v1": {
           "status": "skipped",
           "message": "未配置 NVIDIA_KEY",
-          "checked_at": "2026-12-17T00:58:17Z",
+          "checked_at": "2026-12-17T22:53:05Z",
           "model": "nvidia/llama-3.1-nemotron-ultra-253b-v1"
         },
         "nvidia/nemotron-nano-3-30b-a3b": {
           "status": "skipped",
           "message": "未配置 NVIDIA_KEY",
-          "checked_at": "2026-12-17T00:58:17Z",
+          "checked_at": "2026-12-17T22:53:05Z",
           "model": "nvidia/nemotron-nano-3-30b-a3b"
         },
         "nvidia/llama-3.1-nemotron-70b-instruct": {
           "status": "skipped",
           "message": "未配置 NVIDIA_KEY",
-          "checked_at": "2026-12-17T00:58:17Z",
+          "checked_at": "2026-12-17T22:53:05Z",
           "model": "nvidia/llama-3.1-nemotron-70b-instruct"
         },
         "ai21labs/jamba-1.5-large-instruct": {
           "status": "skipped",
           "message": "未配置 NVIDIA_KEY",
-          "checked_at": "2026-12-17T00:58:17Z",
+          "checked_at": "2026-12-17T22:53:05Z",
           "model": "ai21labs/jamba-1.5-large-instruct"
         },
         "databricks/dbrx-instruct": {
           "status": "skipped",
           "message": "未配置 NVIDIA_KEY",
-          "checked_at": "2026-12-17T00:58:17Z",
+          "checked_at": "2026-12-17T22:53:05Z",
           "model": "databricks/dbrx-instruct"
         },
         "meta/llama2-70b": {
           "status": "skipped",
           "message": "未配置 NVIDIA_KEY",
-          "checked_at": "2026-12-17T00:58:17Z",
+          "checked_at": "2026-12-17T22:53:05Z",
           "model": "meta/llama2-70b"
         },
         "mistralai/mistral-7b-instruct-v0.3": {
           "status": "skipped",
           "message": "未配置 NVIDIA_KEY",
-          "checked_at": "2026-12-17T00:58:17Z",
+          "checked_at": "2026-12-17T22:53:05Z",
           "model": "mistralai/mistral-7b-instruct-v0.3"
         },
         "nvidia/embed-qa-4": {
           "status": "skipped",
           "message": "未配置 NVIDIA_KEY",
-          "checked_at": "2026-12-17T00:58:17Z",
+          "checked_at": "2026-12-17T22:53:05Z",
           "model": "nvidia/embed-qa-4"
         },
         "nvidia/llama-3.2-nemoretriever-1b-vlm-embed-v1": {
           "status": "skipped",
           "message": "未配置 NVIDIA_KEY",
-          "checked_at": "2026-12-17T00:58:17Z",
+          "checked_at": "2026-12-17T22:53:05Z",
           "model": "nvidia/llama-3.2-nemoretriever-1b-vlm-embed-v1"
         },
         "nvidia/llama-3.2-nv-embedqa-1b-v1": {
           "status": "skipped",
           "message": "未配置 NVIDIA_KEY",
-          "checked_at": "2026-12-17T00:58:17Z",
+          "checked_at": "2026-12-17T22:53:05Z",
           "model": "nvidia/llama-3.2-nv-embedqa-1b-v1"
         },
         "nvidia/nemotron-3-embed-1b": {
           "status": "skipped",
           "message": "未配置 NVIDIA_KEY",
-          "checked_at": "2026-12-17T00:58:17Z",
+          "checked_at": "2026-12-17T22:53:05Z",
           "model": "nvidia/nemotron-3-embed-1b"
         },
         "nvidia/nemotron-3.5-embed-1b": {
           "status": "skipped",
           "message": "未配置 NVIDIA_KEY",
-          "checked_at": "2026-12-17T00:58:17Z",
+          "checked_at": "2026-12-17T22:53:05Z",
           "model": "nvidia/nemotron-3.5-embed-1b"
         },
         "nvidia/nemotron-3.5-embed-8b": {
           "status": "skipped",
           "message": "未配置 NVIDIA_KEY",
-          "checked_at": "2026-12-17T00:58:17Z",
+          "checked_at": "2026-12-17T22:53:05Z",
           "model": "nvidia/nemotron-3.5-embed-8b"
         },
         "nvidia/nv-embedqa-mistral-7b-v2": {
           "status": "skipped",
           "message": "未配置 NVIDIA_KEY",
-          "checked_at": "2026-12-17T00:58:17Z",
+          "checked_at": "2026-12-17T22:53:05Z",
           "model": "nvidia/nv-embedqa-mistral-7b-v2"
         },
         "snowflake/arctic-embed-l": {
           "status": "skipped",
           "message": "未配置 NVIDIA_KEY",
-          "checked_at": "2026-12-17T00:58:17Z",
+          "checked_at": "2026-12-17T22:53:05Z",
           "model": "snowflake/arctic-embed-l"
         },
         "meta/llama-3.2-90b-vision-instruct": {
           "status": "skipped",
           "message": "未配置 NVIDIA_KEY",
-          "checked_at": "2026-12-17T00:58:17Z",
+          "checked_at": "2026-12-17T22:53:05Z",
           "model": "meta/llama-3.2-90b-vision-instruct"
         },
         "nvidia/llama-nemotron-embed-vl-1b-v2": {
           "status": "skipped",
           "message": "未配置 NVIDIA_KEY",
-          "checked_at": "2026-12-17T00:58:17Z",
+          "checked_at": "2026-12-17T22:53:05Z",
           "model": "nvidia/llama-nemotron-embed-vl-1b-v2"
         },
         "meta/llama-guard-4-12b": {
           "status": "skipped",
           "message": "未配置 NVIDIA_KEY",
-          "checked_at": "2026-12-17T00:58:17Z",
+          "checked_at": "2026-12-17T22:53:05Z",
           "model": "meta/llama-guard-4-12b"
         },
         "nvidia/llama-3.1-nemoguard-8b-content-safety": {
           "status": "skipped",
           "message": "未配置 NVIDIA_KEY",
-          "checked_at": "2026-12-17T00:58:17Z",
+          "checked_at": "2026-12-17T22:53:05Z",
           "model": "nvidia/llama-3.1-nemoguard-8b-content-safety"
         },
         "mistralai/mistral-large-3-675b-instruct-2512": {
           "status": "skipped",
           "message": "未配置 NVIDIA_KEY",
-          "checked_at": "2026-12-17T00:58:17Z",
+          "checked_at": "2026-12-17T22:53:05Z",
           "model": "mistralai/mistral-large-3-675b-instruct-2512"
         },
         "nvidia/llama-3.1-nemoguard-8b-topic-control": {
           "status": "skipped",
           "message": "未配置 NVIDIA_KEY",
-          "checked_at": "2026-12-17T00:58:17Z",
+          "checked_at": "2026-12-17T22:53:05Z",
           "model": "nvidia/llama-3.1-nemoguard-8b-topic-control"
         },
         "meta/muse-glimmer-30b": {
           "status": "skipped",
           "message": "未配置 NVIDIA_KEY",
-          "checked_at": "2026-12-17T00:58:17Z",
+          "checked_at": "2026-12-17T22:53:05Z",
           "model": "meta/muse-glimmer-30b"
         },
         "google/gemma-3-12b-it": {
           "status": "skipped",
           "message": "未配置 NVIDIA_KEY",
-          "checked_at": "2026-12-17T00:58:17Z",
+          "checked_at": "2026-12-17T22:53:05Z",
           "model": "google/gemma-3-12b-it"
         },
         "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning": {
           "status": "skipped",
           "message": "未配置 NVIDIA_KEY",
-          "checked_at": "2026-12-17T00:58:17Z",
+          "checked_at": "2026-12-17T22:53:05Z",
           "model": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning"
         },
         "nvidia/nemotron-3-super-120b-a12b": {
           "status": "skipped",
           "message": "未配置 NVIDIA_KEY",
-          "checked_at": "2026-12-17T00:58:17Z",
+          "checked_at": "2026-12-17T22:53:05Z",
           "model": "nvidia/nemotron-3-super-120b-a12b"
         },
         "google/gemma-4-31b-it": {
           "status": "skipped",
           "message": "未配置 NVIDIA_KEY",
-          "checked_at": "2026-12-17T00:58:17Z",
+          "checked_at": "2026-12-17T22:53:05Z",
           "model": "google/gemma-4-31b-it"
         },
         "nvidia/nemotron-3.5-super-vl-120b-a12b": {
           "status": "skipped",
           "message": "未配置 NVIDIA_KEY",
-          "checked_at": "2026-12-17T00:58:17Z",
+          "checked_at": "2026-12-17T22:53:05Z",
           "model": "nvidia/nemotron-3.5-super-vl-120b-a12b"
         },
         "moonshotai/kimi-k3.1-pro": {
           "status": "skipped",
           "message": "未配置 NVIDIA_KEY",
-          "checked_at": "2026-12-17T00:58:17Z",
+          "checked_at": "2026-12-17T22:53:05Z",
           "model": "moonshotai/kimi-k3.1-pro"
         },
         "qwen/qwen4-35b-a3b": {
           "status": "skipped",
           "message": "未配置 NVIDIA_KEY",
-          "checked_at": "2026-12-17T00:58:17Z",
+          "checked_at": "2026-12-17T22:53:05Z",
           "model": "qwen/qwen4-35b-a3b"
         }
       }
     },
     "sambanova": {
       "status": "skipped",
-      "checked_at": "2026-12-17T00:58:17Z",
+      "checked_at": "2026-12-17T22:53:05Z",
       "models": {
         "DeepSeek-V3.1": {
           "status": "skipped",
           "message": "未配置 SAMBANOVA_KEY",
-          "checked_at": "2026-12-17T00:58:17Z",
+          "checked_at": "2026-12-17T22:53:05Z",
           "model": "DeepSeek-V3.1"
-        },
-        "DeepSeek-V3.2": {
-          "status": "skipped",
-          "message": "未配置 SAMBANOVA_KEY",
-          "checked_at": "2026-12-17T00:58:17Z",
-          "model": "DeepSeek-V3.2"
         },
         "Meta-Llama-3.3-70B-Instruct": {
           "status": "skipped",
           "message": "未配置 SAMBANOVA_KEY",
-          "checked_at": "2026-12-17T00:58:17Z",
+          "checked_at": "2026-12-17T22:53:05Z",
           "model": "Meta-Llama-3.3-70B-Instruct"
+        },
+        "DeepSeek-V3.2": {
+          "status": "skipped",
+          "message": "未配置 SAMBANOVA_KEY",
+          "checked_at": "2026-12-17T22:53:05Z",
+          "model": "DeepSeek-V3.2"
         },
         "gpt-oss-120b": {
           "status": "skipped",
           "message": "未配置 SAMBANOVA_KEY",
-          "checked_at": "2026-12-17T00:58:17Z",
+          "checked_at": "2026-12-17T22:53:05Z",
           "model": "gpt-oss-120b"
         }
       }
     },
     "nebius": {
       "status": "skipped",
-      "checked_at": "2026-12-17T00:58:17Z",
+      "checked_at": "2026-12-17T22:53:05Z",
       "models": {
         "Qwen/Qwen3-235B-A22B": {
           "status": "skipped",
           "message": "未配置 NEBIUS_KEY",
-          "checked_at": "2026-12-17T00:58:17Z",
+          "checked_at": "2026-12-17T22:53:05Z",
           "model": "Qwen/Qwen3-235B-A22B"
         },
         "moonshotai/Kimi-K2.5": {
           "status": "skipped",
           "message": "未配置 NEBIUS_KEY",
-          "checked_at": "2026-12-17T00:58:17Z",
+          "checked_at": "2026-12-17T22:53:05Z",
           "model": "moonshotai/Kimi-K2.5"
         }
       }
     },
     "novita": {
       "status": "skipped",
-      "checked_at": "2026-12-17T00:58:17Z",
+      "checked_at": "2026-12-17T22:53:05Z",
       "models": {
-        "moonshotai/kimi-k3": {
+        "inclusionai/ling-3.0-flash-sante": {
           "status": "skipped",
           "message": "未配置 NOVITA_KEY",
-          "checked_at": "2026-12-17T00:58:17Z",
-          "model": "moonshotai/kimi-k3"
+          "checked_at": "2026-12-17T22:53:05Z",
+          "model": "inclusionai/ling-3.0-flash-sante"
         },
         "inclusionai/ling-3.0-flash-vl": {
           "status": "skipped",
           "message": "未配置 NOVITA_KEY",
-          "checked_at": "2026-12-17T00:58:17Z",
+          "checked_at": "2026-12-17T22:53:05Z",
           "model": "inclusionai/ling-3.0-flash-vl"
         },
-        "deepseek/deepseek-v4.1-flash": {
+        "moonshotai/kimi-k3": {
           "status": "skipped",
           "message": "未配置 NOVITA_KEY",
-          "checked_at": "2026-12-17T00:58:17Z",
-          "model": "deepseek/deepseek-v4.1-flash"
-        },
-        "zai-org/glm-5.3": {
-          "status": "skipped",
-          "message": "未配置 NOVITA_KEY",
-          "checked_at": "2026-12-17T00:58:17Z",
-          "model": "zai-org/glm-5.3"
-        },
-        "inclusionai/ling-3.0-flash-sante": {
-          "status": "skipped",
-          "message": "未配置 NOVITA_KEY",
-          "checked_at": "2026-12-17T00:58:17Z",
-          "model": "inclusionai/ling-3.0-flash-sante"
-        },
-        "inclusionai/ling-3.1-flash": {
-          "status": "skipped",
-          "message": "未配置 NOVITA_KEY",
-          "checked_at": "2026-12-17T00:58:17Z",
-          "model": "inclusionai/ling-3.1-flash"
+          "checked_at": "2026-12-17T22:53:05Z",
+          "model": "moonshotai/kimi-k3"
         },
         "qwen/qwen3.8-27b": {
           "status": "skipped",
           "message": "未配置 NOVITA_KEY",
-          "checked_at": "2026-12-17T00:58:17Z",
+          "checked_at": "2026-12-17T22:53:05Z",
           "model": "qwen/qwen3.8-27b"
+        },
+        "zai-org/glm-5.3": {
+          "status": "skipped",
+          "message": "未配置 NOVITA_KEY",
+          "checked_at": "2026-12-17T22:53:05Z",
+          "model": "zai-org/glm-5.3"
+        },
+        "deepseek/deepseek-v4.1-flash": {
+          "status": "skipped",
+          "message": "未配置 NOVITA_KEY",
+          "checked_at": "2026-12-17T22:53:05Z",
+          "model": "deepseek/deepseek-v4.1-flash"
+        },
+        "inclusionai/ling-3.1-flash": {
+          "status": "skipped",
+          "message": "未配置 NOVITA_KEY",
+          "checked_at": "2026-12-17T22:53:05Z",
+          "model": "inclusionai/ling-3.1-flash"
         },
         "meta-llama/llama-3.3-70b-instruct": {
           "status": "skipped",
           "message": "未配置 NOVITA_KEY",
-          "checked_at": "2026-12-17T00:58:17Z",
+          "checked_at": "2026-12-17T22:53:05Z",
           "model": "meta-llama/llama-3.3-70b-instruct"
         }
       }
     },
     "cloudflare": {
       "status": "skipped",
-      "checked_at": "2026-12-17T00:58:17Z",
+      "checked_at": "2026-12-17T22:53:05Z",
       "models": {
-        "@cf/baai/bge-base-en-v1.5": {
-          "status": "skipped",
-          "message": "未配置 CLOUDFLARE_API_TOKEN",
-          "checked_at": "2026-12-17T00:58:17Z",
-          "model": "@cf/baai/bge-base-en-v1.5"
-        },
-        "@cf/ibm-granite/granite-4.0-h-micro": {
-          "status": "skipped",
-          "message": "未配置 CLOUDFLARE_API_TOKEN",
-          "checked_at": "2026-12-17T00:58:17Z",
-          "model": "@cf/ibm-granite/granite-4.0-h-micro"
-        },
-        "@cf/google/gemma-4-26b-a4b-it": {
-          "status": "skipped",
-          "message": "未配置 CLOUDFLARE_API_TOKEN",
-          "checked_at": "2026-12-17T00:58:17Z",
-          "model": "@cf/google/gemma-4-26b-a4b-it"
-        },
         "@cf/deepseek-ai/deepseek-v4.1-flash-1017": {
           "status": "skipped",
           "message": "未配置 CLOUDFLARE_API_TOKEN",
-          "checked_at": "2026-12-17T00:58:17Z",
+          "checked_at": "2026-12-17T22:53:05Z",
           "model": "@cf/deepseek-ai/deepseek-v4.1-flash-1017"
-        },
-        "@cf/nvidia/nemotron-3-120b-a12b": {
-          "status": "skipped",
-          "message": "未配置 CLOUDFLARE_API_TOKEN",
-          "checked_at": "2026-12-17T00:58:17Z",
-          "model": "@cf/nvidia/nemotron-3-120b-a12b"
-        },
-        "@cf/google/gemma-2b-it-lora": {
-          "status": "skipped",
-          "message": "未配置 CLOUDFLARE_API_TOKEN",
-          "checked_at": "2026-12-17T00:58:17Z",
-          "model": "@cf/google/gemma-2b-it-lora"
         },
         "@cf/openai/gpt-oss-120b": {
           "status": "skipped",
           "message": "未配置 CLOUDFLARE_API_TOKEN",
-          "checked_at": "2026-12-17T00:58:17Z",
+          "checked_at": "2026-12-17T22:53:05Z",
           "model": "@cf/openai/gpt-oss-120b"
-        },
-        "@cf/moonshotai/kimi-k2.7-code": {
-          "status": "skipped",
-          "message": "未配置 CLOUDFLARE_API_TOKEN",
-          "checked_at": "2026-12-17T00:58:17Z",
-          "model": "@cf/moonshotai/kimi-k2.7-code"
-        },
-        "@cf/baai/bge-large-en-v1.5": {
-          "status": "skipped",
-          "message": "未配置 CLOUDFLARE_API_TOKEN",
-          "checked_at": "2026-12-17T00:58:17Z",
-          "model": "@cf/baai/bge-large-en-v1.5"
-        },
-        "@cf/deepseek-ai/deepseek-v4-flash-0731": {
-          "status": "skipped",
-          "message": "未配置 CLOUDFLARE_API_TOKEN",
-          "checked_at": "2026-12-17T00:58:17Z",
-          "model": "@cf/deepseek-ai/deepseek-v4-flash-0731"
-        },
-        "@cf/meta/llama-4-scout-17b-16e-instruct": {
-          "status": "skipped",
-          "message": "未配置 CLOUDFLARE_API_TOKEN",
-          "checked_at": "2026-12-17T00:58:17Z",
-          "model": "@cf/meta/llama-4-scout-17b-16e-instruct"
-        },
-        "@cf/baai/bge-m3": {
-          "status": "skipped",
-          "message": "未配置 CLOUDFLARE_API_TOKEN",
-          "checked_at": "2026-12-17T00:58:17Z",
-          "model": "@cf/baai/bge-m3"
-        },
-        "@cf/zai-org/glm-5.3-flash": {
-          "status": "skipped",
-          "message": "未配置 CLOUDFLARE_API_TOKEN",
-          "checked_at": "2026-12-17T00:58:17Z",
-          "model": "@cf/zai-org/glm-5.3-flash"
-        },
-        "@cf/qwen/qwen3.8-27b": {
-          "status": "skipped",
-          "message": "未配置 CLOUDFLARE_API_TOKEN",
-          "checked_at": "2026-12-17T00:58:17Z",
-          "model": "@cf/qwen/qwen3.8-27b"
-        },
-        "@cf/baai/bge-small-en-v1.5": {
-          "status": "skipped",
-          "message": "未配置 CLOUDFLARE_API_TOKEN",
-          "checked_at": "2026-12-17T00:58:17Z",
-          "model": "@cf/baai/bge-small-en-v1.5"
-        },
-        "@cf/deepseek-ai/deepseek-v4-pro-0813": {
-          "status": "skipped",
-          "message": "未配置 CLOUDFLARE_API_TOKEN",
-          "checked_at": "2026-12-17T00:58:17Z",
-          "model": "@cf/deepseek-ai/deepseek-v4-pro-0813"
-        },
-        "@cf/moonshotai/kimi-k2.6": {
-          "status": "skipped",
-          "message": "未配置 CLOUDFLARE_API_TOKEN",
-          "checked_at": "2026-12-17T00:58:17Z",
-          "model": "@cf/moonshotai/kimi-k2.6"
         },
         "@cf/meta/llama-3.3-70b-instruct-fp8-fast": {
           "status": "skipped",
           "message": "未配置 CLOUDFLARE_API_TOKEN",
-          "checked_at": "2026-12-17T00:58:17Z",
+          "checked_at": "2026-12-17T22:53:05Z",
           "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
         },
         "@cf/mistralai/mistral-small-3.1-24b-instruct": {
           "status": "skipped",
           "message": "未配置 CLOUDFLARE_API_TOKEN",
-          "checked_at": "2026-12-17T00:58:17Z",
+          "checked_at": "2026-12-17T22:53:05Z",
           "model": "@cf/mistralai/mistral-small-3.1-24b-instruct"
+        },
+        "@cf/zai-org/glm-5.3-flash": {
+          "status": "skipped",
+          "message": "未配置 CLOUDFLARE_API_TOKEN",
+          "checked_at": "2026-12-17T22:53:05Z",
+          "model": "@cf/zai-org/glm-5.3-flash"
         },
         "@cf/zai-org/glm-4.7-flash": {
           "status": "skipped",
           "message": "未配置 CLOUDFLARE_API_TOKEN",
-          "checked_at": "2026-12-17T00:58:17Z",
+          "checked_at": "2026-12-17T22:53:05Z",
           "model": "@cf/zai-org/glm-4.7-flash"
+        },
+        "@cf/meta/llama-4-scout-17b-16e-instruct": {
+          "status": "skipped",
+          "message": "未配置 CLOUDFLARE_API_TOKEN",
+          "checked_at": "2026-12-17T22:53:05Z",
+          "model": "@cf/meta/llama-4-scout-17b-16e-instruct"
+        },
+        "@cf/qwen/qwen3.8-27b": {
+          "status": "skipped",
+          "message": "未配置 CLOUDFLARE_API_TOKEN",
+          "checked_at": "2026-12-17T22:53:05Z",
+          "model": "@cf/qwen/qwen3.8-27b"
+        },
+        "@cf/moonshotai/kimi-k2.7-code": {
+          "status": "skipped",
+          "message": "未配置 CLOUDFLARE_API_TOKEN",
+          "checked_at": "2026-12-17T22:53:05Z",
+          "model": "@cf/moonshotai/kimi-k2.7-code"
+        },
+        "@cf/deepseek-ai/deepseek-v4-flash-0731": {
+          "status": "skipped",
+          "message": "未配置 CLOUDFLARE_API_TOKEN",
+          "checked_at": "2026-12-17T22:53:05Z",
+          "model": "@cf/deepseek-ai/deepseek-v4-flash-0731"
+        },
+        "@cf/nvidia/nemotron-3-120b-a12b": {
+          "status": "skipped",
+          "message": "未配置 CLOUDFLARE_API_TOKEN",
+          "checked_at": "2026-12-17T22:53:05Z",
+          "model": "@cf/nvidia/nemotron-3-120b-a12b"
+        },
+        "@cf/baai/bge-large-en-v1.5": {
+          "status": "skipped",
+          "message": "未配置 CLOUDFLARE_API_TOKEN",
+          "checked_at": "2026-12-17T22:53:05Z",
+          "model": "@cf/baai/bge-large-en-v1.5"
+        },
+        "@cf/deepseek-ai/deepseek-v4-pro-0813": {
+          "status": "skipped",
+          "message": "未配置 CLOUDFLARE_API_TOKEN",
+          "checked_at": "2026-12-17T22:53:05Z",
+          "model": "@cf/deepseek-ai/deepseek-v4-pro-0813"
+        },
+        "@cf/google/gemma-4-26b-a4b-it": {
+          "status": "skipped",
+          "message": "未配置 CLOUDFLARE_API_TOKEN",
+          "checked_at": "2026-12-17T22:53:05Z",
+          "model": "@cf/google/gemma-4-26b-a4b-it"
+        },
+        "@cf/baai/bge-m3": {
+          "status": "skipped",
+          "message": "未配置 CLOUDFLARE_API_TOKEN",
+          "checked_at": "2026-12-17T22:53:05Z",
+          "model": "@cf/baai/bge-m3"
+        },
+        "@cf/google/gemma-2b-it-lora": {
+          "status": "skipped",
+          "message": "未配置 CLOUDFLARE_API_TOKEN",
+          "checked_at": "2026-12-17T22:53:05Z",
+          "model": "@cf/google/gemma-2b-it-lora"
+        },
+        "@cf/moonshotai/kimi-k2.6": {
+          "status": "skipped",
+          "message": "未配置 CLOUDFLARE_API_TOKEN",
+          "checked_at": "2026-12-17T22:53:05Z",
+          "model": "@cf/moonshotai/kimi-k2.6"
+        },
+        "@cf/ibm-granite/granite-4.0-h-micro": {
+          "status": "skipped",
+          "message": "未配置 CLOUDFLARE_API_TOKEN",
+          "checked_at": "2026-12-17T22:53:05Z",
+          "model": "@cf/ibm-granite/granite-4.0-h-micro"
+        },
+        "@cf/baai/bge-small-en-v1.5": {
+          "status": "skipped",
+          "message": "未配置 CLOUDFLARE_API_TOKEN",
+          "checked_at": "2026-12-17T22:53:05Z",
+          "model": "@cf/baai/bge-small-en-v1.5"
         },
         "@cf/zai-org/glm-5.2": {
           "status": "skipped",
           "message": "未配置 CLOUDFLARE_API_TOKEN",
-          "checked_at": "2026-12-17T00:58:17Z",
+          "checked_at": "2026-12-17T22:53:05Z",
           "model": "@cf/zai-org/glm-5.2"
+        },
+        "@cf/baai/bge-base-en-v1.5": {
+          "status": "skipped",
+          "message": "未配置 CLOUDFLARE_API_TOKEN",
+          "checked_at": "2026-12-17T22:53:05Z",
+          "model": "@cf/baai/bge-base-en-v1.5"
         },
         "@cf/aisingapore/gemma-sea-lion-v4-27b-it": {
           "status": "skipped",
           "message": "未配置 CLOUDFLARE_API_TOKEN",
-          "checked_at": "2026-12-17T00:58:17Z",
+          "checked_at": "2026-12-17T22:53:05Z",
           "model": "@cf/aisingapore/gemma-sea-lion-v4-27b-it"
         },
         "@cf/openai/gpt-oss-20b": {
           "status": "skipped",
           "message": "未配置 CLOUDFLARE_API_TOKEN",
-          "checked_at": "2026-12-17T00:58:17Z",
+          "checked_at": "2026-12-17T22:53:05Z",
           "model": "@cf/openai/gpt-oss-20b"
         },
         "@cf/moondream/moondream3.1-9B-A2B": {
           "status": "skipped",
           "message": "未配置 CLOUDFLARE_API_TOKEN",
-          "checked_at": "2026-12-17T00:58:17Z",
+          "checked_at": "2026-12-17T22:53:05Z",
           "model": "@cf/moondream/moondream3.1-9B-A2B"
         },
         "@cf/zai-org/glm-5.3": {
           "status": "skipped",
           "message": "未配置 CLOUDFLARE_API_TOKEN",
-          "checked_at": "2026-12-17T00:58:17Z",
+          "checked_at": "2026-12-17T22:53:05Z",
           "model": "@cf/zai-org/glm-5.3"
         },
         "@cf/mistral/mistral-7b-instruct-v0.2-lora": {
           "status": "skipped",
           "message": "未配置 CLOUDFLARE_API_TOKEN",
-          "checked_at": "2026-12-17T00:58:17Z",
+          "checked_at": "2026-12-17T22:53:05Z",
           "model": "@cf/mistral/mistral-7b-instruct-v0.2-lora"
         },
         "@cf/meta-llama/llama-2-7b-chat-hf-lora": {
           "status": "skipped",
           "message": "未配置 CLOUDFLARE_API_TOKEN",
-          "checked_at": "2026-12-17T00:58:17Z",
+          "checked_at": "2026-12-17T22:53:05Z",
           "model": "@cf/meta-llama/llama-2-7b-chat-hf-lora"
         },
         "@cf/google/gemma-7b-it-lora": {
           "status": "skipped",
           "message": "未配置 CLOUDFLARE_API_TOKEN",
-          "checked_at": "2026-12-17T00:58:17Z",
+          "checked_at": "2026-12-17T22:53:05Z",
           "model": "@cf/google/gemma-7b-it-lora"
         },
         "@cf/daily-co/phonellm-mini-alpha-2": {
           "status": "skipped",
           "message": "未配置 CLOUDFLARE_API_TOKEN",
-          "checked_at": "2026-12-17T00:58:17Z",
+          "checked_at": "2026-12-17T22:53:05Z",
           "model": "@cf/daily-co/phonellm-mini-alpha-2"
         },
         "@cf/deepseek-ai/deepseek-r1-distill-qwen-32b": {
           "status": "skipped",
           "message": "未配置 CLOUDFLARE_API_TOKEN",
-          "checked_at": "2026-12-17T00:58:17Z",
+          "checked_at": "2026-12-17T22:53:05Z",
           "model": "@cf/deepseek-ai/deepseek-r1-distill-qwen-32b"
         },
         "@cf/qwen/qwen3-30b-a3b-fp8": {
           "status": "skipped",
           "message": "未配置 CLOUDFLARE_API_TOKEN",
-          "checked_at": "2026-12-17T00:58:17Z",
+          "checked_at": "2026-12-17T22:53:05Z",
           "model": "@cf/qwen/qwen3-30b-a3b-fp8"
         },
         "@cf/qwen/qwq-32b": {
           "status": "skipped",
           "message": "未配置 CLOUDFLARE_API_TOKEN",
-          "checked_at": "2026-12-17T00:58:17Z",
+          "checked_at": "2026-12-17T22:53:05Z",
           "model": "@cf/qwen/qwq-32b"
         },
         "@cf/qwen/qwen2.5-coder-32b-instruct": {
           "status": "skipped",
           "message": "未配置 CLOUDFLARE_API_TOKEN",
-          "checked_at": "2026-12-17T00:58:17Z",
+          "checked_at": "2026-12-17T22:53:05Z",
           "model": "@cf/qwen/qwen2.5-coder-32b-instruct"
         },
         "@cf/meta/llama-3.2-3b-instruct": {
           "status": "skipped",
           "message": "未配置 CLOUDFLARE_API_TOKEN",
-          "checked_at": "2026-12-17T00:58:17Z",
+          "checked_at": "2026-12-17T22:53:05Z",
           "model": "@cf/meta/llama-3.2-3b-instruct"
         },
         "@cf/meta/llama-3.1-8b-instruct-fp8": {
           "status": "skipped",
           "message": "未配置 CLOUDFLARE_API_TOKEN",
-          "checked_at": "2026-12-17T00:58:17Z",
+          "checked_at": "2026-12-17T22:53:05Z",
           "model": "@cf/meta/llama-3.1-8b-instruct-fp8"
         },
         "@cf/meta/llama-guard-3-8b": {
           "status": "skipped",
           "message": "未配置 CLOUDFLARE_API_TOKEN",
-          "checked_at": "2026-12-17T00:58:17Z",
+          "checked_at": "2026-12-17T22:53:05Z",
           "model": "@cf/meta/llama-guard-3-8b"
         },
         "@cf/qwen/qwen3-embedding-0.6b": {
           "status": "skipped",
           "message": "未配置 CLOUDFLARE_API_TOKEN",
-          "checked_at": "2026-12-17T00:58:17Z",
+          "checked_at": "2026-12-17T22:53:05Z",
           "model": "@cf/qwen/qwen3-embedding-0.6b"
         },
         "@cf/pfnet/plamo-embedding-1b": {
           "status": "skipped",
           "message": "未配置 CLOUDFLARE_API_TOKEN",
-          "checked_at": "2026-12-17T00:58:17Z",
+          "checked_at": "2026-12-17T22:53:05Z",
           "model": "@cf/pfnet/plamo-embedding-1b"
         },
         "@cf/google/embeddinggemma-300m": {
           "status": "skipped",
           "message": "未配置 CLOUDFLARE_API_TOKEN",
-          "checked_at": "2026-12-17T00:58:17Z",
+          "checked_at": "2026-12-17T22:53:05Z",
           "model": "@cf/google/embeddinggemma-300m"
         },
         "@cf/meta/llama-3.2-1b-instruct": {
           "status": "skipped",
           "message": "未配置 CLOUDFLARE_API_TOKEN",
-          "checked_at": "2026-12-17T00:58:17Z",
+          "checked_at": "2026-12-17T22:53:05Z",
           "model": "@cf/meta/llama-3.2-1b-instruct"
         },
         "@cf/black-forest-labs/flux-2-dev": {
           "status": "skipped",
           "message": "未配置 CLOUDFLARE_API_TOKEN",
-          "checked_at": "2026-12-17T00:58:17Z",
+          "checked_at": "2026-12-17T22:53:05Z",
           "model": "@cf/black-forest-labs/flux-2-dev"
         },
         "@cf/openai/whisper-large-v3-turbo": {
           "status": "skipped",
           "message": "未配置 CLOUDFLARE_API_TOKEN",
-          "checked_at": "2026-12-17T00:58:17Z",
+          "checked_at": "2026-12-17T22:53:05Z",
           "model": "@cf/openai/whisper-large-v3-turbo"
         },
         "@cf/utter-project/eurollm-9b-it": {
           "status": "skipped",
           "message": "未配置 CLOUDFLARE_API_TOKEN",
-          "checked_at": "2026-12-17T00:58:17Z",
+          "checked_at": "2026-12-17T22:53:05Z",
           "model": "@cf/utter-project/eurollm-9b-it"
         },
         "@cf/swiss-ai/apertus-v1.5-8b": {
           "status": "skipped",
           "message": "未配置 CLOUDFLARE_API_TOKEN",
-          "checked_at": "2026-12-17T00:58:17Z",
+          "checked_at": "2026-12-17T22:53:05Z",
           "model": "@cf/swiss-ai/apertus-v1.5-8b"
         },
         "@cf/meta/llama-3.2-11b-vision-instruct": {
           "status": "skipped",
           "message": "未配置 CLOUDFLARE_API_TOKEN",
-          "checked_at": "2026-12-17T00:58:17Z",
+          "checked_at": "2026-12-17T22:53:05Z",
           "model": "@cf/meta/llama-3.2-11b-vision-instruct"
         },
         "@cf/thinkingmachines/inkling-2-small": {
           "status": "skipped",
           "message": "未配置 CLOUDFLARE_API_TOKEN",
-          "checked_at": "2026-12-17T00:58:17Z",
+          "checked_at": "2026-12-17T22:53:05Z",
           "model": "@cf/thinkingmachines/inkling-2-small"
         },
         "@cf/deepseek-ai/deepseek-v4.1-flash-1214": {
           "status": "skipped",
           "message": "未配置 CLOUDFLARE_API_TOKEN",
-          "checked_at": "2026-12-17T00:58:17Z",
+          "checked_at": "2026-12-17T22:53:05Z",
           "model": "@cf/deepseek-ai/deepseek-v4.1-flash-1214"
         }
       }
