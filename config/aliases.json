@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T08:56:50Z",
+  "generated_at": "2026-12-17T00:57:55Z",
   "note": "aliases 由 bootstrap 生成并随更新刷新；manual 中的同名别名优先。",
   "aliases": {
     "gpt-oss": [
@@ -318,6 +318,10 @@
       {
         "provider": "cloudflare",
         "model": "@cf/deepseek-ai/deepseek-v4.1-flash-1017"
+      },
+      {
+        "provider": "cloudflare",
+        "model": "@cf/deepseek-ai/deepseek-v4.1-flash-1214"
       },
       {
         "provider": "modelscope",
@@ -699,6 +703,10 @@
       },
       {
         "provider": "aihorde",
+        "model": "koboldcpp/Qwen3-1.7B-Q8_0"
+      },
+      {
+        "provider": "aihorde",
         "model": "koboldcpp/Qwen3-14B"
       },
       {
@@ -715,6 +723,10 @@
       },
       {
         "provider": "aihorde",
+        "model": "koboldcpp/Qwen3.5-2B"
+      },
+      {
+        "provider": "aihorde",
         "model": "koboldcpp/Qwen3.5-35B-A3B-heretic-v2"
       },
       {
@@ -728,6 +740,10 @@
       {
         "provider": "aihorde",
         "model": "koboldcpp/Qwen4-35B-A3B"
+      },
+      {
+        "provider": "aihorde",
+        "model": "koboldcpp/Qwen4-35B-A3B-RP-Uncensored.Q8_0"
       },
       {
         "provider": "aihorde",
@@ -864,6 +880,10 @@
       {
         "provider": "novita",
         "model": "qwen/qwen3.8-27b"
+      },
+      {
+        "provider": "nvidia",
+        "model": "qwen/qwen4-35b-a3b"
       },
       {
         "provider": "openrouter",
