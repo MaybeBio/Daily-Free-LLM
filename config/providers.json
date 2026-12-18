@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-17T22:52:32Z",
+  "updated_at": "2026-12-18T22:52:30Z",
   "note": "唯一事实源。可手动编辑；bootstrap 只补缺，不覆盖已有非空字段（--force 除外）。",
   "providers": [
     {
@@ -15,7 +15,7 @@
       ],
       "region": "global",
       "free_nature": "permanent",
-      "verified_at": "2026-12-18",
+      "verified_at": "2026-12-19",
       "sources": [
         "https://free-llm.com/",
         "https://free-llm.com/catalog.json",
@@ -199,7 +199,7 @@
       ],
       "region": "global",
       "free_nature": "permanent",
-      "verified_at": "2026-12-18",
+      "verified_at": "2026-12-19",
       "sources": [
         "https://aihorde.net",
         "https://free-llm.com/",
@@ -1728,6 +1728,35 @@
           "http_status": null,
           "latency_ms": null,
           "checked_at": null
+        },
+        {
+          "id": "koboldcpp/RPBizkit-Gemma4-v2-26B-A4B",
+          "name": "koboldcpp/RPBizkit-Gemma4-v2-26B-A4B",
+          "context": 65536,
+          "tools": true,
+          "modalities": [
+            "text",
+            "image"
+          ],
+          "note": "",
+          "status": null,
+          "http_status": null,
+          "latency_ms": null,
+          "checked_at": null
+        },
+        {
+          "id": "koboldcpp/L3-8B-Stheno-v3.4-Q4_K_M",
+          "name": "koboldcpp/L3-8B-Stheno-v3.4-Q4_K_M",
+          "context": 32768,
+          "tools": true,
+          "modalities": [
+            "text"
+          ],
+          "note": "",
+          "status": null,
+          "http_status": null,
+          "latency_ms": null,
+          "checked_at": null
         }
       ],
       "api_style": "openai",
@@ -3203,12 +3232,15 @@
         {
           "id": "Qwen/Qwen3.5-35B-A3B",
           "name": "Qwen3.5 35B A3B",
-          "context": null,
+          "context": 256000,
           "tools": null,
           "modalities": [
-            "text"
+            "image",
+            "reasoning",
+            "text",
+            "video"
           ],
-          "note": "",
+          "note": "freellm.net 目录（permanent 层）",
           "status": null,
           "http_status": null,
           "latency_ms": null,
@@ -3217,12 +3249,15 @@
         {
           "id": "Qwen/Qwen3.5-27B",
           "name": "Qwen3.5 27B",
-          "context": null,
+          "context": 256000,
           "tools": null,
           "modalities": [
-            "text"
+            "image",
+            "reasoning",
+            "text",
+            "video"
           ],
-          "note": "",
+          "note": "freellm.net 目录（permanent 层）",
           "status": null,
           "http_status": null,
           "latency_ms": null,
@@ -4579,7 +4614,7 @@
         "email": "required",
         "student": "unknown"
       },
-      "verified_at": "2026-12-18",
+      "verified_at": "2026-12-19",
       "confidence": "partial",
       "sources": [
         "https://free-llm.com/",
