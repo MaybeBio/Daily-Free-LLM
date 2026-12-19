@@ -294,7 +294,7 @@ def render_csv(
     return text
 
 
-def _payload(registry: dict, status: dict | None, changes: list[dict] | None) -> dict:
+def _payload(registry: dict, status: dict | None) -> dict:
     data = apply_status(registry, status)
     return {
         "generated_at": util.now_cst(),
@@ -302,7 +302,6 @@ def _payload(registry: dict, status: dict | None, changes: list[dict] | None) ->
         "stats": data.get("stats", {}),
         "categories": CATEGORY_LABELS,
         "providers": _compacted(data),
-        "changes": (changes or [])[-20:],
         "status_summary": (status or {}).get("summary", {}),
     }
 
@@ -368,9 +367,6 @@ button:hover{border-color:#3b6ea5}
 .links a:hover{text-decoration:underline}
 .empty{color:var(--muted);padding:30px;text-align:center;border:1px dashed var(--line);border-radius:14px}
 footer{margin-top:36px;color:var(--muted);font-size:12px}
-.changes{margin-top:26px;border-top:1px solid var(--line);padding-top:18px}
-.changes h2{font-size:18px;margin:0 0 10px}
-.changes ul{margin:0;padding-left:18px;color:var(--muted)}
 #toast{position:fixed;right:18px;bottom:18px;background:#132347;border:1px solid #2f8f83;
 color:var(--acc);padding:10px 14px;border-radius:10px;opacity:0;transition:opacity .2s;
 pointer-events:none}
@@ -397,7 +393,6 @@ pointer-events:none}
 </div>
 <div class="tabs" id="tabs"></div>
 <div class="grid" id="grid"></div>
-<div class="changes"><h2>最近变更</h2><ul id="changes"></ul></div>
 <footer>数据来自 config/providers.json 与 data/status.json；由 python -m shovel report 生成。
 灰色渠道仅记录风险，不进入网关。</footer>
 </div>
@@ -488,7 +483,6 @@ function init(){
     ['渠道', stats.providers || D.length],
     ['模型', stats.models || 0],
     ['可网关', stats.gateway_providers || 0],
-    ['本次变更', (P.changes||[]).length],
   ];
   $('#stats').innerHTML = cards.map(([k,v])=>
     `<div class="stat"><b>${v}</b><small>${k}</small></div>`).join('');
@@ -507,11 +501,6 @@ function init(){
   $('#q').addEventListener('input', e=>{S.q=e.target.value; render();});
   $('#region').addEventListener('change', e=>{S.region=e.target.value; render();});
   $('#status').addEventListener('change', e=>{S.status=e.target.value; render();});
-  const ch = (P.changes||[]);
-  $('#changes').innerHTML = ch.length ? ch.slice().reverse().map(c=>
-    `<li><b>${esc(c.name||c.source)}</b>　+${c.added_count||0} / -${c.removed_count||0}
-     <span style="opacity:.7">${esc(c.at||'')}</span></li>`).join('') :
-    '<li>暂无变更记录。</li>';
   render();
 }
 init();
@@ -529,7 +518,7 @@ def render_site(
 ) -> Path:
     out_dir = out_dir or util.SITE_DIR
     out_dir.mkdir(parents=True, exist_ok=True)
-    payload = _payload(registry, status, changes)
+    payload = _payload(registry, status)
     blob = json.dumps(payload, ensure_ascii=False).replace("</", "<\\/")
     html_text = _HTML.replace("__PAYLOAD__", blob)
     path = out_dir / "index.html"
