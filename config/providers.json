@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-18T22:52:30Z",
+  "updated_at": "2026-12-19T14:09:54Z",
   "note": "唯一事实源。可手动编辑；bootstrap 只补缺，不覆盖已有非空字段（--force 除外）。",
   "providers": [
     {
@@ -1735,8 +1735,8 @@
           "context": 65536,
           "tools": true,
           "modalities": [
-            "text",
-            "image"
+            "image",
+            "text"
           ],
           "note": "",
           "status": null,
@@ -1748,6 +1748,48 @@
           "id": "koboldcpp/L3-8B-Stheno-v3.4-Q4_K_M",
           "name": "koboldcpp/L3-8B-Stheno-v3.4-Q4_K_M",
           "context": 32768,
+          "tools": true,
+          "modalities": [
+            "text"
+          ],
+          "note": "",
+          "status": null,
+          "http_status": null,
+          "latency_ms": null,
+          "checked_at": null
+        },
+        {
+          "id": "koboldcpp/gemma-4-E4B-it-ultra-uncensored-heretic-Q5_K_M",
+          "name": "koboldcpp/gemma-4-E4B-it-ultra-uncensored-heretic-Q5_K_M",
+          "context": 30000,
+          "tools": true,
+          "modalities": [
+            "text"
+          ],
+          "note": "",
+          "status": null,
+          "http_status": null,
+          "latency_ms": null,
+          "checked_at": null
+        },
+        {
+          "id": "koboldcpp/L3-8B-Stheno-v3.2-Q4_K_M",
+          "name": "koboldcpp/L3-8B-Stheno-v3.2-Q4_K_M",
+          "context": 4096,
+          "tools": true,
+          "modalities": [
+            "text"
+          ],
+          "note": "",
+          "status": null,
+          "http_status": null,
+          "latency_ms": null,
+          "checked_at": null
+        },
+        {
+          "id": "koboldcpp/Mistral-Small-24B-Instruct-2501-IQ4_XS",
+          "name": "koboldcpp/Mistral-Small-24B-Instruct-2501-IQ4_XS",
+          "context": 16384,
           "tools": true,
           "modalities": [
             "text"
@@ -5158,6 +5200,20 @@
           "http_status": null,
           "latency_ms": null,
           "checked_at": null
+        },
+        {
+          "id": "prime-intellect/intellect-4:free",
+          "name": "Prime Intellect: INTELLECT-4 (free)",
+          "context": 1048576,
+          "tools": true,
+          "modalities": [
+            "text"
+          ],
+          "note": "OpenRouter 免费模型（prompt/completion 单价均为 0）",
+          "status": null,
+          "http_status": null,
+          "latency_ms": null,
+          "checked_at": null
         }
       ],
       "keyless": false,
@@ -7176,7 +7232,8 @@
           "context": 8192,
           "tools": null,
           "modalities": [
-            "text"
+            "text",
+            "vision"
           ],
           "note": "freellm.net 目录（permanent 层）",
           "status": null,

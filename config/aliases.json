@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T22:52:30Z",
+  "generated_at": "2026-12-19T14:09:54Z",
   "note": "aliases 由 bootstrap 生成并随更新刷新；manual 中的同名别名优先。",
   "aliases": {
     "gpt-oss": [
@@ -49,6 +49,10 @@
       }
     ],
     "mistral": [
+      {
+        "provider": "aihorde",
+        "model": "koboldcpp/Mistral-Small-24B-Instruct-2501-IQ4_XS"
+      },
       {
         "provider": "cloudflare",
         "model": "@cf/mistral/mistral-7b-instruct-v0.2-lora"
@@ -578,6 +582,10 @@
       {
         "provider": "aihorde",
         "model": "koboldcpp/gemma-4-E4B-it-Q4_K_M"
+      },
+      {
+        "provider": "aihorde",
+        "model": "koboldcpp/gemma-4-E4B-it-ultra-uncensored-heretic-Q5_K_M"
       },
       {
         "provider": "aihorde",
