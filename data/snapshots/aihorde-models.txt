@@ -2,11 +2,11 @@ Qwen/Qwen3.8-Flash-Next
 Qwen/Qwen4-35B-A3B
 koboldcpp/Apertus-v1.5-8B
 koboldcpp/G4-MeroMero-26B-A4B-it-uncensored-heretic
+koboldcpp/G4-MeroMero-26B-A4B-it-uncensored-heretic-Q3_K_M.gguf
 koboldcpp/Gemma-4-E4B-it-Ultra-Uncensored-Heretic
-koboldcpp/Inkling-2-Mini
 koboldcpp/L3-8B-Lunaris-v1.i1-Q4_K_M
 koboldcpp/L3-8B-Stheno-v3.2
-koboldcpp/L3-Super-Nova-RP-8B
+koboldcpp/L3-8B-Stheno-v3.2-Q5_K_M-imat
 koboldcpp/Llama-3-Lumimaid-8B-v0.1
 koboldcpp/Llama-3.2-3B-Instruct
 koboldcpp/Qwen2.5-0.5B-Instruct
@@ -15,9 +15,11 @@ koboldcpp/Qwen3-0.6B
 koboldcpp/Qwen3-Coder-Next
 koboldcpp/Qwen3.5-35B-A3B-heretic-v2
 koboldcpp/Qwen3.5-4B
+koboldcpp/Qwen4-35B-A3B-Uncensored
 koboldcpp/Qwen_Qwen3-0.6B-IQ4_XS
 koboldcpp/RPBizkit-Gemma4-v2-26B-A4B
 koboldcpp/debug-Gemma-4-E2B-it-ARA-Abliterated.i1
-koboldcpp/debug-mini-magnum-12b-v1.1
 koboldcpp/gemma-4-E4B-it
 koboldcpp/mini-magnum-12b-v1.1
+lmstudio/Qwen4-35B-A3B
+lmstudio/devstral-small-2-24b-instruct-2512

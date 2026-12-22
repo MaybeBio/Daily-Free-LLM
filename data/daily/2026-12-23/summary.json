@@ -1,0 +1,134 @@
+{
+  "date": "2026-12-23",
+  "generated_at": "2026-12-22T23:53:02Z",
+  "registry": {
+    "providers": 198,
+    "models": 972,
+    "gateway_providers": 26,
+    "categories": {
+      "api": 121,
+      "cloud": 53,
+      "agent": 16,
+      "student": 6,
+      "chat": 13,
+      "event": 8,
+      "signin": 8,
+      "gpu": 3,
+      "gray": 3
+    }
+  },
+  "sources": [
+    {
+      "id": "openrouter-models",
+      "name": "OpenRouter 免费模型目录",
+      "ok": true,
+      "items": 18,
+      "baseline": false,
+      "added": 1,
+      "removed": 1
+    },
+    {
+      "id": "pollinations-models",
+      "name": "Pollinations 匿名模型目录",
+      "ok": true,
+      "items": 5,
+      "baseline": false,
+      "added": 0,
+      "removed": 0
+    },
+    {
+      "id": "aihorde-models",
+      "name": "AI Horde 免 key 模型目录",
+      "ok": true,
+      "items": 25,
+      "baseline": false,
+      "added": 5,
+      "removed": 3
+    },
+    {
+      "id": "freellm-net",
+      "name": "freellm.net 免费模型目录",
+      "ok": true,
+      "items": 31,
+      "baseline": false,
+      "added": 1,
+      "removed": 1
+    },
+    {
+      "id": "free-llm-com",
+      "name": "free-llm.com 渠道目录",
+      "ok": false,
+      "error": "内容异常: 0 < 30"
+    },
+    {
+      "id": "free-llm-catalog",
+      "name": "free-llm.com 官方 JSON 目录",
+      "ok": true,
+      "items": 92,
+      "baseline": false,
+      "added": 2,
+      "removed": 1
+    }
+  ],
+  "changes": [
+    {
+      "at": "2026-12-22T23:52:54Z",
+      "source": "openrouter-models",
+      "name": "OpenRouter 免费模型目录",
+      "added_count": 1,
+      "removed_count": 1,
+      "added": [
+        "particle-ai/particle-1:free"
+      ],
+      "removed": [
+        "scaledown/toolcall-fast:free"
+      ]
+    },
+    {
+      "at": "2026-12-22T23:52:54Z",
+      "source": "aihorde-models",
+      "name": "AI Horde 免 key 模型目录",
+      "added_count": 5,
+      "removed_count": 3,
+      "added": [
+        "koboldcpp/G4-MeroMero-26B-A4B-it-uncensored-heretic-Q3_K_M.gguf",
+        "koboldcpp/L3-8B-Stheno-v3.2-Q5_K_M-imat",
+        "koboldcpp/Qwen4-35B-A3B-Uncensored",
+        "lmstudio/Qwen4-35B-A3B",
+        "lmstudio/devstral-small-2-24b-instruct-2512"
+      ],
+      "removed": [
+        "koboldcpp/Inkling-2-Mini",
+        "koboldcpp/L3-Super-Nova-RP-8B",
+        "koboldcpp/debug-mini-magnum-12b-v1.1"
+      ]
+    },
+    {
+      "at": "2026-12-22T23:53:01Z",
+      "source": "freellm-net",
+      "name": "freellm.net 免费模型目录",
+      "added_count": 1,
+      "removed_count": 1,
+      "added": [
+        "nvidia-nim|NVIDIA NIM|https://integrate.api.nvidia.com/v1|permanent|Up to 40 RPM|01-ai/yi-large,adept/fuyu-8b,ai21labs/jamba-1.5-large-instruct,aisingapore/sea-lion-7b-instruct,bigcode/starcoder2-15b,databricks/dbrx-instruct,deepseek-ai/deepseek-coder-6.7b-instruct,deepseek-ai/deepseek-v4.1-flash,google/codegemma-1.1-7b,google/codegemma-7b,google/deplot,google/diffusiongemma-26b-a4b-it,google/gemma-2b,google/recurrentgemma-2b,ibm/granite-3.0-3b-a800m-instruct,ibm/granite-3.0-8b-instruct,ibm/granite-34b-code-instruct,ibm/granite-8b-code-instruct,meta/codellama-70b,meta/llama-3.2-90b-vision-instruct,meta/llama-guard-4-12b,meta/llama2-70b,microsoft/kosmos-2,microsoft/phi-3-vision-128k-instruct,microsoft/phi-3.5-moe-instruct,minimaxai/minimax-m3.1-flash,mistralai/codestral-22b-instruct-v0.1,mistralai/mistral-7b-instruct-v0.3,mistralai/mistral-large-2-instruct,mistralai/mistral-large-3-675b-instruct-2512,mistralai/mixtral-8x22b-v0.1,moonshotai/kimi-k3.1-pro,nv-mistralai/mistral-nemo-12b-instruct,nvidia/cosmos-reason2-8b,nvidia/embed-qa-4,nvidia/ising-calibration-1.5-31b,nvidia/llama-3.1-nemoguard-8b-content-safety,nvidia/llama-3.1-nemoguard-8b-topic-control,nvidia/llama-3.1-nemotron-51b-instruct,nvidia/llama-3.1-nemotron-70b-instruct,nvidia/llama-3.1-nemotron-ultra-253b-v1,nvidia/llama-3.2-nemoretriever-1b-vlm-embed-v1,nvidia/llama-3.2-nv-embedqa-1b-v1,nvidia/llama-nemotron-embed-vl-1b-v2,nvidia/llama3-chatqa-1.5-70b,nvidia/mistral-nemo-minitron-8b-8k-instruct,nvidia/nemotron-3-embed-1b,nvidia/nemotron-3.5-bolt-e4b,nvidia/nemotron-3.5-content-safety,nvidia/nemotron-3.5-embed-1b,nvidia/nemotron-3.5-embed-8b,nvidia/nemotron-3.5-lightning-30b-a3b,nvidia/nemotron-4-340b-instruct,nvidia/nemotron-4-340b-reward,nvidia/nemotron-nano-3-30b-a3b,nvidia/nemotron-parse,nvidia/nemotron-parse-2.0,nvidia/neva-22b,nvidia/nv-embedqa-mistral-7b-v2,nvidia/nvclip,nvidia/riva-translate-4b-instruct,nvidia/riva-translate-4b-instruct-v2,nvidia/vila,poolside/laguna-xs-2.1,qwen/qwen4-35b-a3b,snowflake/arctic-embed-l,stepfun-ai/step-5-preview,writer/palmyra-creative-122b,writer/palmyra-fin-70b-32k,writer/palmyra-med-70b,writer/palmyra-med-70b-32k,z-ai/glm-5.3-flash,zyphra/zamba2-7b-instruct"
+      ],
+      "removed": [
+        "nvidia-nim|NVIDIA NIM|https://integrate.api.nvidia.com/v1|permanent|Up to 40 RPM|01-ai/yi-large,adept/fuyu-8b,ai21labs/jamba-1.5-large-instruct,aisingapore/sea-lion-7b-instruct,bigcode/starcoder2-15b,databricks/dbrx-instruct,deepseek-ai/deepseek-coder-6.7b-instruct,deepseek-ai/deepseek-v4.1-flash,google/codegemma-1.1-7b,google/codegemma-7b,google/deplot,google/diffusiongemma-26b-a4b-it,google/gemma-2b,google/recurrentgemma-2b,ibm/granite-3.0-3b-a800m-instruct,ibm/granite-3.0-8b-instruct,ibm/granite-34b-code-instruct,ibm/granite-8b-code-instruct,meta/codellama-70b,meta/llama-3.2-90b-vision-instruct,meta/llama-guard-4-12b,meta/llama2-70b,microsoft/kosmos-2,microsoft/phi-3-vision-128k-instruct,microsoft/phi-3.5-moe-instruct,minimaxai/minimax-m3.1-flash,mistralai/codestral-22b-instruct-v0.1,mistralai/mistral-7b-instruct-v0.3,mistralai/mistral-large-2-instruct,mistralai/mistral-large-3-675b-instruct-2512,mistralai/mistral-large-4-1t-a52b,mistralai/mixtral-8x22b-v0.1,moonshotai/kimi-k2.6,moonshotai/kimi-k3.1-pro,nv-mistralai/mistral-nemo-12b-instruct,nvidia/cosmos-reason2-8b,nvidia/embed-qa-4,nvidia/ising-calibration-1.5-31b,nvidia/llama-3.1-nemoguard-8b-content-safety,nvidia/llama-3.1-nemoguard-8b-topic-control,nvidia/llama-3.1-nemotron-51b-instruct,nvidia/llama-3.1-nemotron-70b-instruct,nvidia/llama-3.1-nemotron-ultra-253b-v1,nvidia/llama-3.2-nemoretriever-1b-vlm-embed-v1,nvidia/llama-3.2-nv-embedqa-1b-v1,nvidia/llama-nemotron-embed-vl-1b-v2,nvidia/llama3-chatqa-1.5-70b,nvidia/mistral-nemo-minitron-8b-8k-instruct,nvidia/nemotron-3-embed-1b,nvidia/nemotron-3.5-bolt-e4b,nvidia/nemotron-3.5-content-safety,nvidia/nemotron-3.5-embed-1b,nvidia/nemotron-3.5-embed-8b,nvidia/nemotron-3.5-lightning-30b-a3b,nvidia/nemotron-4-340b-instruct,nvidia/nemotron-4-340b-reward,nvidia/nemotron-nano-3-30b-a3b,nvidia/nemotron-parse,nvidia/nemotron-parse-2.0,nvidia/neva-22b,nvidia/nv-embedqa-mistral-7b-v2,nvidia/nvclip,nvidia/riva-translate-4b-instruct,nvidia/riva-translate-4b-instruct-v2,nvidia/vila,poolside/laguna-xs-2.1,qwen/qwen4-35b-a3b,snowflake/arctic-embed-l,stepfun-ai/step-5-preview,writer/palmyra-creative-122b,writer/palmyra-fin-70b-32k,writer/palmyra-med-70b,writer/palmyra-med-70b-32k,z-ai/glm-5.3-flash,zyphra/zamba2-7b-instruct"
+      ]
+    },
+    {
+      "at": "2026-12-22T23:53:02Z",
+      "source": "free-llm-catalog",
+      "name": "free-llm.com 官方 JSON 目录",
+      "added_count": 2,
+      "removed_count": 1,
+      "added": [
+        "ant-digital-dtmaas|Ant Digital DTMaaS|https://maas-api.antdigital.com/v1|one_time|No daily quota published|lingdt-3.0-flash,qwen3.6-plus",
+        "groq-cloud|Groq|https://api.groq.com/openai/v1|permanent|10 RPM on chat models and Whisper; 8K TPM on most chat models；100 requests/day and 200K tokens/day per gpt-oss / Qwen model|openai/gpt-oss-120b,openai/gpt-oss-20b,openai/gpt-oss-safeguard-20b,qwen/qwen3.8-27b,whisper-large-v3,whisper-large-v3-turbo"
+      ],
+      "removed": [
+        "groq-cloud|Groq|https://api.groq.com/openai/v1|permanent|30 RPM; 8K TPM on most chat models (varies by model)；1,000 requests/day and 200K tokens/day on gpt-oss / Qwen (varies by model)|openai/gpt-oss-120b,openai/gpt-oss-20b,openai/gpt-oss-safeguard-20b,qwen/qwen3.8-27b,whisper-large-v3,whisper-large-v3-turbo"
+      ]
+    }
+  ]
+}
