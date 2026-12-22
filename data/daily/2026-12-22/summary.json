@@ -1,0 +1,165 @@
+{
+  "date": "2026-12-22",
+  "generated_at": "2026-12-22T01:34:26Z",
+  "registry": {
+    "providers": 197,
+    "models": 965,
+    "gateway_providers": 26,
+    "categories": {
+      "api": 120,
+      "cloud": 53,
+      "agent": 16,
+      "student": 6,
+      "chat": 13,
+      "event": 8,
+      "signin": 8,
+      "gpu": 3,
+      "gray": 3
+    }
+  },
+  "sources": [
+    {
+      "id": "openrouter-models",
+      "name": "OpenRouter 免费模型目录",
+      "ok": true,
+      "items": 18,
+      "baseline": false,
+      "added": 0,
+      "removed": 0
+    },
+    {
+      "id": "pollinations-models",
+      "name": "Pollinations 匿名模型目录",
+      "ok": true,
+      "items": 5,
+      "baseline": false,
+      "added": 0,
+      "removed": 0
+    },
+    {
+      "id": "aihorde-models",
+      "name": "AI Horde 免 key 模型目录",
+      "ok": true,
+      "items": 23,
+      "baseline": false,
+      "added": 7,
+      "removed": 3
+    },
+    {
+      "id": "freellm-net",
+      "name": "freellm.net 免费模型目录",
+      "ok": true,
+      "items": 31,
+      "baseline": false,
+      "added": 0,
+      "removed": 0
+    },
+    {
+      "id": "free-llm-com",
+      "name": "free-llm.com 渠道目录",
+      "ok": false,
+      "error": "内容异常: 0 < 30"
+    },
+    {
+      "id": "free-llm-catalog",
+      "name": "free-llm.com 官方 JSON 目录",
+      "ok": true,
+      "items": 91,
+      "baseline": false,
+      "added": 29,
+      "removed": 29
+    }
+  ],
+  "changes": [
+    {
+      "at": "2026-12-22T01:34:21Z",
+      "source": "aihorde-models",
+      "name": "AI Horde 免 key 模型目录",
+      "added_count": 7,
+      "removed_count": 3,
+      "added": [
+        "Qwen/Qwen3.8-Flash-Next",
+        "koboldcpp/G4-MeroMero-26B-A4B-it-uncensored-heretic",
+        "koboldcpp/Inkling-2-Mini",
+        "koboldcpp/Qwen2.5-0.5B-Instruct",
+        "koboldcpp/Qwen3.5-35B-A3B-heretic-v2",
+        "koboldcpp/Qwen3.5-4B",
+        "koboldcpp/debug-mini-magnum-12b-v1.1"
+      ],
+      "removed": [
+        "koboldcpp/L3-8B-Stheno-v3.4-Q4_K_M",
+        "koboldcpp/Llama-3.2-1B-Instruct",
+        "koboldcpp/gemma-4-26B-A4B-it-qat-UD-Q4_K_XL"
+      ]
+    },
+    {
+      "at": "2026-12-22T01:34:26Z",
+      "source": "free-llm-catalog",
+      "name": "free-llm.com 官方 JSON 目录",
+      "added_count": 29,
+      "removed_count": 29,
+      "added": [
+        "aethercomputee|AetherComputee|https://api.aethercomputee.com/v1|daily|5 RPM, 5 concurrent requests；5M tokens per day (claimed manually in the console); claude-fable-5.2 and glm-5.4 share 1M tokens and 1,000 requests per day|claude-fable-5.2,deepseek-v4.1-flash,glm-5.3-flash,glm-5.4,mimo-2.6-flash",
+        "ai-horde|AI Horde (OpenAI-compatible front)|https://oai.aihorde.net/v1|permanent|Queue-based; anonymous requests have the lowest priority, registered users earn kudos for priority；No fixed cap (volunteer capacity)|koboldcpp/L3-8B-Stheno-v3.2,koboldcpp/Llama-3.2-1B-Instruct",
+        "aihubmix|AIHubMix (free models)|https://aihubmix.com/v1|daily|5 RPM per account on most *-free routes；100 requests/day and 1M tokens/day per account (500 RPD on some, e.g. glm-4.7-flash-free, coding-minimax-m3-free)|coding-glm-5.3-flash-free,coding-glm-5.3-free,coding-glm-5.4-free,coding-minimax-m3-free,gemma-4-31b-it-free,glm-4.7-flash-free,intellect-4-free,nemotron-3-ultra-550b-a55b-free,xiaomi-mimo-v2.6-pro-free",
+        "axforge|AxForge|https://api.axforge.ai/v1|daily|120 calls/minute per key for each kind of call; 1 concurrent call on free accounts；See provider|deepseek-v4.1-flash,gemma-4-26b-a4b,glm-5.3-flash,inkling-2-mini,mimo-v2.6-flash,nemotron-3.5-lightning,phi-4,qwen3.8-27b,qwen3.8-flash-next,qwen4-35b-a3b",
+        "bazaarlink|BazaarLink|https://api.bazaarlink.ai/v1|daily|10 RPM (20 RPM with any credit), 2 concurrent requests；60 weighted units/day (120 with credit), resets 00:00 UTC|deepseek/deepseek-flash-free:free,nvidia/nemotron-3.5-lightning-free:free,qwen/qwen3.7-flash:free,reflection/beam-contributor:free,stealth/glyph-cluster:free",
+        "bf16|BF16|https://api.bf16.ai/v1|one_time|180 requests/minute, 3 concurrent requests；See provider|deepseek/deepseek-v4.1-flash-uncensored,deepseek/deepseek-v4.1-flash-uncensored-fast,moonshotai/kimi-k3.1-pro-uncensored,qwen/qwen4-35b-a3b-uncensored,zai-org/glm-5.3-flash-uncensored,zai-org/glm-5.3-uncensored",
+        "google-ai-studio|Google AI Studio|https://generativelanguage.googleapis.com/v1beta|permanent|Varies by model (per-model limits are now shown only inside AI Studio)；Varies by model (shown in AI Studio). Free: Gemini 4 Hydrogen, Gemini 3.x Flash / Flash-Lite and Gemma 4; Gemini 3.x Pro and the other Gemini 4 models are paid|gemini-3-flash-preview,gemini-3.1-flash-lite,gemini-3.5-flash-lite,gemini-3.6-flash,gemini-3.8-flash,gemini-4-hydrogen,gemini-helium,gemma-4-26b-a4b-it,gemma-4-31b-it",
+        "hackrouter|Hackrouter|https://api.hackrouter.ai/v1|one_time|See provider；None (one-time credit)|deepseek-v4.1-flash,deepseek-v4.1-flash-uncensored,glm-5.3-flash,glm-5.3-uncensored,kimi-k3.1-pro,kimi-k3.1-pro-uncensored,qwen4-35b-uncensored",
+        "inferaft|Inferaft|https://inferaft.com/v1|daily|2 requests at a time on the free daily tokens (up to 64 on a plan or credits)；5,000,000 tokens per day on DeepSeek V4.1 Flash, resets at 00:00 UTC|deepseek-v4.1-flash",
+        "inpherio|Inpherio|https://inpherio.co.uk/v1|daily|Up to 50 calls/hour per model (each model has its own limit); one free request at a time；Up to 100 free calls/day across all free models|embeddinggemma-2:270m,gemma4:e4b,granite3.3:2b,qwen3-embedding:0.6b,qwen3.5:0.8b,qwen3.5:2b",
+        "kado|Kado|https://api.kado.so/v1|permanent|60 requests/min and 5 concurrent requests per end user；1,000 requests per end user per UTC day (routed to overflow after 200)|kado",
+        "kilo-gateway|Kilo AI Gateway|https://ai-gateway.kilo.ai/api/v1|permanent|200 requests/hour per IP on free models (anonymous use allowed)；Default free models only|kilo-auto/free,liquid/lfm-3-1.7b:free,nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free,nvidia/nemotron-3-ultra-550b-a55b:free,nvidia/nemotron-3.5-lightning:free,nvidia/nemotron-3.5-super-vl:free,prime-intellect/intellect-4:free,recursive/flint-v1.1:free,reflection/beam-contributor,scaledown/toolcall-fast:free,scaledown/toolcall:free,stealth/glyph-cluster,upstage/solar-mini-4-5-free",
+        "llmtr|LLMTR|https://llmtr.com/v1|daily|Not published; lower allowance in an account's first 24h；Per-model daily allowance (e.g. 200K tokens/day on dated previews)|evren/deepseek-v4.1-flash-tr,evren/gemma-4-31b,evren/glm-5.3-fp8,evren/qwen3.8-flash-next,nvidia/nemotron-3-ultra-550b-a55b,nvidia/nemotron-3.5-super-vl-free,openai/gpt-oss-safeguard-20b,qwen/qwen3.8-27b-free,sybil/north-alpha-1,thinkingmachines/inkling-2-mini-free",
+        "meganova|MegaNova AI|https://api.meganova.ai/v1|daily|Tier 1 (free): 20-200 RPM；Tier 1: 50-500 free-model requests/day (varies by model)|BruhzWater/Sapphira-L3.3-70b-0.1,FallenMerick/MN-Violet-Lotus-12B,Sao10K/L3-70B-Euryale-v2.1,Sao10K/L3-8B-Stheno-v3.2,Steelskull/L3.3-MS-Nevoria-70b,TheDrummer/Artemis-31B-v1.2,TheDrummer/Skyfall-31B-v4.2,meganova-ai/manta-flash-1.0,meganova-ai/manta-mini-1.0,meganova-ai/manta-pro-1.0,mistralai/Mistral-Small-3.2-24B-Instruct-2506,zai-org/GLM-4.7-Flash",
+        "nous-portal|Nous Portal|https://inference-api.nousresearch.com/v1|permanent|Standard rate limits (figures not published)；Free models only (no monthly credit)；$0 plan, but a payment method is required at sign-up (Stripe $0 checkout)|upstage/solar-mini-4-5:free",
+        "novita-ai|Novita AI|https://api.novita.ai/v3/openai|one_time|60 RPM；Credit-based；No automatic sign-up credit; $10 per referral (both sides)（One-time）|qwen/qwen3.8-27b,zai-org/glm-5.3",
+        "nvidia-nim|NVIDIA NIM|https://integrate.api.nvidia.com/v1|permanent|~40 RPM (varies per model, not published)；No published credit amount: free, rate-limited trial endpoints for development（Trial access (no expiry published)）|google/gemma-3-12b-it,minimaxai/minimax-m3.1-flash,moonshotai/kimi-k3.1-pro,nvidia/cosmos-reason2-8b,nvidia/nemotron-3-nano-omni-30b-a3b-reasoning,nvidia/nemotron-3-ultra-550b-a55b,nvidia/nemotron-3.5-bolt-e4b,nvidia/nemotron-3.5-lightning-30b-a3b,nvidia/nemotron-3.5-super-vl-120b-a12b,nvidia/riva-translate-4b-instruct-v2,poolside/laguna-xs-2.1,qwen/qwen4-35b-a3b,stepfun-ai/step-5-preview,thinkingmachines/inkling-2-mini,thinkingmachines/inkling-2-small,z-ai/glm-5.3-flash",
+        "openrouter|OpenRouter|https://openrouter.ai/api/v1|daily|20 requests/minute；50 requests/day (up to 1000 with $10 topup)|google/gemma-4-26b-a4b-it:free,google/gemma-4-31b-it:free,liquid/lfm-3-1.7b:free,nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free,nvidia/nemotron-3-ultra-550b-a55b:free,nvidia/nemotron-3.5-lightning:free,nvidia/nemotron-3.5-super-vl:free,prime-intellect/intellect-4:free,recursive/flint-v1.1:free,scaledown/toolcall-fast:free,scaledown/toolcall:free,z-ai/glm-5.3:free",
+        "orcarouter|OrcaRouter|https://api.orcarouter.ai/v1|daily|10 RPM without top-up；50 requests/day without top-up, reset at 00:00 UTC|deepseek/deepseek-v4.1-flash-1214-free,z-ai/glm-5.3-flash-free",
+        "ovh-ai|OVH AI Endpoints|https://oai.endpoints.kepler.ai.cloud.ovh.net/v1|permanent|2 RPM per IP per model (anonymous, free); 400 RPM with a key (pay-as-you-go)；Unspecified|DeepSeek-V4.1-Flash-1017,Meta-Llama-3_3-70B-Instruct,Mistral-Small-3.2-24B-Instruct-2506,Olala-v1.0-mini-7A1B,Olala-v1.0-summarise,Olala-v1.0-translate,Qwen2.5-VL-72B-Instruct,Qwen3.5-397B-A17B,Qwen3.5-9B,Qwen3.6-27B,Qwen3.8-27B,Qwen3Guard-Gen-0.6B,Qwen3Guard-Gen-8B,bge-m3,gemma-4-26b-a4b,gpt-oss-120b,gpt-oss-20b,laguna-xs-2.1,nemotron3-nano-30b,nemotron3-omni-30b,nvr-tts-de-de,nvr-tts-en-us,nvr-tts-es-es,nvr-tts-it-it,qwen3-vl-30b-a3b,qwen3.6-35b-a3b,solaria-3,stable-diffusion-xl-base-v10,whisper-large-v3-turbo",
+        "poixe-aipoixe-ai|Poixe AI|https://api.poixe.com/v1|daily|Large-model group: 2 RPM; small-model group: 20 RPM；Large group 5 requests/day (20 after a top-up); small group 50 requests/day (1,000 after a top-up)|claude-3-5-haiku-20241022:free,gpt-4.1-mini:free,gpt-4.1-nano:free,gpt-4o-mini:free,gpt-5-mini:free,gpt-oss-120b:free,gpt-oss-20b:free",
+        "pollinations-ai|Pollinations.ai|https://gen.pollinations.ai/v1|permanent|API key required (anonymous access removed); no card；Free usage paid from Quest Pollen earned in the dashboard|deepseek/deepseek-v4.1-flash-1017,mistralai/mistral-large-3,moonshotai/kimi-k2.6,openai/gpt-oss-20b,z-ai/glm-5.3-flash",
+        "regolo-ai|Regolo.ai|https://api.regolo.ai/v1|one_time|Not published (trial)；1M tokens per day during the 30-day trial；30-day trial, 1M tokens/day, no card（30 days）|apertus-70b,gemma4-31b,glm5.3,gpt-oss-120b,mistral-small-4-119b,qwen3.8-27b",
+        "requesty|Requesty|https://router.requesty.ai/v1|daily|20 RPM on free models (60 RPM for paying orgs)；200 requests/day (new orgs) / 1,000/day (paying orgs), shared across free models|google/gemma-4-31b-it,nvidia/nemotron-3-nano-omni-30b-a3b-reasoning,nvidia/nemotron-3-ultra-550b-a55b,nvidia/nemotron-3.5-lightning-30b-a3b",
+        "routeway|Routeway|https://api.routeway.ai/v1|permanent|5 RPM on :free models；200 requests/day|gemma-4-26b-a4b-it-chimerax:free,gemma-4-26b-a4b-it-darksoul:free,gemma-4-26b-a4b-it-luminous:free,gemma-4-26b-a4b-it-meromero:free,gemma-4-26b-a4b-it-moonlight:free,gemma-4-26b-a4b-it-musica:free",
+        "uncensoredlabs|UncensoredLabs|https://uncensoredlabs.dev/v1|one_time|Not published (HTTP 429 with Retry-After when limited)；No daily quota published|deepseek-v4.1-flash-1214,deepseek-v4.1-flash-1214-abliterated,glm-5.3-abliterated,glm-5.3-flash-abliterated,kimi-k3.1-pro,kimi-k3.1-pro-abliterated,minimax-m3.1-flash,mistral-5-nano-abliterated,qwen4-35b-a3b-abliterated",
+        "vaaya|Vaaya|https://vaaya.ai/api/llm/v1|permanent|30 requests per minute；200,000 tokens per day, shared across free models|deepseek/deepseek-v4.1-flash:free,google/gemma-4-26b-a4b-it:free,openai/gpt-oss-120b:free,openai/gpt-oss-20b:free,vaaya/free",
+        "vercel-ai-gateway|Vercel AI Gateway|https://ai-gateway.vercel.sh/v1|monthly|Lower per-model limits than the paid tier (429 on excess)；$5 monthly credit; Free Tier eligible models only；$5/month（Monthly (stops once you buy AI Gateway credits)）|google/gemini-2.5-flash,humansand/ampersand-v0.1,meta/llama-3.3-70b,minimax/minimax-m3.1-flash,nvidia/nemotron-3.5-lightning-free,openai/gpt-oss-120b,recursive/flint-v1.1,reflection/beam-contributor,scaledown/toolcall,stealth/glyph-cluster,zai/glm-4.7-flash",
+        "vlm-run|VLM Run Gateway|https://gateway.vlm.run/v1/openai|one_time|Anonymous: 10/min, 30/hr per IP; with free key: 240/min, 10,000/hr；Anonymous: 100 requests/day per IP；100 free credits on sign-up (~$1, at $0.01/credit)（One-time, then pay-as-you-go）|google/diffusiongemma-26b-a4b-it,google/gemma4-26b-a4b-it,qwen/qwen3.5-0.8b,qwen/qwen3.8-27b"
+      ],
+      "removed": [
+        "aethercomputee|AetherComputee|https://api.aethercomputee.com/v1|daily|30 RPM, 20-30 concurrent requests；5M tokens per day (claimed manually in the console); claude-fable-5.2 limited to 20 requests/day|claude-fable-5.2,deepseek-v4.1-flash,glm-5.3-flash,gpt-6-luna,mimo-2.6-flash",
+        "ai-horde|AI Horde (OpenAI-compatible front)|https://oai.aihorde.net/v1|permanent|Queue-based; anonymous requests have the lowest priority, registered users earn kudos for priority；No fixed cap (volunteer capacity)|koboldcpp/L3-8B-Stheno-v3.2,koboldcpp/Llama-3.2-1B-Instruct,koboldcpp/Qwen3-4B,koboldcpp/Rocinante-XL-16B-v1",
+        "aihubmix|AIHubMix (free models)|https://aihubmix.com/v1|daily|5 RPM per account on most *-free routes；100 requests/day and 1M tokens/day per account (500 RPD on some, e.g. glm-4.7-flash-free, coding-minimax-m3-free)|coding-glm-5.3-flash-free,coding-glm-5.3-free,coding-kimi-k3-free,coding-minimax-m3-free,gemma-4-31b-it-free,glm-4.7-flash-free,nemotron-3-ultra-550b-a55b-free,xiaomi-mimo-v2.6-pro-free",
+        "axforge|AxForge|https://api.axforge.ai/v1|daily|120 calls/minute per key for each kind of call; 1 concurrent call on free accounts；See provider|glm-5.3-flash,mimo-v2.6-flash,qwen3.8-27b,qwen3.8-flash-next",
+        "bazaarlink|BazaarLink|https://api.bazaarlink.ai/v1|daily|10 RPM (20 RPM with any credit), 2 concurrent requests；60 weighted units/day (120 with credit), resets 00:00 UTC|deepseek/deepseek-v4-flash-0731free:free,nvidia/nemotron-3.5-lightning-free:free,qwen/qwen3.7-flash:free,stealth/glyph-cluster:free",
+        "bf16|BF16|https://api.bf16.ai/v1|one_time|180 requests/minute, 3 concurrent requests；See provider|bf16/deepseek-v4.1-flash-1017-exl3-2.5bpw,deepseek/deepseek-v4.1-flash-uncensored,deepseek/deepseek-v4.1-flash-uncensored-fast,moonshotai/kimi-k3.1-pro-uncensored,qwen/qwen4-35b-a3b-uncensored,zai-org/glm-5.3-flash-uncensored,zai-org/glm-5.3-uncensored",
+        "google-ai-studio|Google AI Studio|https://generativelanguage.googleapis.com/v1beta|permanent|Varies by model (per-model limits are now shown only inside AI Studio)；Varies by model (shown in AI Studio). Free: Gemini 4 Hydrogen, Gemini 3.x Flash / Flash-Lite and Gemma 4; Gemini 3.x Pro and the other Gemini 4 models are paid|gemini-3-flash-preview,gemini-3.1-flash-lite,gemini-3.5-flash-lite,gemini-3.6-flash,gemini-3.8-flash,gemini-4-hydrogen,gemma-4-26b-a4b-it,gemma-4-31b-it",
+        "hanzo|Hanzo AI|https://api.hanzo.ai/v1|daily|See provider；50 requests/day (provider's published figure)|hanzo/zen,nvidia/nemotron-3-ultra-550b-a55b,nvidia/nemotron-3.5-lightning-30b-a3b,zen-coder,zen-vl",
+        "hyperbolic|Hyperbolic|https://api.hyperbolic.ai/inference/v1|one_time|300 requests/minute per API key；Credit-based；$1 after phone verification (Free Tier)（One-time）|deepseek-v4-flash-0731,deepseek-v4.1-flash,glm-5.3-flash,mimo-v2.6-flash,qwen3.8-27b",
+        "inception-labs|Inception Labs|https://api.inceptionlabs.ai/v1|one_time|1,000 RPM, 1M input tokens/min, 100K output tokens/min (Free Tier)；No daily cap: one-time 100M token grant；100M tokens（One-time (new accounts)）|mercury-2,mercury-2.5,mercury-3",
+        "inpherio|Inpherio|https://inpherio.co.uk/v1|daily|Up to 50 calls/hour per model (each model has its own limit); one free request at a time；Up to 100 free calls/day across all free models|embeddinggemma-2:270m,granite3.3:2b,qwen3-embedding:0.6b,qwen3.5:0.8b,qwen3.5:2b",
+        "kado|Kado|https://api.kado.so/v1|permanent|60 requests/min and 5 concurrent requests per end user；1,000 requests per end user per UTC day (routed to overflow after 200)|kado,kado-overflow",
+        "kilo-gateway|Kilo AI Gateway|https://ai-gateway.kilo.ai/api/v1|permanent|200 requests/hour per IP on free models (anonymous use allowed)；Default free models only|baidu/ernie-5.5-flash-preview:free,kilo-auto/free,liquid/lfm-3-1.7b:free,nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free,nvidia/nemotron-3-ultra-550b-a55b:free,nvidia/nemotron-3.5-lightning:free,nvidia/nemotron-3.5-super-vl:free,particle-ai/particle-1:free,recursive/flint-v1.0:free,reflection/beam-free,stealth/glyph-cluster",
+        "llmtr|LLMTR|https://llmtr.com/v1|daily|Not published; lower allowance in an account's first 24h；Per-model daily allowance (e.g. 200K tokens/day on dated previews)|evren/deepseek-v4.1-flash-tr,evren/gemma-4-31b,evren/glm-5.3-fp8,evren/qwen3.8-flash-next,lgai/k-exaone-2.5,nvidia/nemotron-3-ultra-550b-a55b,nvidia/nemotron-3.5-super-vl-free,openai/gpt-oss-safeguard-20b,qwen/qwen3.8-27b-free",
+        "meganova|MegaNova AI|https://api.meganova.ai/v1|daily|Tier 1 (free): 20-200 RPM；Tier 1: 50-500 free-model requests/day (varies by model)|BruhzWater/Sapphira-L3.3-70b-0.1,FallenMerick/MN-Violet-Lotus-12B,Sao10K/L3-70B-Euryale-v2.1,Sao10K/L3-8B-Stheno-v3.2,Steelskull/L3.3-MS-Nevoria-70b,meganova-ai/manta-flash-1.0,meganova-ai/manta-mini-1.0,meganova-ai/manta-pro-1.0,mistralai/Mistral-Small-3.2-24B-Instruct-2506,zai-org/GLM-4.7-Flash",
+        "nous-portal|Nous Portal|https://inference-api.nousresearch.com/v1|permanent|Standard rate limits (figures not published)；Free models only (no monthly credit)；$0 plan, but a payment method is required at sign-up (Stripe $0 checkout)|qwen/qwen4-max:free,stepfun/step-3.7-flash:free,tencent/hy4-flash:free,upstage/solar-mini4:free",
+        "novita-ai|Novita AI|https://api.novita.ai/v3/openai|one_time|60 RPM；Credit-based；No automatic sign-up credit; $10 per referral (both sides)（One-time）|meta-llama/llama-3.3-70b-instruct,qwen/qwen3.8-27b,zai-org/glm-5.3",
+        "nvidia-nim|NVIDIA NIM|https://integrate.api.nvidia.com/v1|permanent|~40 RPM (varies per model, not published)；No published credit amount: free, rate-limited trial endpoints for development（Trial access (no expiry published)）|google/gemma-3-12b-it,google/gemma-4-31b-it,meta/muse-glimmer-30b,minimaxai/minimax-m3.1-flash,mistralai/mistral-large-4-1t-a52b,moonshotai/kimi-k3.1-pro,nvidia/cosmos-reason2-8b,nvidia/nemotron-3-nano-omni-30b-a3b-reasoning,nvidia/nemotron-3-ultra-550b-a55b,nvidia/nemotron-3.5-bolt-e4b,nvidia/nemotron-3.5-lightning-30b-a3b,nvidia/nemotron-3.5-super-vl-120b-a12b,nvidia/riva-translate-4b-instruct-v2,poolside/laguna-xs-2.1,stepfun-ai/step-5-preview,z-ai/glm-5.3-flash",
+        "openrouter|OpenRouter|https://openrouter.ai/api/v1|daily|20 requests/minute；50 requests/day (up to 1000 with $10 topup)|baidu/ernie-5.5-flash-preview:free,cohere/north-mini-code:free,dots-studio/dots-3-note-preview:free,google/gemma-4-26b-a4b-it:free,google/gemma-4-31b-it:free,inclusionai/ling-3.2-flash:free,liquid/lfm-3-1.7b:free,nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free,nvidia/nemotron-3-ultra-550b-a55b:free,nvidia/nemotron-3.5-lightning:free,nvidia/nemotron-3.5-super-vl:free,particle-ai/particle-1:free,recursive/flint-v1.0:free,thinkingmachines/inkling-2-small:free",
+        "orcarouter|OrcaRouter|https://api.orcarouter.ai/v1|daily|10 RPM without top-up (Hy4 preview: 50 RPM)；50 requests/day without top-up (Hy4 preview: 250/day), reset at 00:00 UTC|deepseek/deepseek-v4-flash-free,deepseek/deepseek-v4.1-flash-free,tencent/hy3-free,tencent/hy4-preview-free,z-ai/glm-5.3-flash-free",
+        "ovh-ai|OVH AI Endpoints|https://oai.endpoints.kepler.ai.cloud.ovh.net/v1|permanent|2 RPM per IP per model (anonymous, free); 400 RPM with a key (pay-as-you-go)；Unspecified|DeepSeek-V4.1-Flash-1017,Meta-Llama-3_3-70B-Instruct,Mistral-Small-3.2-24B-Instruct-2506,Qwen2.5-VL-72B-Instruct,Qwen3.5-397B-A17B,Qwen3.5-9B,Qwen3.6-27B,Qwen3.8-27B,Qwen3Guard-Gen-0.6B,Qwen3Guard-Gen-8B,bge-m3,gemma-4-26b-a4b,gpt-oss-120b,gpt-oss-20b,laguna-xs-2.1,nemotron3-nano-30b,nemotron3-omni-30b,nvr-tts-de-de,nvr-tts-en-us,nvr-tts-es-es,nvr-tts-it-it,qwen3-vl-30b-a3b,qwen3.6-35b-a3b,solaria-3,stable-diffusion-xl-base-v10,whisper-large-v3-turbo",
+        "pollinations-ai|Pollinations.ai|https://gen.pollinations.ai/v1|permanent|API key required (anonymous access removed); no card；Free usage paid from Quest Pollen earned in the dashboard|deepseek/deepseek-v4-flash,mistralai/mistral-large-3,moonshotai/kimi-k2.6,openai/gpt-oss-20b,z-ai/glm-5.3-flash",
+        "regolo-ai|Regolo.ai|https://api.regolo.ai/v1|one_time|Not published (trial)；1M tokens per day during the 30-day trial；30-day trial, 1M tokens/day, no card（30 days）|apertus-70b,gemma4-31b,glm5.2,gpt-oss-120b,mistral-small-4-119b,qwen3.8-27b",
+        "requesty|Requesty|https://router.requesty.ai/v1|daily|20 RPM on free models (60 RPM for paying orgs)；200 requests/day (new orgs) / 1,000/day (paying orgs), shared across free models|google/gemma-4-31b-it,mistral/leanstral-1-5,novita/ling-3.1-flash,nvidia/muse-glimmer-30b,nvidia/nemotron-3-nano-30b-a3b,nvidia/nemotron-3-nano-omni-30b-a3b-reasoning,nvidia/nemotron-3-ultra-550b-a55b,nvidia/nemotron-3.5-lightning-30b-a3b",
+        "routeway|Routeway|https://api.routeway.ai/v1|permanent|5 RPM on :free models；200 requests/day|minimax-m3.1-flash:free",
+        "uncensoredlabs|UncensoredLabs|https://uncensoredlabs.dev/v1|one_time|Not published (HTTP 429 with Retry-After when limited)；No daily quota published|deepseek-v4.1-flash-1017-abliterated,deepseek-v4.1-flash-abliterated-fast,deepseek-v4.1-flash-fast,glm-5.3-abliterated,glm-5.3-flash-abliterated,kimi-k3.1-pro,kimi-k3.1-pro-abliterated,minimax-m3.1-flash",
+        "vaaya|Vaaya|https://vaaya.ai/api/llm/v1|permanent|30 requests per minute；200,000 tokens per day, shared across free models|deepseek/deepseek-v4-flash:free,google/gemma-4-26b-a4b-it:free,openai/gpt-oss-120b:free,openai/gpt-oss-20b:free,vaaya/free",
+        "vercel-ai-gateway|Vercel AI Gateway|https://ai-gateway.vercel.sh/v1|monthly|Lower per-model limits than the paid tier (429 on excess)；$5 monthly credit; Free Tier eligible models only；$5/month（Monthly (stops once you buy AI Gateway credits)）|google/gemini-2.5-flash,humansand/ampersand-v0.1,meta/llama-3.3-70b,minimax/minimax-m3.1-flash,nvidia/nemotron-3.5-lightning-free,openai/gpt-oss-120b,recursive/flint-v1.0,reflection/beam-free,stealth/glyph-cluster,zai/glm-4.7-flash",
+        "vlm-run|VLM Run Gateway|https://gateway.vlm.run/v1/openai|one_time|Anonymous: 10/min, 30/hr per IP; with free key: 240/min, 10,000/hr；Anonymous: 100 requests/day per IP；100 free credits on sign-up (~$1, at $0.01/credit)（One-time, then pay-as-you-go）|google/diffusiongemma-26b-a4b-it,google/gemma4-26b-a4b-it,qwen/qwen3.5-0.8b,qwen/qwen3.8-27b,zai-org/glm-ocr"
+      ]
+    }
+  ]
+}

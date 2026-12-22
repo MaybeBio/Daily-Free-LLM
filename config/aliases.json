@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T22:31:37Z",
+  "generated_at": "2026-12-22T01:34:26Z",
   "note": "aliases 由 bootstrap 生成并随更新刷新；manual 中的同名别名优先。",
   "aliases": {
     "gpt-oss": [
@@ -366,6 +366,10 @@
       {
         "provider": "pollinations",
         "model": "deepseek/deepseek-v4-flash"
+      },
+      {
+        "provider": "pollinations",
+        "model": "deepseek/deepseek-v4.1-flash-1017"
       },
       {
         "provider": "qianfan",
@@ -1168,6 +1172,10 @@
       {
         "provider": "gemini",
         "model": "gemini-4-hydrogen"
+      },
+      {
+        "provider": "gemini",
+        "model": "gemini-helium"
       }
     ]
   }

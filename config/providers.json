@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-20T22:31:37Z",
+  "updated_at": "2026-12-22T01:34:26Z",
   "note": "唯一事实源。可手动编辑；bootstrap 只补缺，不覆盖已有非空字段（--force 除外）。",
   "providers": [
     {
@@ -15,7 +15,7 @@
       ],
       "region": "global",
       "free_nature": "permanent",
-      "verified_at": "2026-12-21",
+      "verified_at": "2026-12-22",
       "sources": [
         "https://free-llm.com/",
         "https://free-llm.com/catalog.json",
@@ -165,6 +165,20 @@
           "http_status": null,
           "latency_ms": null,
           "checked_at": null
+        },
+        {
+          "id": "deepseek/deepseek-v4.1-flash-1017",
+          "name": "DeepSeek V4.1 Flash 1017",
+          "context": 1050000,
+          "tools": null,
+          "modalities": [
+            "text"
+          ],
+          "note": "",
+          "status": null,
+          "http_status": null,
+          "latency_ms": null,
+          "checked_at": null
         }
       ],
       "api_style": "openai",
@@ -199,7 +213,7 @@
       ],
       "region": "global",
       "free_nature": "permanent",
-      "verified_at": "2026-12-21",
+      "verified_at": "2026-12-22",
       "sources": [
         "https://aihorde.net",
         "https://free-llm.com/",
@@ -1831,6 +1845,20 @@
         {
           "id": "koboldcpp/gemma-4-26B-A4B-it-qat-UD-Q4_K_XL",
           "name": "koboldcpp/gemma-4-26B-A4B-it-qat-UD-Q4_K_XL",
+          "context": 8192,
+          "tools": true,
+          "modalities": [
+            "text"
+          ],
+          "note": "",
+          "status": null,
+          "http_status": null,
+          "latency_ms": null,
+          "checked_at": null
+        },
+        {
+          "id": "koboldcpp/debug-mini-magnum-12b-v1.1",
+          "name": "koboldcpp/debug-mini-magnum-12b-v1.1",
           "context": 8192,
           "tools": true,
           "modalities": [
@@ -4705,7 +4733,7 @@
         "email": "required",
         "student": "unknown"
       },
-      "verified_at": "2026-12-21",
+      "verified_at": "2026-12-22",
       "confidence": "partial",
       "sources": [
         "https://free-llm.com/",
@@ -5871,7 +5899,21 @@
         {
           "id": "gemini-4-hydrogen",
           "name": "Gemini 4 Hydrogen",
-          "context": null,
+          "context": 1000000,
+          "tools": null,
+          "modalities": [
+            "text"
+          ],
+          "note": "",
+          "status": null,
+          "http_status": null,
+          "latency_ms": null,
+          "checked_at": null
+        },
+        {
+          "id": "gemini-helium",
+          "name": "Gemini Helium",
+          "context": 1000000,
           "tools": null,
           "modalities": [
             "text"
@@ -7808,6 +7850,34 @@
             "text"
           ],
           "note": "freellm.net 目录（permanent 层）",
+          "status": null,
+          "http_status": null,
+          "latency_ms": null,
+          "checked_at": null
+        },
+        {
+          "id": "thinkingmachines/inkling-2-mini",
+          "name": "Inkling 2 Mini",
+          "context": null,
+          "tools": null,
+          "modalities": [
+            "text"
+          ],
+          "note": "",
+          "status": null,
+          "http_status": null,
+          "latency_ms": null,
+          "checked_at": null
+        },
+        {
+          "id": "thinkingmachines/inkling-2-small",
+          "name": "Inkling 2 Small",
+          "context": null,
+          "tools": null,
+          "modalities": [
+            "text"
+          ],
+          "note": "",
           "status": null,
           "http_status": null,
           "latency_ms": null,
@@ -12800,6 +12870,90 @@
           "http_status": null,
           "latency_ms": null,
           "checked_at": null
+        },
+        {
+          "id": "prime-intellect/intellect-4:free",
+          "name": "INTELLECT-4",
+          "context": 1050000,
+          "tools": null,
+          "modalities": [
+            "text"
+          ],
+          "note": "",
+          "status": null,
+          "http_status": null,
+          "latency_ms": null,
+          "checked_at": null
+        },
+        {
+          "id": "recursive/flint-v1.1:free",
+          "name": "Recursive Flint v1.1",
+          "context": 262000,
+          "tools": null,
+          "modalities": [
+            "text"
+          ],
+          "note": "",
+          "status": null,
+          "http_status": null,
+          "latency_ms": null,
+          "checked_at": null
+        },
+        {
+          "id": "reflection/beam-contributor",
+          "name": "Reflection Beam 1.0 Contributor",
+          "context": 1050000,
+          "tools": null,
+          "modalities": [
+            "text"
+          ],
+          "note": "",
+          "status": null,
+          "http_status": null,
+          "latency_ms": null,
+          "checked_at": null
+        },
+        {
+          "id": "scaledown/toolcall:free",
+          "name": "ScaleDown Toolcall",
+          "context": 1000000,
+          "tools": null,
+          "modalities": [
+            "text"
+          ],
+          "note": "",
+          "status": null,
+          "http_status": null,
+          "latency_ms": null,
+          "checked_at": null
+        },
+        {
+          "id": "scaledown/toolcall-fast:free",
+          "name": "ScaleDown Toolcall Fast",
+          "context": 100000,
+          "tools": null,
+          "modalities": [
+            "text"
+          ],
+          "note": "",
+          "status": null,
+          "http_status": null,
+          "latency_ms": null,
+          "checked_at": null
+        },
+        {
+          "id": "upstage/solar-mini-4-5-free",
+          "name": "Upstage Solar Mini 4.5",
+          "context": 524000,
+          "tools": null,
+          "modalities": [
+            "text"
+          ],
+          "note": "",
+          "status": null,
+          "http_status": null,
+          "latency_ms": null,
+          "checked_at": null
         }
       ],
       "base_url": "https://ai-gateway.kilo.ai/api/v1",
@@ -12917,6 +13071,20 @@
           "id": "tencent/hy4-flash:free",
           "name": "Hunyuan Hy4 Flash",
           "context": 1050000,
+          "tools": null,
+          "modalities": [
+            "text"
+          ],
+          "note": "",
+          "status": null,
+          "http_status": null,
+          "latency_ms": null,
+          "checked_at": null
+        },
+        {
+          "id": "upstage/solar-mini-4-5:free",
+          "name": "Upstage Solar Mini 4.5",
+          "context": 524000,
           "tools": null,
           "modalities": [
             "text"
@@ -13439,6 +13607,90 @@
           "id": "muse-glimmer-30b:free",
           "name": "Muse Glimmer 30B",
           "context": 131000,
+          "tools": null,
+          "modalities": [
+            "text"
+          ],
+          "note": "",
+          "status": null,
+          "http_status": null,
+          "latency_ms": null,
+          "checked_at": null
+        },
+        {
+          "id": "gemma-4-26b-a4b-it-chimerax:free",
+          "name": "Gemma 4 26B A4B IT ChimeraX (free)",
+          "context": 62000,
+          "tools": null,
+          "modalities": [
+            "text"
+          ],
+          "note": "",
+          "status": null,
+          "http_status": null,
+          "latency_ms": null,
+          "checked_at": null
+        },
+        {
+          "id": "gemma-4-26b-a4b-it-darksoul:free",
+          "name": "Gemma 4 26B A4B IT Darksoul (free)",
+          "context": 62000,
+          "tools": null,
+          "modalities": [
+            "text"
+          ],
+          "note": "",
+          "status": null,
+          "http_status": null,
+          "latency_ms": null,
+          "checked_at": null
+        },
+        {
+          "id": "gemma-4-26b-a4b-it-luminous:free",
+          "name": "Gemma 4 26B A4B IT Luminous (free)",
+          "context": 62000,
+          "tools": null,
+          "modalities": [
+            "text"
+          ],
+          "note": "",
+          "status": null,
+          "http_status": null,
+          "latency_ms": null,
+          "checked_at": null
+        },
+        {
+          "id": "gemma-4-26b-a4b-it-moonlight:free",
+          "name": "Gemma 4 26B A4B IT Moonlight (free)",
+          "context": 62000,
+          "tools": null,
+          "modalities": [
+            "text"
+          ],
+          "note": "",
+          "status": null,
+          "http_status": null,
+          "latency_ms": null,
+          "checked_at": null
+        },
+        {
+          "id": "gemma-4-26b-a4b-it-musica:free",
+          "name": "Gemma 4 26B A4B IT Musica (free)",
+          "context": 62000,
+          "tools": null,
+          "modalities": [
+            "text"
+          ],
+          "note": "",
+          "status": null,
+          "http_status": null,
+          "latency_ms": null,
+          "checked_at": null
+        },
+        {
+          "id": "gemma-4-26b-a4b-it-meromero:free",
+          "name": "Gemma 4 26B A4B IT MeroMero (free)",
+          "context": 62000,
           "tools": null,
           "modalities": [
             "text"
@@ -15323,6 +15575,48 @@
           "http_status": null,
           "latency_ms": null,
           "checked_at": null
+        },
+        {
+          "id": "Olala-v1.0-mini-7A1B",
+          "name": "Olala v1.0 Mini 7A1B",
+          "context": 33000,
+          "tools": null,
+          "modalities": [
+            "text"
+          ],
+          "note": "",
+          "status": null,
+          "http_status": null,
+          "latency_ms": null,
+          "checked_at": null
+        },
+        {
+          "id": "Olala-v1.0-summarise",
+          "name": "Olala v1.0 Summarise",
+          "context": 33000,
+          "tools": null,
+          "modalities": [
+            "text"
+          ],
+          "note": "",
+          "status": null,
+          "http_status": null,
+          "latency_ms": null,
+          "checked_at": null
+        },
+        {
+          "id": "Olala-v1.0-translate",
+          "name": "Olala v1.0 Translate",
+          "context": 8000,
+          "tools": null,
+          "modalities": [
+            "text"
+          ],
+          "note": "",
+          "status": null,
+          "http_status": null,
+          "latency_ms": null,
+          "checked_at": null
         }
       ],
       "base_url": "https://oai.endpoints.kepler.ai.cloud.ovh.net/v1",
@@ -16997,6 +17291,48 @@
           "http_status": null,
           "latency_ms": null,
           "checked_at": null
+        },
+        {
+          "id": "recursive/flint-v1.1",
+          "name": "Recursive Flint v1.1",
+          "context": 262000,
+          "tools": null,
+          "modalities": [
+            "text"
+          ],
+          "note": "",
+          "status": null,
+          "http_status": null,
+          "latency_ms": null,
+          "checked_at": null
+        },
+        {
+          "id": "reflection/beam-contributor",
+          "name": "Beam 1.0 Contributor",
+          "context": 1050000,
+          "tools": null,
+          "modalities": [
+            "text"
+          ],
+          "note": "",
+          "status": null,
+          "http_status": null,
+          "latency_ms": null,
+          "checked_at": null
+        },
+        {
+          "id": "scaledown/toolcall",
+          "name": "ScaleDown Toolcall",
+          "context": 1000000,
+          "tools": null,
+          "modalities": [
+            "text"
+          ],
+          "note": "",
+          "status": null,
+          "http_status": null,
+          "latency_ms": null,
+          "checked_at": null
         }
       ],
       "env": "",
@@ -17295,6 +17631,34 @@
           "id": "stealth/glyph-cluster:free",
           "name": "Glyph Cluster (stealth)",
           "context": null,
+          "tools": null,
+          "modalities": [
+            "text"
+          ],
+          "note": "",
+          "status": null,
+          "http_status": null,
+          "latency_ms": null,
+          "checked_at": null
+        },
+        {
+          "id": "deepseek/deepseek-flash-free:free",
+          "name": "DeepSeek Flash (free)",
+          "context": 1050000,
+          "tools": null,
+          "modalities": [
+            "text"
+          ],
+          "note": "",
+          "status": null,
+          "http_status": null,
+          "latency_ms": null,
+          "checked_at": null
+        },
+        {
+          "id": "reflection/beam-contributor:free",
+          "name": "Reflection Beam Contributor (free)",
+          "context": 1050000,
           "tools": null,
           "modalities": [
             "text"
@@ -17748,6 +18112,20 @@
           "http_status": null,
           "latency_ms": null,
           "checked_at": null
+        },
+        {
+          "id": "glm5.3",
+          "name": "GLM-5.3",
+          "context": null,
+          "tools": null,
+          "modalities": [
+            "text"
+          ],
+          "note": "",
+          "status": null,
+          "http_status": null,
+          "latency_ms": null,
+          "checked_at": null
         }
       ],
       "env": "",
@@ -18116,6 +18494,34 @@
           "id": "glm-4.7-flash-free",
           "name": "GLM 4.7 Flash (free)",
           "context": 200000,
+          "tools": null,
+          "modalities": [
+            "text"
+          ],
+          "note": "",
+          "status": null,
+          "http_status": null,
+          "latency_ms": null,
+          "checked_at": null
+        },
+        {
+          "id": "coding-glm-5.4-free",
+          "name": "Coding GLM 5.4 (free)",
+          "context": 1000000,
+          "tools": null,
+          "modalities": [
+            "text"
+          ],
+          "note": "",
+          "status": null,
+          "http_status": null,
+          "latency_ms": null,
+          "checked_at": null
+        },
+        {
+          "id": "intellect-4-free",
+          "name": "Intellect 4 (free)",
+          "context": 1000000,
           "tools": null,
           "modalities": [
             "text"
@@ -18805,6 +19211,34 @@
         {
           "id": "FallenMerick/MN-Violet-Lotus-12B",
           "name": "MN Violet Lotus 12B",
+          "context": 66000,
+          "tools": null,
+          "modalities": [
+            "text"
+          ],
+          "note": "",
+          "status": null,
+          "http_status": null,
+          "latency_ms": null,
+          "checked_at": null
+        },
+        {
+          "id": "TheDrummer/Artemis-31B-v1.2",
+          "name": "Artemis 31B v1.2",
+          "context": 66000,
+          "tools": null,
+          "modalities": [
+            "text"
+          ],
+          "note": "",
+          "status": null,
+          "http_status": null,
+          "latency_ms": null,
+          "checked_at": null
+        },
+        {
+          "id": "TheDrummer/Skyfall-31B-v4.2",
+          "name": "Skyfall 31B v4.2",
           "context": 66000,
           "tools": null,
           "modalities": [
@@ -19655,6 +20089,34 @@
           "id": "lgai/k-exaone-2.5",
           "name": "K-EXAONE 2.5",
           "context": 524000,
+          "tools": null,
+          "modalities": [
+            "text"
+          ],
+          "note": "",
+          "status": null,
+          "http_status": null,
+          "latency_ms": null,
+          "checked_at": null
+        },
+        {
+          "id": "sybil/north-alpha-1",
+          "name": "North Alpha 1",
+          "context": 262000,
+          "tools": null,
+          "modalities": [
+            "text"
+          ],
+          "note": "",
+          "status": null,
+          "http_status": null,
+          "latency_ms": null,
+          "checked_at": null
+        },
+        {
+          "id": "thinkingmachines/inkling-2-mini-free",
+          "name": "Inkling 2 Mini (free)",
+          "context": 66000,
           "tools": null,
           "modalities": [
             "text"
@@ -20937,6 +21399,20 @@
           "http_status": null,
           "latency_ms": null,
           "checked_at": null
+        },
+        {
+          "id": "glm-5.4",
+          "name": "GLM 5.4",
+          "context": 200000,
+          "tools": null,
+          "modalities": [
+            "text"
+          ],
+          "note": "",
+          "status": null,
+          "http_status": null,
+          "latency_ms": null,
+          "checked_at": null
         }
       ],
       "verified_at": "",
@@ -21299,6 +21775,90 @@
           "id": "mimo-v2.6-flash",
           "name": "MiMo-V2.6-Flash",
           "context": 262000,
+          "tools": null,
+          "modalities": [
+            "text"
+          ],
+          "note": "",
+          "status": null,
+          "http_status": null,
+          "latency_ms": null,
+          "checked_at": null
+        },
+        {
+          "id": "deepseek-v4.1-flash",
+          "name": "DeepSeek-V4.1-Flash",
+          "context": 1000000,
+          "tools": null,
+          "modalities": [
+            "text"
+          ],
+          "note": "",
+          "status": null,
+          "http_status": null,
+          "latency_ms": null,
+          "checked_at": null
+        },
+        {
+          "id": "qwen4-35b-a3b",
+          "name": "Qwen4 35B",
+          "context": 262000,
+          "tools": null,
+          "modalities": [
+            "text"
+          ],
+          "note": "",
+          "status": null,
+          "http_status": null,
+          "latency_ms": null,
+          "checked_at": null
+        },
+        {
+          "id": "inkling-2-mini",
+          "name": "Inkling 2 Mini",
+          "context": 262000,
+          "tools": null,
+          "modalities": [
+            "text"
+          ],
+          "note": "",
+          "status": null,
+          "http_status": null,
+          "latency_ms": null,
+          "checked_at": null
+        },
+        {
+          "id": "gemma-4-26b-a4b",
+          "name": "Gemma 4 26B",
+          "context": 131000,
+          "tools": null,
+          "modalities": [
+            "text"
+          ],
+          "note": "",
+          "status": null,
+          "http_status": null,
+          "latency_ms": null,
+          "checked_at": null
+        },
+        {
+          "id": "nemotron-3.5-lightning",
+          "name": "Nemotron 3.5 Lightning",
+          "context": 262000,
+          "tools": null,
+          "modalities": [
+            "text"
+          ],
+          "note": "",
+          "status": null,
+          "http_status": null,
+          "latency_ms": null,
+          "checked_at": null
+        },
+        {
+          "id": "phi-4",
+          "name": "Phi-4",
+          "context": 16000,
           "tools": null,
           "modalities": [
             "text"
@@ -21894,6 +22454,20 @@
           "http_status": null,
           "latency_ms": null,
           "checked_at": null
+        },
+        {
+          "id": "gemma4:e4b",
+          "name": "gemma4:e4b",
+          "context": 131072,
+          "tools": null,
+          "modalities": [
+            "text"
+          ],
+          "note": "",
+          "status": null,
+          "http_status": null,
+          "latency_ms": null,
+          "checked_at": null
         }
       ],
       "verified_at": "",
@@ -22252,6 +22826,20 @@
           "http_status": null,
           "latency_ms": null,
           "checked_at": null
+        },
+        {
+          "id": "deepseek/deepseek-v4.1-flash-1214-free",
+          "name": "DeepSeek V4.1 Flash 1214 (Free)",
+          "context": 1000000,
+          "tools": null,
+          "modalities": [
+            "text"
+          ],
+          "note": "",
+          "status": null,
+          "http_status": null,
+          "latency_ms": null,
+          "checked_at": null
         }
       ],
       "verified_at": "",
@@ -22531,6 +23119,62 @@
           "http_status": null,
           "latency_ms": null,
           "checked_at": null
+        },
+        {
+          "id": "deepseek-v4.1-flash-1214",
+          "name": "DeepSeek V4.1 Flash 1214",
+          "context": 1000000,
+          "tools": null,
+          "modalities": [
+            "text"
+          ],
+          "note": "",
+          "status": null,
+          "http_status": null,
+          "latency_ms": null,
+          "checked_at": null
+        },
+        {
+          "id": "deepseek-v4.1-flash-1214-abliterated",
+          "name": "DeepSeek V4.1 Flash 1214 Abliterated",
+          "context": 1000000,
+          "tools": null,
+          "modalities": [
+            "text"
+          ],
+          "note": "",
+          "status": null,
+          "http_status": null,
+          "latency_ms": null,
+          "checked_at": null
+        },
+        {
+          "id": "mistral-5-nano-abliterated",
+          "name": "Mistral 5 Nano Abliterated",
+          "context": 1000000,
+          "tools": null,
+          "modalities": [
+            "text"
+          ],
+          "note": "",
+          "status": null,
+          "http_status": null,
+          "latency_ms": null,
+          "checked_at": null
+        },
+        {
+          "id": "qwen4-35b-a3b-abliterated",
+          "name": "Qwen4 35B A3B Abliterated",
+          "context": 1000000,
+          "tools": null,
+          "modalities": [
+            "text"
+          ],
+          "note": "",
+          "status": null,
+          "http_status": null,
+          "latency_ms": null,
+          "checked_at": null
         }
       ],
       "verified_at": "",
@@ -22629,6 +23273,341 @@
           "id": "openai/gpt-oss-20b:free",
           "name": "GPT-OSS 20B",
           "context": 131000,
+          "tools": null,
+          "modalities": [
+            "text"
+          ],
+          "note": "",
+          "status": null,
+          "http_status": null,
+          "latency_ms": null,
+          "checked_at": null
+        },
+        {
+          "id": "deepseek/deepseek-v4.1-flash:free",
+          "name": "DeepSeek V4.1 Flash",
+          "context": 1000000,
+          "tools": null,
+          "modalities": [
+            "text"
+          ],
+          "note": "",
+          "status": null,
+          "http_status": null,
+          "latency_ms": null,
+          "checked_at": null
+        }
+      ],
+      "verified_at": "",
+      "sources": [
+        "https://free-llm.com/catalog.json"
+      ],
+      "notes": "free-llm.com 官方 JSON 目录（含免费模型与限额）",
+      "region": "unknown",
+      "env": "",
+      "api_style": "openai",
+      "keyless": false,
+      "gateway": false,
+      "limits": {
+        "rpm": null,
+        "rpd": null,
+        "tpm": null,
+        "tpd": null
+      },
+      "headers": {}
+    },
+    {
+      "id": "hackrouter",
+      "name": "Hackrouter",
+      "homepage": "https://hackrouter.ai/",
+      "base_url": "https://api.hackrouter.ai/v1",
+      "categories": [
+        "api"
+      ],
+      "free_nature": "one_time",
+      "access": {
+        "phone": "unknown",
+        "realname": "unknown",
+        "card": "unknown",
+        "email": "unknown",
+        "student": "unknown"
+      },
+      "limits_text": "See provider；None (one-time credit)",
+      "models": [
+        {
+          "id": "deepseek-v4.1-flash",
+          "name": "DeepSeek V4.1 Flash",
+          "context": 1000000,
+          "tools": null,
+          "modalities": [
+            "text"
+          ],
+          "note": "",
+          "status": null,
+          "http_status": null,
+          "latency_ms": null,
+          "checked_at": null
+        },
+        {
+          "id": "deepseek-v4.1-flash-uncensored",
+          "name": "DeepSeek V4.1 Flash Uncensored",
+          "context": 1000000,
+          "tools": null,
+          "modalities": [
+            "text"
+          ],
+          "note": "",
+          "status": null,
+          "http_status": null,
+          "latency_ms": null,
+          "checked_at": null
+        },
+        {
+          "id": "glm-5.3-flash",
+          "name": "GLM 5.3 Flash",
+          "context": 200000,
+          "tools": null,
+          "modalities": [
+            "text"
+          ],
+          "note": "",
+          "status": null,
+          "http_status": null,
+          "latency_ms": null,
+          "checked_at": null
+        },
+        {
+          "id": "glm-5.3-uncensored",
+          "name": "GLM 5.3 Uncensored",
+          "context": 1000000,
+          "tools": null,
+          "modalities": [
+            "text"
+          ],
+          "note": "",
+          "status": null,
+          "http_status": null,
+          "latency_ms": null,
+          "checked_at": null
+        },
+        {
+          "id": "kimi-k3.1-pro",
+          "name": "Kimi K3.1 Pro",
+          "context": 1000000,
+          "tools": null,
+          "modalities": [
+            "text"
+          ],
+          "note": "",
+          "status": null,
+          "http_status": null,
+          "latency_ms": null,
+          "checked_at": null
+        },
+        {
+          "id": "kimi-k3.1-pro-uncensored",
+          "name": "Kimi K3.1 Pro Uncensored",
+          "context": 1000000,
+          "tools": null,
+          "modalities": [
+            "text"
+          ],
+          "note": "",
+          "status": null,
+          "http_status": null,
+          "latency_ms": null,
+          "checked_at": null
+        },
+        {
+          "id": "qwen4-35b-uncensored",
+          "name": "Qwen4 35B Uncensored",
+          "context": 1000000,
+          "tools": null,
+          "modalities": [
+            "text"
+          ],
+          "note": "",
+          "status": null,
+          "http_status": null,
+          "latency_ms": null,
+          "checked_at": null
+        }
+      ],
+      "verified_at": "",
+      "sources": [
+        "https://free-llm.com/catalog.json"
+      ],
+      "notes": "free-llm.com 官方 JSON 目录（含免费模型与限额）",
+      "region": "unknown",
+      "env": "",
+      "api_style": "openai",
+      "keyless": false,
+      "gateway": false,
+      "limits": {
+        "rpm": null,
+        "rpd": null,
+        "tpm": null,
+        "tpd": null
+      },
+      "headers": {}
+    },
+    {
+      "id": "inferaft",
+      "name": "Inferaft",
+      "homepage": "https://inferaft.com/",
+      "base_url": "https://inferaft.com/v1",
+      "categories": [
+        "api"
+      ],
+      "free_nature": "daily",
+      "access": {
+        "phone": "unknown",
+        "realname": "unknown",
+        "card": "unknown",
+        "email": "unknown",
+        "student": "unknown"
+      },
+      "limits_text": "2 requests at a time on the free daily tokens (up to 64 on a plan or credits)；5,000,000 tokens per day on DeepSeek V4.1 Flash, resets at 00:00 UTC",
+      "models": [
+        {
+          "id": "deepseek-v4.1-flash",
+          "name": "DeepSeek V4.1 Flash",
+          "context": 1000000,
+          "tools": null,
+          "modalities": [
+            "text"
+          ],
+          "note": "",
+          "status": null,
+          "http_status": null,
+          "latency_ms": null,
+          "checked_at": null
+        }
+      ],
+      "verified_at": "",
+      "sources": [
+        "https://free-llm.com/catalog.json"
+      ],
+      "notes": "free-llm.com 官方 JSON 目录（含免费模型与限额）",
+      "region": "unknown",
+      "env": "",
+      "api_style": "openai",
+      "keyless": false,
+      "gateway": false,
+      "limits": {
+        "rpm": null,
+        "rpd": null,
+        "tpm": null,
+        "tpd": null
+      },
+      "headers": {}
+    },
+    {
+      "id": "poixe-aipoixe-ai",
+      "name": "Poixe AI",
+      "homepage": "https://poixe.com/",
+      "base_url": "https://api.poixe.com/v1",
+      "categories": [
+        "cloud"
+      ],
+      "free_nature": "daily",
+      "access": {
+        "phone": "unknown",
+        "realname": "unknown",
+        "card": "unknown",
+        "email": "unknown",
+        "student": "unknown"
+      },
+      "limits_text": "Large-model group: 2 RPM; small-model group: 20 RPM；Large group 5 requests/day (20 after a top-up); small group 50 requests/day (1,000 after a top-up)",
+      "models": [
+        {
+          "id": "gpt-4o-mini:free",
+          "name": "GPT-4o mini",
+          "context": 4000,
+          "tools": null,
+          "modalities": [
+            "text"
+          ],
+          "note": "",
+          "status": null,
+          "http_status": null,
+          "latency_ms": null,
+          "checked_at": null
+        },
+        {
+          "id": "gpt-4.1-mini:free",
+          "name": "GPT-4.1 mini",
+          "context": 4000,
+          "tools": null,
+          "modalities": [
+            "text"
+          ],
+          "note": "",
+          "status": null,
+          "http_status": null,
+          "latency_ms": null,
+          "checked_at": null
+        },
+        {
+          "id": "gpt-4.1-nano:free",
+          "name": "GPT-4.1 nano",
+          "context": 4000,
+          "tools": null,
+          "modalities": [
+            "text"
+          ],
+          "note": "",
+          "status": null,
+          "http_status": null,
+          "latency_ms": null,
+          "checked_at": null
+        },
+        {
+          "id": "gpt-5-mini:free",
+          "name": "GPT-5 mini",
+          "context": 4000,
+          "tools": null,
+          "modalities": [
+            "text"
+          ],
+          "note": "",
+          "status": null,
+          "http_status": null,
+          "latency_ms": null,
+          "checked_at": null
+        },
+        {
+          "id": "gpt-oss-120b:free",
+          "name": "GPT OSS 120B",
+          "context": 4000,
+          "tools": null,
+          "modalities": [
+            "text"
+          ],
+          "note": "",
+          "status": null,
+          "http_status": null,
+          "latency_ms": null,
+          "checked_at": null
+        },
+        {
+          "id": "gpt-oss-20b:free",
+          "name": "GPT OSS 20B",
+          "context": 4000,
+          "tools": null,
+          "modalities": [
+            "text"
+          ],
+          "note": "",
+          "status": null,
+          "http_status": null,
+          "latency_ms": null,
+          "checked_at": null
+        },
+        {
+          "id": "claude-3-5-haiku-20241022:free",
+          "name": "Claude 3.5 Haiku",
+          "context": 4000,
           "tools": null,
           "modalities": [
             "text"
