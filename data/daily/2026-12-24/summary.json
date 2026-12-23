@@ -1,0 +1,114 @@
+{
+  "date": "2026-12-24",
+  "generated_at": "2026-12-23T23:45:25Z",
+  "registry": {
+    "providers": 200,
+    "models": 984,
+    "gateway_providers": 26,
+    "categories": {
+      "api": 122,
+      "cloud": 54,
+      "agent": 16,
+      "student": 6,
+      "chat": 13,
+      "event": 8,
+      "signin": 8,
+      "gpu": 3,
+      "gray": 3
+    }
+  },
+  "sources": [
+    {
+      "id": "openrouter-models",
+      "name": "OpenRouter 免费模型目录",
+      "ok": true,
+      "items": 18,
+      "baseline": false,
+      "added": 0,
+      "removed": 0
+    },
+    {
+      "id": "pollinations-models",
+      "name": "Pollinations 匿名模型目录",
+      "ok": true,
+      "items": 5,
+      "baseline": false,
+      "added": 0,
+      "removed": 0
+    },
+    {
+      "id": "aihorde-models",
+      "name": "AI Horde 免 key 模型目录",
+      "ok": true,
+      "items": 25,
+      "baseline": false,
+      "added": 8,
+      "removed": 8
+    },
+    {
+      "id": "freellm-net",
+      "name": "freellm.net 免费模型目录",
+      "ok": true,
+      "items": 31,
+      "baseline": false,
+      "added": 0,
+      "removed": 0
+    },
+    {
+      "id": "free-llm-com",
+      "name": "free-llm.com 渠道目录",
+      "ok": false,
+      "error": "内容异常: 0 < 30"
+    },
+    {
+      "id": "free-llm-catalog",
+      "name": "free-llm.com 官方 JSON 目录",
+      "ok": true,
+      "items": 94,
+      "baseline": false,
+      "added": 2,
+      "removed": 0
+    }
+  ],
+  "changes": [
+    {
+      "at": "2026-12-23T23:45:19Z",
+      "source": "aihorde-models",
+      "name": "AI Horde 免 key 模型目录",
+      "added_count": 8,
+      "removed_count": 8,
+      "added": [
+        "google/gemma-4-26B-A4B",
+        "koboldcpp/Amuse-Glummer-30B-Q6K",
+        "koboldcpp/Amuse-Glummer-30B-v1-heretic.Q6_K",
+        "koboldcpp/L3-8B-Lunaris-v1.i1-IQ4_XS",
+        "koboldcpp/Qwen3.5-0.8B-Q4_0",
+        "koboldcpp/Qwen3.5-9B-Uncensored-HauhauCS-Aggressive-Q4_K_M",
+        "koboldcpp/Qwen4-35B-A3B",
+        "koboldcpp/gemma-4-E4B-it-ultra-uncensored-heretic.i1-IQ4_XS"
+      ],
+      "removed": [
+        "koboldcpp/Apertus-v1.5-8B",
+        "koboldcpp/G4-MeroMero-26B-A4B-it-uncensored-heretic",
+        "koboldcpp/L3-8B-Stheno-v3.2-Q5_K_M-imat",
+        "koboldcpp/Qwen2.5-0.5B-Instruct",
+        "koboldcpp/Qwen3.5-4B",
+        "koboldcpp/Qwen4-35B-A3B-Uncensored",
+        "lmstudio/Qwen4-35B-A3B",
+        "lmstudio/devstral-small-2-24b-instruct-2512"
+      ]
+    },
+    {
+      "at": "2026-12-23T23:45:25Z",
+      "source": "free-llm-catalog",
+      "name": "free-llm.com 官方 JSON 目录",
+      "added_count": 2,
+      "removed_count": 0,
+      "added": [
+        "dl-new|dl.new|https://api.dl.new/v1|daily|No per-minute limit published; standard route (providers measured at 60 tok/s or more)；No daily limit published|deepseek/deepseek-v4.1-flash-1214",
+        "oaklm|OakLM|https://api.oaklm.com/v1|one_time|Limited number of free credits granted each day|deepseek-flash-4.1-cyber,deepseek-v4.1-flash-1214,glm-5.3,glm-5.3-flash-cyber,nemotron-3-super-120b"
+      ],
+      "removed": []
+    }
+  ]
+}

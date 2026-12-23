@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-22T23:53:02Z",
+  "updated_at": "2026-12-23T23:45:25Z",
   "note": "唯一事实源。可手动编辑；bootstrap 只补缺，不覆盖已有非空字段（--force 除外）。",
   "providers": [
     {
@@ -15,7 +15,7 @@
       ],
       "region": "global",
       "free_nature": "permanent",
-      "verified_at": "2026-12-23",
+      "verified_at": "2026-12-24",
       "sources": [
         "https://free-llm.com/",
         "https://free-llm.com/catalog.json",
@@ -213,7 +213,7 @@
       ],
       "region": "global",
       "free_nature": "permanent",
-      "verified_at": "2026-12-23",
+      "verified_at": "2026-12-24",
       "sources": [
         "https://aihorde.net",
         "https://free-llm.com/",
@@ -1931,6 +1931,93 @@
           "id": "lmstudio/Qwen4-35B-A3B",
           "name": "lmstudio/Qwen4-35B-A3B",
           "context": 16384,
+          "tools": true,
+          "modalities": [
+            "text",
+            "image"
+          ],
+          "note": "",
+          "status": null,
+          "http_status": null,
+          "latency_ms": null,
+          "checked_at": null
+        },
+        {
+          "id": "koboldcpp/Amuse-Glummer-30B-Q6K",
+          "name": "koboldcpp/Amuse-Glummer-30B-Q6K",
+          "context": 65536,
+          "tools": true,
+          "modalities": [
+            "text",
+            "image"
+          ],
+          "note": "",
+          "status": null,
+          "http_status": null,
+          "latency_ms": null,
+          "checked_at": null
+        },
+        {
+          "id": "koboldcpp/Qwen3.5-0.8B-Q4_0",
+          "name": "koboldcpp/Qwen3.5-0.8B-Q4_0",
+          "context": 4096,
+          "tools": true,
+          "modalities": [
+            "text"
+          ],
+          "note": "",
+          "status": null,
+          "http_status": null,
+          "latency_ms": null,
+          "checked_at": null
+        },
+        {
+          "id": "koboldcpp/Amuse-Glummer-30B-v1-heretic.Q6_K",
+          "name": "koboldcpp/Amuse-Glummer-30B-v1-heretic.Q6_K",
+          "context": 65536,
+          "tools": true,
+          "modalities": [
+            "text",
+            "image"
+          ],
+          "note": "",
+          "status": null,
+          "http_status": null,
+          "latency_ms": null,
+          "checked_at": null
+        },
+        {
+          "id": "koboldcpp/Qwen3.5-9B-Uncensored-HauhauCS-Aggressive-Q4_K_M",
+          "name": "koboldcpp/Qwen3.5-9B-Uncensored-HauhauCS-Aggressive-Q4_K_M",
+          "context": 30000,
+          "tools": true,
+          "modalities": [
+            "text"
+          ],
+          "note": "",
+          "status": null,
+          "http_status": null,
+          "latency_ms": null,
+          "checked_at": null
+        },
+        {
+          "id": "koboldcpp/gemma-4-E4B-it-ultra-uncensored-heretic.i1-IQ4_XS",
+          "name": "koboldcpp/gemma-4-E4B-it-ultra-uncensored-heretic.i1-IQ4_XS",
+          "context": 16384,
+          "tools": true,
+          "modalities": [
+            "text"
+          ],
+          "note": "",
+          "status": null,
+          "http_status": null,
+          "latency_ms": null,
+          "checked_at": null
+        },
+        {
+          "id": "google/gemma-4-26B-A4B",
+          "name": "google/gemma-4-26B-A4B",
+          "context": 65536,
           "tools": true,
           "modalities": [
             "text",
@@ -4805,7 +4892,7 @@
         "email": "required",
         "student": "unknown"
       },
-      "verified_at": "2026-12-23",
+      "verified_at": "2026-12-24",
       "confidence": "partial",
       "sources": [
         "https://free-llm.com/",
@@ -23744,6 +23831,164 @@
         {
           "id": "lingdt-3.0-flash",
           "name": "LingDT 3.0 Flash",
+          "context": null,
+          "tools": null,
+          "modalities": [
+            "text"
+          ],
+          "note": "",
+          "status": null,
+          "http_status": null,
+          "latency_ms": null,
+          "checked_at": null
+        }
+      ],
+      "verified_at": "",
+      "sources": [
+        "https://free-llm.com/catalog.json"
+      ],
+      "notes": "free-llm.com 官方 JSON 目录（含免费模型与限额）",
+      "region": "unknown",
+      "env": "",
+      "api_style": "openai",
+      "keyless": false,
+      "gateway": false,
+      "limits": {
+        "rpm": null,
+        "rpd": null,
+        "tpm": null,
+        "tpd": null
+      },
+      "headers": {}
+    },
+    {
+      "id": "dl-new",
+      "name": "dl.new",
+      "homepage": "https://dl.new/",
+      "base_url": "https://api.dl.new/v1",
+      "categories": [
+        "cloud"
+      ],
+      "free_nature": "daily",
+      "access": {
+        "phone": "unknown",
+        "realname": "unknown",
+        "card": "unknown",
+        "email": "unknown",
+        "student": "unknown"
+      },
+      "limits_text": "No per-minute limit published; standard route (providers measured at 60 tok/s or more)；No daily limit published",
+      "models": [
+        {
+          "id": "deepseek/deepseek-v4.1-flash-1214",
+          "name": "DeepSeek V4.1 Flash",
+          "context": null,
+          "tools": null,
+          "modalities": [
+            "text"
+          ],
+          "note": "",
+          "status": null,
+          "http_status": null,
+          "latency_ms": null,
+          "checked_at": null
+        }
+      ],
+      "verified_at": "",
+      "sources": [
+        "https://free-llm.com/catalog.json"
+      ],
+      "notes": "free-llm.com 官方 JSON 目录（含免费模型与限额）",
+      "region": "unknown",
+      "env": "",
+      "api_style": "openai",
+      "keyless": false,
+      "gateway": false,
+      "limits": {
+        "rpm": null,
+        "rpd": null,
+        "tpm": null,
+        "tpd": null
+      },
+      "headers": {}
+    },
+    {
+      "id": "oaklm",
+      "name": "OakLM",
+      "homepage": "https://oaklm.com/",
+      "base_url": "https://api.oaklm.com/v1",
+      "categories": [
+        "api"
+      ],
+      "free_nature": "one_time",
+      "access": {
+        "phone": "unknown",
+        "realname": "unknown",
+        "card": "unknown",
+        "email": "unknown",
+        "student": "unknown"
+      },
+      "limits_text": "Limited number of free credits granted each day",
+      "models": [
+        {
+          "id": "deepseek-flash-4.1-cyber",
+          "name": "DeepSeek Flash 4.1 Cyber",
+          "context": null,
+          "tools": null,
+          "modalities": [
+            "text"
+          ],
+          "note": "",
+          "status": null,
+          "http_status": null,
+          "latency_ms": null,
+          "checked_at": null
+        },
+        {
+          "id": "glm-5.3-flash-cyber",
+          "name": "GLM 5.3 Flash Cyber",
+          "context": null,
+          "tools": null,
+          "modalities": [
+            "text"
+          ],
+          "note": "",
+          "status": null,
+          "http_status": null,
+          "latency_ms": null,
+          "checked_at": null
+        },
+        {
+          "id": "deepseek-v4.1-flash-1214",
+          "name": "DeepSeek V4.1 Flash 1214",
+          "context": null,
+          "tools": null,
+          "modalities": [
+            "text"
+          ],
+          "note": "",
+          "status": null,
+          "http_status": null,
+          "latency_ms": null,
+          "checked_at": null
+        },
+        {
+          "id": "glm-5.3",
+          "name": "GLM 5.3",
+          "context": null,
+          "tools": null,
+          "modalities": [
+            "text"
+          ],
+          "note": "",
+          "status": null,
+          "http_status": null,
+          "latency_ms": null,
+          "checked_at": null
+        },
+        {
+          "id": "nemotron-3-super-120b",
+          "name": "Nemotron 3 Super 120B",
           "context": null,
           "tools": null,
           "modalities": [

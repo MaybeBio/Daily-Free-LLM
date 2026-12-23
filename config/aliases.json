@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T23:53:02Z",
+  "generated_at": "2026-12-23T23:45:25Z",
   "note": "aliases 由 bootstrap 生成并随更新刷新；manual 中的同名别名优先。",
   "aliases": {
     "gpt-oss": [
@@ -537,6 +537,10 @@
       },
       {
         "provider": "aihorde",
+        "model": "google/gemma-4-26B-A4B"
+      },
+      {
+        "provider": "aihorde",
         "model": "koboldcpp/Gemma-4-E4B-Uncensored-HauhauCS-Aggressive-IQ3_M"
       },
       {
@@ -594,6 +598,10 @@
       {
         "provider": "aihorde",
         "model": "koboldcpp/gemma-4-E4B-it-ultra-uncensored-heretic-Q5_K_M"
+      },
+      {
+        "provider": "aihorde",
+        "model": "koboldcpp/gemma-4-E4B-it-ultra-uncensored-heretic.i1-IQ4_XS"
       },
       {
         "provider": "aihorde",
@@ -751,6 +759,10 @@
       },
       {
         "provider": "aihorde",
+        "model": "koboldcpp/Qwen3.5-0.8B-Q4_0"
+      },
+      {
+        "provider": "aihorde",
         "model": "koboldcpp/Qwen3.5-2B"
       },
       {
@@ -764,6 +776,10 @@
       {
         "provider": "aihorde",
         "model": "koboldcpp/Qwen3.5-4B-Uncensored-HauhauCS-Aggressive"
+      },
+      {
+        "provider": "aihorde",
+        "model": "koboldcpp/Qwen3.5-9B-Uncensored-HauhauCS-Aggressive-Q4_K_M"
       },
       {
         "provider": "aihorde",
