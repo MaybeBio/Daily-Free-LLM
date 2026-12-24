@@ -28,4 +28,4 @@ perch-ai|Perch AI||permanent|See provider docs|
 sambanova|SambaNova|https://api.sambanova.ai/v1|permanent|See provider docs|
 siliconflow|SiliconFlow|https://api.siliconflow.cn/v1|permanent|See provider docs|XingChenAGI/Xing4.0-29B,tencent/Hunyuan-MT-7B
 xai|xAI||permanent|See provider docs|
-z-ai-zhipu-ai|Z AI (Zhipu AI)|https://open.bigmodel.cn/api/paas/v4|permanent|1 concurrent request|GLM-4.5-Air,GLM-4.5-Flash,GLM-4.6V-Flash,GLM-4.7-Flash
+z-ai-zhipu-ai|Z AI (Zhipu AI)|https://open.bigmodel.cn/api/paas/v4|permanent|1 concurrent request|GLM-4.5-Air,GLM-4.5-Flash,GLM-4.5-Flash,GLM-4.6V-Flash,GLM-4.6V-Flash,GLM-4.7-Flash,GLM-4.7-Flash
