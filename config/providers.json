@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-24T23:33:53Z",
+  "updated_at": "2026-12-25T23:27:59Z",
   "note": "唯一事实源。可手动编辑；bootstrap 只补缺，不覆盖已有非空字段（--force 除外）。",
   "providers": [
     {
@@ -15,7 +15,7 @@
       ],
       "region": "global",
       "free_nature": "permanent",
-      "verified_at": "2026-12-25",
+      "verified_at": "2026-12-26",
       "sources": [
         "https://free-llm.com/",
         "https://free-llm.com/catalog.json",
@@ -213,7 +213,7 @@
       ],
       "region": "global",
       "free_nature": "permanent",
-      "verified_at": "2026-12-25",
+      "verified_at": "2026-12-26",
       "sources": [
         "https://aihorde.net",
         "https://free-llm.com/",
@@ -2022,6 +2022,34 @@
           "modalities": [
             "text",
             "image"
+          ],
+          "note": "",
+          "status": null,
+          "http_status": null,
+          "latency_ms": null,
+          "checked_at": null
+        },
+        {
+          "id": "Qwen/Qwen3.5-4B",
+          "name": "Qwen/Qwen3.5-4B",
+          "context": 32768,
+          "tools": false,
+          "modalities": [
+            "text"
+          ],
+          "note": "",
+          "status": null,
+          "http_status": null,
+          "latency_ms": null,
+          "checked_at": null
+        },
+        {
+          "id": "koboldcpp/TheDrummer_Orion-26B-A4B-v1.1-IQ4_XS",
+          "name": "koboldcpp/TheDrummer_Orion-26B-A4B-v1.1-IQ4_XS",
+          "context": 8192,
+          "tools": true,
+          "modalities": [
+            "text"
           ],
           "note": "",
           "status": null,
@@ -4892,7 +4920,7 @@
         "email": "required",
         "student": "unknown"
       },
-      "verified_at": "2026-12-25",
+      "verified_at": "2026-12-26",
       "confidence": "partial",
       "sources": [
         "https://free-llm.com/",
@@ -21613,12 +21641,12 @@
         {
           "id": "GLM-5.3-Flash",
           "name": "GLM-5.3-Flash",
-          "context": null,
+          "context": 262144,
           "tools": null,
           "modalities": [
             "text"
           ],
-          "note": "",
+          "note": "freellm.net 目录（quota 层）",
           "status": null,
           "http_status": null,
           "latency_ms": null,
@@ -21627,12 +21655,13 @@
         {
           "id": "MiMo-V2.6-Flash",
           "name": "MiMo-V2.6-Flash",
-          "context": null,
+          "context": 1048576,
           "tools": null,
           "modalities": [
+            "image",
             "text"
           ],
-          "note": "",
+          "note": "freellm.net 目录（quota 层）",
           "status": null,
           "http_status": null,
           "latency_ms": null,
@@ -21707,11 +21736,27 @@
           "http_status": null,
           "latency_ms": null,
           "checked_at": null
+        },
+        {
+          "id": "MiniCPM5-2B",
+          "name": "minicpm5-2b",
+          "context": 131072,
+          "tools": null,
+          "modalities": [
+            "text"
+          ],
+          "note": "freellm.net 目录（quota 层）",
+          "status": null,
+          "http_status": null,
+          "latency_ms": null,
+          "checked_at": null
         }
       ],
       "verified_at": "",
       "sources": [
-        "https://free-llm.com/catalog.json"
+        "https://free-llm.com/catalog.json",
+        "https://freellm.net/models/",
+        "https://freellm.net/providers/amd"
       ],
       "notes": "free-llm.com 官方 JSON 目录（含免费模型与限额）",
       "region": "unknown",
@@ -21725,7 +21770,9 @@
         "tpm": null,
         "tpd": null
       },
-      "headers": {}
+      "headers": {},
+      "key_url": "https://developer.amd.com.cn/radeon/tokenfactory",
+      "representative_models": "DeepSeek V4 Flash 0731, DeepSeek V4 Flash Vision Exp, DeepSeek V4.1 Flash, Gemma 4 31B IT, Hy4 flash, MiniCPM-V 4.7 1B, MiniCPM-V 4.7 35B-A3B, Qwen3.8 27B, Qwen3.8 Flash Next, Qwen4 35B-A3B"
     },
     {
       "id": "amd-token-lab",
@@ -23990,6 +24037,243 @@
           "id": "nemotron-3-super-120b",
           "name": "Nemotron 3 Super 120B",
           "context": null,
+          "tools": null,
+          "modalities": [
+            "text"
+          ],
+          "note": "",
+          "status": null,
+          "http_status": null,
+          "latency_ms": null,
+          "checked_at": null
+        }
+      ],
+      "verified_at": "",
+      "sources": [
+        "https://free-llm.com/catalog.json"
+      ],
+      "notes": "free-llm.com 官方 JSON 目录（含免费模型与限额）",
+      "region": "unknown",
+      "env": "",
+      "api_style": "openai",
+      "keyless": false,
+      "gateway": false,
+      "limits": {
+        "rpm": null,
+        "rpd": null,
+        "tpm": null,
+        "tpd": null
+      },
+      "headers": {}
+    },
+    {
+      "id": "flopmesh",
+      "name": "FLOPMesh",
+      "homepage": "https://flopmesh.com/broker",
+      "base_url": "https://api.flopmesh.com/v1",
+      "categories": [
+        "api"
+      ],
+      "free_nature": "permanent",
+      "access": {
+        "phone": "unknown",
+        "realname": "unknown",
+        "card": "unknown",
+        "email": "unknown",
+        "student": "unknown"
+      },
+      "limits_text": "30 requests/min and 4 concurrent requests per key (provider-stated)",
+      "models": [
+        {
+          "id": "qwen/qwen3-14b",
+          "name": "Qwen3 14B",
+          "context": 40960,
+          "tools": null,
+          "modalities": [
+            "text"
+          ],
+          "note": "",
+          "status": null,
+          "http_status": null,
+          "latency_ms": null,
+          "checked_at": null
+        },
+        {
+          "id": "qwen/qwen3-32b-fp8",
+          "name": "Qwen3 32B FP8",
+          "context": 16384,
+          "tools": null,
+          "modalities": [
+            "text"
+          ],
+          "note": "",
+          "status": null,
+          "http_status": null,
+          "latency_ms": null,
+          "checked_at": null
+        },
+        {
+          "id": "qwen/qwen2.5-14b-instruct",
+          "name": "Qwen2.5 14B Instruct",
+          "context": 32768,
+          "tools": null,
+          "modalities": [
+            "text"
+          ],
+          "note": "",
+          "status": null,
+          "http_status": null,
+          "latency_ms": null,
+          "checked_at": null
+        }
+      ],
+      "verified_at": "",
+      "sources": [
+        "https://free-llm.com/catalog.json"
+      ],
+      "notes": "free-llm.com 官方 JSON 目录（含免费模型与限额）",
+      "region": "unknown",
+      "env": "",
+      "api_style": "openai",
+      "keyless": false,
+      "gateway": false,
+      "limits": {
+        "rpm": null,
+        "rpd": null,
+        "tpm": null,
+        "tpd": null
+      },
+      "headers": {}
+    },
+    {
+      "id": "supertoken",
+      "name": "SuperToken",
+      "homepage": "https://std.ai.id/",
+      "base_url": "https://std.ai.id/v1",
+      "categories": [
+        "cloud"
+      ],
+      "free_nature": "daily",
+      "access": {
+        "phone": "unknown",
+        "realname": "unknown",
+        "card": "unknown",
+        "email": "unknown",
+        "student": "unknown"
+      },
+      "limits_text": "Not published for free models；Shared-key free tier: daily quota shared by all users, reset at 00:00 UTC (amount not published)",
+      "models": [
+        {
+          "id": "st/deepseek-v4.1-flash-free",
+          "name": "DeepSeek V4.1 Flash Free",
+          "context": 1000000,
+          "tools": null,
+          "modalities": [
+            "text"
+          ],
+          "note": "",
+          "status": null,
+          "http_status": null,
+          "latency_ms": null,
+          "checked_at": null
+        },
+        {
+          "id": "st/deepseek-ai/DeepSeek-V4-Flash-0731-free",
+          "name": "DeepSeek V4 Flash 0731 FREE",
+          "context": 1000000,
+          "tools": null,
+          "modalities": [
+            "text"
+          ],
+          "note": "",
+          "status": null,
+          "http_status": null,
+          "latency_ms": null,
+          "checked_at": null
+        },
+        {
+          "id": "st/MiniMaxAI/MiniMax-M2.7:FREE",
+          "name": "MiniMax M2.7 FREE",
+          "context": 204800,
+          "tools": null,
+          "modalities": [
+            "text"
+          ],
+          "note": "",
+          "status": null,
+          "http_status": null,
+          "latency_ms": null,
+          "checked_at": null
+        },
+        {
+          "id": "st/zai-org/GLM-5.3-Flash:FREE",
+          "name": "GLM 5.3 Flash FREE",
+          "context": null,
+          "tools": null,
+          "modalities": [
+            "text"
+          ],
+          "note": "",
+          "status": null,
+          "http_status": null,
+          "latency_ms": null,
+          "checked_at": null
+        },
+        {
+          "id": "st/auto",
+          "name": "Super Auto - Limited",
+          "context": null,
+          "tools": null,
+          "modalities": [
+            "text"
+          ],
+          "note": "",
+          "status": null,
+          "http_status": null,
+          "latency_ms": null,
+          "checked_at": null
+        }
+      ],
+      "verified_at": "",
+      "sources": [
+        "https://free-llm.com/catalog.json"
+      ],
+      "notes": "free-llm.com 官方 JSON 目录（含免费模型与限额）",
+      "region": "unknown",
+      "env": "",
+      "api_style": "openai",
+      "keyless": false,
+      "gateway": false,
+      "limits": {
+        "rpm": null,
+        "rpd": null,
+        "tpm": null,
+        "tpd": null
+      },
+      "headers": {}
+    },
+    {
+      "id": "tensornet-app",
+      "name": "TensorNet App",
+      "homepage": "https://api.tensornet.app/",
+      "base_url": "https://api.tensornet.app/v1",
+      "categories": [
+        "api"
+      ],
+      "free_nature": "daily",
+      "access": {
+        "phone": "unknown",
+        "realname": "unknown",
+        "card": "unknown",
+        "email": "unknown",
+        "student": "unknown"
+      },
+      "limits_text": "6 requests/minute, 2 concurrent per person；200 requests/day per person (3,000/day shared by all users), resets at 00:00 UTC",
+      "models": [
+        {
+          "id": "qwen/qwen3-14b",
+          "name": "Qwen3 14B",
+          "context": 24000,
           "tools": null,
           "modalities": [
             "text"
