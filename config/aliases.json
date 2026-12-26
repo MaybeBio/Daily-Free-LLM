@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T23:27:59Z",
+  "generated_at": "2026-12-26T22:50:31Z",
   "note": "aliases 由 bootstrap 生成并随更新刷新；manual 中的同名别名优先。",
   "aliases": {
     "gpt-oss": [
@@ -795,6 +795,10 @@
       },
       {
         "provider": "aihorde",
+        "model": "koboldcpp/Qwen4-35B-A3B-UD-IQ3_S-00001-of-00002"
+      },
+      {
+        "provider": "aihorde",
         "model": "koboldcpp/Qwen4-35B-A3B-Uncensored"
       },
       {
@@ -982,6 +986,92 @@
         "model": "microsoft/phi-3.5-moe-instruct"
       }
     ],
+    "nemotron": [
+      {
+        "provider": "aihorde",
+        "model": "koboldcpp/NVIDIA-Nemotron-3-Nano-4B"
+      },
+      {
+        "provider": "cloudflare",
+        "model": "@cf/nvidia/nemotron-3-120b-a12b"
+      },
+      {
+        "provider": "nvidia",
+        "model": "nvidia/nemotron-3-embed-1b"
+      },
+      {
+        "provider": "nvidia",
+        "model": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning"
+      },
+      {
+        "provider": "nvidia",
+        "model": "nvidia/nemotron-3-super-120b-a12b"
+      },
+      {
+        "provider": "nvidia",
+        "model": "nvidia/nemotron-3-ultra-550b-a55b"
+      },
+      {
+        "provider": "nvidia",
+        "model": "nvidia/nemotron-3.5-bolt-e4b"
+      },
+      {
+        "provider": "nvidia",
+        "model": "nvidia/nemotron-3.5-content-safety"
+      },
+      {
+        "provider": "nvidia",
+        "model": "nvidia/nemotron-3.5-embed-1b"
+      },
+      {
+        "provider": "nvidia",
+        "model": "nvidia/nemotron-3.5-embed-8b"
+      },
+      {
+        "provider": "nvidia",
+        "model": "nvidia/nemotron-3.5-lightning-30b-a3b"
+      },
+      {
+        "provider": "nvidia",
+        "model": "nvidia/nemotron-3.5-super-vl-120b-a12b"
+      },
+      {
+        "provider": "nvidia",
+        "model": "nvidia/nemotron-4-340b-instruct"
+      },
+      {
+        "provider": "nvidia",
+        "model": "nvidia/nemotron-4-340b-reward"
+      },
+      {
+        "provider": "nvidia",
+        "model": "nvidia/nemotron-nano-3-30b-a3b"
+      },
+      {
+        "provider": "nvidia",
+        "model": "nvidia/nemotron-parse"
+      },
+      {
+        "provider": "nvidia",
+        "model": "nvidia/nemotron-parse-2.0"
+      },
+      {
+        "provider": "openrouter",
+        "model": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free"
+      },
+      {
+        "provider": "openrouter",
+        "model": "nvidia/nemotron-3-ultra-550b-a55b:free"
+      },
+      {
+        "provider": "openrouter",
+        "model": "nvidia/nemotron-3.5-lightning:free"
+      },
+      {
+        "provider": "openrouter",
+        "model": "nvidia/nemotron-3.5-super-vl:free"
+      }
+    ],
     "hunyuan": [
       {
         "provider": "hunyuan",
@@ -1076,88 +1166,6 @@
       {
         "provider": "qianfan",
         "model": "ERNIE-4.5-Turbo-32K"
-      }
-    ],
-    "nemotron": [
-      {
-        "provider": "cloudflare",
-        "model": "@cf/nvidia/nemotron-3-120b-a12b"
-      },
-      {
-        "provider": "nvidia",
-        "model": "nvidia/nemotron-3-embed-1b"
-      },
-      {
-        "provider": "nvidia",
-        "model": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning"
-      },
-      {
-        "provider": "nvidia",
-        "model": "nvidia/nemotron-3-super-120b-a12b"
-      },
-      {
-        "provider": "nvidia",
-        "model": "nvidia/nemotron-3-ultra-550b-a55b"
-      },
-      {
-        "provider": "nvidia",
-        "model": "nvidia/nemotron-3.5-bolt-e4b"
-      },
-      {
-        "provider": "nvidia",
-        "model": "nvidia/nemotron-3.5-content-safety"
-      },
-      {
-        "provider": "nvidia",
-        "model": "nvidia/nemotron-3.5-embed-1b"
-      },
-      {
-        "provider": "nvidia",
-        "model": "nvidia/nemotron-3.5-embed-8b"
-      },
-      {
-        "provider": "nvidia",
-        "model": "nvidia/nemotron-3.5-lightning-30b-a3b"
-      },
-      {
-        "provider": "nvidia",
-        "model": "nvidia/nemotron-3.5-super-vl-120b-a12b"
-      },
-      {
-        "provider": "nvidia",
-        "model": "nvidia/nemotron-4-340b-instruct"
-      },
-      {
-        "provider": "nvidia",
-        "model": "nvidia/nemotron-4-340b-reward"
-      },
-      {
-        "provider": "nvidia",
-        "model": "nvidia/nemotron-nano-3-30b-a3b"
-      },
-      {
-        "provider": "nvidia",
-        "model": "nvidia/nemotron-parse"
-      },
-      {
-        "provider": "nvidia",
-        "model": "nvidia/nemotron-parse-2.0"
-      },
-      {
-        "provider": "openrouter",
-        "model": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free"
-      },
-      {
-        "provider": "openrouter",
-        "model": "nvidia/nemotron-3-ultra-550b-a55b:free"
-      },
-      {
-        "provider": "openrouter",
-        "model": "nvidia/nemotron-3.5-lightning:free"
-      },
-      {
-        "provider": "openrouter",
-        "model": "nvidia/nemotron-3.5-super-vl:free"
       }
     ],
     "gemini": [

@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-25T23:27:59Z",
+  "updated_at": "2026-12-26T22:50:31Z",
   "note": "唯一事实源。可手动编辑；bootstrap 只补缺，不覆盖已有非空字段（--force 除外）。",
   "providers": [
     {
@@ -15,7 +15,7 @@
       ],
       "region": "global",
       "free_nature": "permanent",
-      "verified_at": "2026-12-26",
+      "verified_at": "2026-12-27",
       "sources": [
         "https://free-llm.com/",
         "https://free-llm.com/catalog.json",
@@ -213,7 +213,7 @@
       ],
       "region": "global",
       "free_nature": "permanent",
-      "verified_at": "2026-12-26",
+      "verified_at": "2026-12-27",
       "sources": [
         "https://aihorde.net",
         "https://free-llm.com/",
@@ -2050,6 +2050,49 @@
           "tools": true,
           "modalities": [
             "text"
+          ],
+          "note": "",
+          "status": null,
+          "http_status": null,
+          "latency_ms": null,
+          "checked_at": null
+        },
+        {
+          "id": "koboldcpp/Angelic_Eclipse_12B",
+          "name": "koboldcpp/Angelic_Eclipse_12B",
+          "context": 32768,
+          "tools": true,
+          "modalities": [
+            "text"
+          ],
+          "note": "",
+          "status": null,
+          "http_status": null,
+          "latency_ms": null,
+          "checked_at": null
+        },
+        {
+          "id": "koboldcpp/NVIDIA-Nemotron-3-Nano-4B",
+          "name": "koboldcpp/NVIDIA-Nemotron-3-Nano-4B",
+          "context": 4096,
+          "tools": true,
+          "modalities": [
+            "text"
+          ],
+          "note": "",
+          "status": null,
+          "http_status": null,
+          "latency_ms": null,
+          "checked_at": null
+        },
+        {
+          "id": "koboldcpp/Qwen4-35B-A3B-UD-IQ3_S-00001-of-00002",
+          "name": "koboldcpp/Qwen4-35B-A3B-UD-IQ3_S-00001-of-00002",
+          "context": 12000,
+          "tools": true,
+          "modalities": [
+            "text",
+            "image"
           ],
           "note": "",
           "status": null,
@@ -4920,7 +4963,7 @@
         "email": "required",
         "student": "unknown"
       },
-      "verified_at": "2026-12-26",
+      "verified_at": "2026-12-27",
       "confidence": "partial",
       "sources": [
         "https://free-llm.com/",
@@ -6137,7 +6180,7 @@
         "tpd": 1000000
       },
       "access": {
-        "phone": "unknown",
+        "phone": "not_required",
         "realname": "unknown",
         "card": "unknown",
         "email": "required",
@@ -9539,7 +9582,7 @@
         "tpd": null
       },
       "headers": {},
-      "key_url": ""
+      "key_url": "https://platform.deepseek.com/api_keys"
     },
     {
       "id": "x-838c2e05",
@@ -16058,7 +16101,7 @@
       "keyless": false,
       "key_url": "",
       "homepage": "",
-      "api_style": "",
+      "api_style": "openai",
       "categories": [
         "api"
       ],
@@ -16120,7 +16163,7 @@
       "region": "unknown",
       "free_nature": "limited",
       "access": {
-        "phone": "unknown",
+        "phone": "required",
         "realname": "unknown",
         "card": "unknown",
         "email": "unknown",
@@ -21644,6 +21687,7 @@
           "context": 262144,
           "tools": null,
           "modalities": [
+            "image",
             "text"
           ],
           "note": "freellm.net 目录（quota 层）",
@@ -21744,6 +21788,65 @@
           "tools": null,
           "modalities": [
             "text"
+          ],
+          "note": "freellm.net 目录（quota 层）",
+          "status": null,
+          "http_status": null,
+          "latency_ms": null,
+          "checked_at": null
+        },
+        {
+          "id": "Hy4.1-flash",
+          "name": "hy4.1-flash",
+          "context": 256000,
+          "tools": null,
+          "modalities": [
+            "text",
+            "image"
+          ],
+          "note": "freellm.net 目录（quota 层）",
+          "status": null,
+          "http_status": null,
+          "latency_ms": null,
+          "checked_at": null
+        },
+        {
+          "id": "Muse-Glimmer-1.5-30B",
+          "name": "muse-glimmer-1.5-30b",
+          "context": 262144,
+          "tools": null,
+          "modalities": [
+            "text",
+            "image"
+          ],
+          "note": "freellm.net 目录（quota 层）",
+          "status": null,
+          "http_status": null,
+          "latency_ms": null,
+          "checked_at": null
+        },
+        {
+          "id": "ROCm-Handbook-27B",
+          "name": "rocm-handbook-27b",
+          "context": 262144,
+          "tools": null,
+          "modalities": [
+            "text",
+            "image"
+          ],
+          "note": "freellm.net 目录（quota 层）",
+          "status": null,
+          "http_status": null,
+          "latency_ms": null,
+          "checked_at": null
+        },
+        {
+          "id": "Qwen3-Embedding-8B",
+          "name": "qwen3-embedding-8b",
+          "context": 32768,
+          "tools": null,
+          "modalities": [
+            "embedding"
           ],
           "note": "freellm.net 目录（quota 层）",
           "status": null,
@@ -23381,6 +23484,34 @@
           "http_status": null,
           "latency_ms": null,
           "checked_at": null
+        },
+        {
+          "id": "qwen4-35b-a3b-abliterated:free",
+          "name": "Qwen4 35B A3B Abliterated (free)",
+          "context": 256000,
+          "tools": null,
+          "modalities": [
+            "text"
+          ],
+          "note": "",
+          "status": null,
+          "http_status": null,
+          "latency_ms": null,
+          "checked_at": null
+        },
+        {
+          "id": "mistral-5-nano-abliterated:free",
+          "name": "Mistral 5 Nano Abliterated (free)",
+          "context": 256000,
+          "tools": null,
+          "modalities": [
+            "text"
+          ],
+          "note": "",
+          "status": null,
+          "http_status": null,
+          "latency_ms": null,
+          "checked_at": null
         }
       ],
       "verified_at": "",
@@ -24274,6 +24405,178 @@
           "id": "qwen/qwen3-14b",
           "name": "Qwen3 14B",
           "context": 24000,
+          "tools": null,
+          "modalities": [
+            "text"
+          ],
+          "note": "",
+          "status": null,
+          "http_status": null,
+          "latency_ms": null,
+          "checked_at": null
+        }
+      ],
+      "verified_at": "",
+      "sources": [
+        "https://free-llm.com/catalog.json"
+      ],
+      "notes": "free-llm.com 官方 JSON 目录（含免费模型与限额）",
+      "region": "unknown",
+      "env": "",
+      "api_style": "openai",
+      "keyless": false,
+      "gateway": false,
+      "limits": {
+        "rpm": null,
+        "rpd": null,
+        "tpm": null,
+        "tpd": null
+      },
+      "headers": {}
+    },
+    {
+      "id": "arka-builditomi",
+      "name": "Arka (BuildItOmi)",
+      "homepage": "https://arka.builditomi.com/",
+      "base_url": "https://api.builditomi.com/v1",
+      "categories": [
+        "api"
+      ],
+      "free_nature": "one_time",
+      "access": {
+        "phone": "unknown",
+        "realname": "unknown",
+        "card": "unknown",
+        "email": "unknown",
+        "student": "unknown"
+      },
+      "limits_text": "No per-minute or concurrency limit; requests queue when the service is busy；No per-account daily quota",
+      "models": [
+        {
+          "id": "arka-1.2-max",
+          "name": "Arka 1.2 Max",
+          "context": 262000,
+          "tools": null,
+          "modalities": [
+            "text"
+          ],
+          "note": "",
+          "status": null,
+          "http_status": null,
+          "latency_ms": null,
+          "checked_at": null
+        }
+      ],
+      "verified_at": "",
+      "sources": [
+        "https://free-llm.com/catalog.json"
+      ],
+      "notes": "free-llm.com 官方 JSON 目录（含免费模型与限额）",
+      "region": "unknown",
+      "env": "",
+      "api_style": "openai",
+      "keyless": false,
+      "gateway": false,
+      "limits": {
+        "rpm": null,
+        "rpd": null,
+        "tpm": null,
+        "tpd": null
+      },
+      "headers": {}
+    },
+    {
+      "id": "droprouter",
+      "name": "DropRouter",
+      "homepage": "https://droprouter.com/",
+      "base_url": "https://droprouter.com/v1",
+      "categories": [
+        "api"
+      ],
+      "free_nature": "one_time",
+      "access": {
+        "phone": "unknown",
+        "realname": "unknown",
+        "card": "unknown",
+        "email": "unknown",
+        "student": "unknown"
+      },
+      "limits_text": "Not published (HTTP 429 when exceeded)",
+      "models": [
+        {
+          "id": "qwen3-coder",
+          "name": "Qwen3 Coder",
+          "context": null,
+          "tools": null,
+          "modalities": [
+            "text"
+          ],
+          "note": "",
+          "status": null,
+          "http_status": null,
+          "latency_ms": null,
+          "checked_at": null
+        },
+        {
+          "id": "deepseek-v3-2",
+          "name": "DeepSeek V3.2",
+          "context": null,
+          "tools": null,
+          "modalities": [
+            "text"
+          ],
+          "note": "",
+          "status": null,
+          "http_status": null,
+          "latency_ms": null,
+          "checked_at": null
+        },
+        {
+          "id": "gemini-3-5-flash-lite",
+          "name": "Gemini 3.5 Flash Lite",
+          "context": null,
+          "tools": null,
+          "modalities": [
+            "text"
+          ],
+          "note": "",
+          "status": null,
+          "http_status": null,
+          "latency_ms": null,
+          "checked_at": null
+        },
+        {
+          "id": "gemini-3-1-flash-lite",
+          "name": "Gemini 3.1 Flash Lite",
+          "context": null,
+          "tools": null,
+          "modalities": [
+            "text"
+          ],
+          "note": "",
+          "status": null,
+          "http_status": null,
+          "latency_ms": null,
+          "checked_at": null
+        },
+        {
+          "id": "kimi-k2-5",
+          "name": "Kimi K2.5",
+          "context": null,
+          "tools": null,
+          "modalities": [
+            "text"
+          ],
+          "note": "",
+          "status": null,
+          "http_status": null,
+          "latency_ms": null,
+          "checked_at": null
+        },
+        {
+          "id": "gpt-oss-20b",
+          "name": "GPT-OSS 20B",
+          "context": null,
           "tools": null,
           "modalities": [
             "text"
