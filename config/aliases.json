@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T22:57:24Z",
+  "generated_at": "2026-12-29T02:30:24Z",
   "note": "aliases 由 bootstrap 生成并随更新刷新；manual 中的同名别名优先。",
   "aliases": {
     "gpt-oss": [
@@ -807,6 +807,10 @@
       },
       {
         "provider": "aihorde",
+        "model": "koboldcpp/Qwen4-35B-A3B-UD-IQ3_S"
+      },
+      {
+        "provider": "aihorde",
         "model": "koboldcpp/Qwen4-35B-A3B-UD-IQ3_S-00001-of-00002"
       },
       {
@@ -1003,6 +1007,10 @@
       }
     ],
     "nemotron": [
+      {
+        "provider": "aihorde",
+        "model": "koboldcpp/NVIDIA-Nemotron-3-Nano"
+      },
       {
         "provider": "aihorde",
         "model": "koboldcpp/NVIDIA-Nemotron-3-Nano-4B"

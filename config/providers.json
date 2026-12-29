@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-27T22:57:24Z",
+  "updated_at": "2026-12-29T02:30:24Z",
   "note": "唯一事实源。可手动编辑；bootstrap 只补缺，不覆盖已有非空字段（--force 除外）。",
   "providers": [
     {
@@ -15,7 +15,7 @@
       ],
       "region": "global",
       "free_nature": "permanent",
-      "verified_at": "2026-12-28",
+      "verified_at": "2026-12-29",
       "sources": [
         "https://free-llm.com/",
         "https://free-llm.com/catalog.json",
@@ -213,7 +213,7 @@
       ],
       "region": "global",
       "free_nature": "permanent",
-      "verified_at": "2026-12-28",
+      "verified_at": "2026-12-29",
       "sources": [
         "https://aihorde.net",
         "https://free-llm.com/",
@@ -2093,6 +2093,49 @@
           "modalities": [
             "text",
             "image"
+          ],
+          "note": "",
+          "status": null,
+          "http_status": null,
+          "latency_ms": null,
+          "checked_at": null
+        },
+        {
+          "id": "koboldcpp/NVIDIA-Nemotron-3-Nano",
+          "name": "koboldcpp/NVIDIA-Nemotron-3-Nano",
+          "context": 4096,
+          "tools": true,
+          "modalities": [
+            "text"
+          ],
+          "note": "",
+          "status": null,
+          "http_status": null,
+          "latency_ms": null,
+          "checked_at": null
+        },
+        {
+          "id": "koboldcpp/Qwen4-35B-A3B-UD-IQ3_S",
+          "name": "koboldcpp/Qwen4-35B-A3B-UD-IQ3_S",
+          "context": 13000,
+          "tools": true,
+          "modalities": [
+            "text",
+            "image"
+          ],
+          "note": "",
+          "status": null,
+          "http_status": null,
+          "latency_ms": null,
+          "checked_at": null
+        },
+        {
+          "id": "koboldcpp/TheDrummer_Orion-26B-A4B-v1-IQ4_XS",
+          "name": "koboldcpp/TheDrummer_Orion-26B-A4B-v1-IQ4_XS",
+          "context": 12288,
+          "tools": true,
+          "modalities": [
+            "text"
           ],
           "note": "",
           "status": null,
@@ -5061,7 +5104,7 @@
         "email": "required",
         "student": "unknown"
       },
-      "verified_at": "2026-12-28",
+      "verified_at": "2026-12-29",
       "confidence": "partial",
       "sources": [
         "https://free-llm.com/",
