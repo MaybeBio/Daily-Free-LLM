@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-29T02:30:24Z",
+  "updated_at": "2026-12-30T00:47:56Z",
   "note": "唯一事实源。可手动编辑；bootstrap 只补缺，不覆盖已有非空字段（--force 除外）。",
   "providers": [
     {
@@ -15,7 +15,7 @@
       ],
       "region": "global",
       "free_nature": "permanent",
-      "verified_at": "2026-12-29",
+      "verified_at": "2026-12-30",
       "sources": [
         "https://free-llm.com/",
         "https://free-llm.com/catalog.json",
@@ -213,7 +213,7 @@
       ],
       "region": "global",
       "free_nature": "permanent",
-      "verified_at": "2026-12-29",
+      "verified_at": "2026-12-30",
       "sources": [
         "https://aihorde.net",
         "https://free-llm.com/",
@@ -2120,8 +2120,8 @@
           "context": 13000,
           "tools": true,
           "modalities": [
-            "text",
-            "image"
+            "image",
+            "text"
           ],
           "note": "",
           "status": null,
@@ -5104,7 +5104,7 @@
         "email": "required",
         "student": "unknown"
       },
-      "verified_at": "2026-12-29",
+      "verified_at": "2026-12-30",
       "confidence": "partial",
       "sources": [
         "https://free-llm.com/",

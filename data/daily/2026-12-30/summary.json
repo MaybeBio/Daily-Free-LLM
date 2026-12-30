@@ -1,0 +1,108 @@
+{
+  "date": "2026-12-30",
+  "generated_at": "2026-12-30T00:47:56Z",
+  "registry": {
+    "providers": 214,
+    "models": 1113,
+    "gateway_providers": 26,
+    "categories": {
+      "api": 132,
+      "cloud": 58,
+      "agent": 16,
+      "student": 6,
+      "chat": 13,
+      "event": 8,
+      "signin": 8,
+      "gpu": 3,
+      "gray": 3
+    }
+  },
+  "sources": [
+    {
+      "id": "openrouter-models",
+      "name": "OpenRouter 免费模型目录",
+      "ok": true,
+      "items": 18,
+      "baseline": false,
+      "added": 0,
+      "removed": 0
+    },
+    {
+      "id": "pollinations-models",
+      "name": "Pollinations 匿名模型目录",
+      "ok": true,
+      "items": 5,
+      "baseline": false,
+      "added": 0,
+      "removed": 0
+    },
+    {
+      "id": "aihorde-models",
+      "name": "AI Horde 免 key 模型目录",
+      "ok": true,
+      "items": 26,
+      "baseline": false,
+      "added": 4,
+      "removed": 3
+    },
+    {
+      "id": "freellm-net",
+      "name": "freellm.net 免费模型目录",
+      "ok": true,
+      "items": 26,
+      "baseline": false,
+      "added": 2,
+      "removed": 2
+    },
+    {
+      "id": "free-llm-com",
+      "name": "free-llm.com 渠道目录",
+      "ok": false,
+      "error": "内容异常: 0 < 30"
+    },
+    {
+      "id": "free-llm-catalog",
+      "name": "free-llm.com 官方 JSON 目录",
+      "ok": true,
+      "items": 101,
+      "baseline": false,
+      "added": 0,
+      "removed": 0
+    }
+  ],
+  "changes": [
+    {
+      "at": "2026-12-30T00:47:52Z",
+      "source": "aihorde-models",
+      "name": "AI Horde 免 key 模型目录",
+      "added_count": 4,
+      "removed_count": 3,
+      "added": [
+        "koboldcpp/Gemma-4-E4B-Uncensored-HauhauCS-Aggressive-Q2_K_P",
+        "koboldcpp/L3-8B-Stheno-v3.4-Q4_K_M",
+        "koboldcpp/Qwen4-35B-A3B-Uncensored",
+        "lmstudio/Qwen3.5-9B"
+      ],
+      "removed": [
+        "koboldcpp/Qwen3.5-4B",
+        "koboldcpp/Qwen4-35B-A3B",
+        "koboldcpp/TheDrummer_Orion-26B-A4B-v1-IQ4_XS"
+      ]
+    },
+    {
+      "at": "2026-12-30T00:47:55Z",
+      "source": "freellm-net",
+      "name": "freellm.net 免费模型目录",
+      "added_count": 2,
+      "removed_count": 2,
+      "added": [
+        "cloudflare-workers-ai|Cloudflare Workers AI|https://api.cloudflare.com/client/v4/accounts/{account_id}/ai/run|permanent|10K neurons/day (shared)|@cf/aisingapore/gemma-sea-lion-v4-27b-it,@cf/baai/bge-base-en-v1.5,@cf/baai/bge-large-en-v1.5,@cf/baai/bge-m3,@cf/baai/bge-small-en-v1.5,@cf/daily-co/phonellm-mini-alpha-2,@cf/deepseek-ai/deepseek-v4.1-flash-1214,@cf/google/gemma-4-26b-a4b-it,@cf/ibm-granite/granite-4.0-h-micro,@cf/meta/llama-3.3-70b-instruct-fp8-fast,@cf/meta/llama-4-scout-17b-16e-instruct,@cf/meta/llama-guard-3-8b,@cf/mistral/mistral-7b-instruct-v0.2-lora,@cf/mistralai/mistral-small-3.1-24b-instruct,@cf/moondream/moondream3.1-9B-A2B,@cf/openai/gpt-oss-120b,@cf/openai/gpt-oss-20b,@cf/pfnet/plamo-embedding-1b,@cf/qwen/qwen2.5-coder-32b-instruct,@cf/qwen/qwen3-embedding-0.6b,@cf/qwen/qwen3.8-27b,@cf/thinkingmachines/inkling-2-small,@cf/zai-org/glm-4.7-flash,@cf/zai-org/glm-5.3",
+        "opencode|OpenCode Zen|https://opencode.ai/zen/v1|permanent|See provider docs|big-pickle"
+      ],
+      "removed": [
+        "cloudflare-workers-ai|Cloudflare Workers AI|https://api.cloudflare.com/client/v4/accounts/{account_id}/ai/run|permanent|10K neurons/day (shared)|@cf/aisingapore/gemma-sea-lion-v4-27b-it,@cf/baai/bge-base-en-v1.5,@cf/baai/bge-large-en-v1.5,@cf/baai/bge-m3,@cf/baai/bge-small-en-v1.5,@cf/daily-co/phonellm-mini-alpha-2,@cf/deepseek-ai/deepseek-v4.1-flash-1017,@cf/deepseek-ai/deepseek-v4.1-flash-1214,@cf/google/gemma-4-26b-a4b-it,@cf/ibm-granite/granite-4.0-h-micro,@cf/meta/llama-3.3-70b-instruct-fp8-fast,@cf/meta/llama-4-scout-17b-16e-instruct,@cf/meta/llama-guard-3-8b,@cf/mistral/mistral-7b-instruct-v0.2-lora,@cf/mistralai/mistral-small-3.1-24b-instruct,@cf/moondream/moondream3.1-9B-A2B,@cf/openai/gpt-oss-120b,@cf/openai/gpt-oss-20b,@cf/pfnet/plamo-embedding-1b,@cf/qwen/qwen2.5-coder-32b-instruct,@cf/qwen/qwen3-embedding-0.6b,@cf/qwen/qwen3.8-27b,@cf/thinkingmachines/inkling-2-small,@cf/zai-org/glm-4.7-flash,@cf/zai-org/glm-5.3",
+        "opencode|OpenCode Zen|https://opencode.ai/zen/v1|permanent|See provider docs|GLM-5,GLM-5.1,GLM-5.2,big-pickle,space-bunny-free"
+      ]
+    }
+  ]
+}
