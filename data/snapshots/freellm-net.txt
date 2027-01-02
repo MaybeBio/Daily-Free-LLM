@@ -1,4 +1,4 @@
-agnes-ai|Agnes AI|https://apihub.agnes-ai.com/v1|permanent|Dynamic (30 RPM)|agnes-2.5-flash,agnes-3.0-flash,agnes-image-2.0-flash,agnes-image-2.1-flash,agnes-image-2.5-flash,agnes-video-2.5-flash
+agnes-ai|Agnes AI|https://apihub.agnes-ai.com/v1|permanent|Dynamic (30 RPM)|agnes-2.5-flash,agnes-3.0-flash,agnes-3.1-flash,agnes-image-2.0-flash,agnes-image-2.1-flash,agnes-image-2.5-flash,agnes-video-2.5-flash
 aion-labs|Aion Labs|https://api.aionlabs.ai/v1|permanent|15 RPM, 20K TPD|aion-labs/aion-2.0,aion-labs/aion-3.0,aion-labs/aion-3.0-mini,aion-labs/aion-rp-llama-3.1-8b
 amd|AMD Radeon Cloud|https://developer.amd.com.cn/radeon/api/v1|limited|1 credit/day (5/day first 14 days), resets 00:00 Beijing time|GLM-5.3-Flash,Hy4.1-flash,MiMo-V2.6-Flash,MiniCPM5-2B,Muse-Glimmer-1.5-30B,Qwen3-Embedding-8B,ROCm-Handbook-27B
 cerebras|Cerebras|https://api.cerebras.ai/v1|limited|See provider docs|

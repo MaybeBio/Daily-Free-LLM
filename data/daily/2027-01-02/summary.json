@@ -1,0 +1,116 @@
+{
+  "date": "2027-01-02",
+  "generated_at": "2027-01-02T00:47:45Z",
+  "registry": {
+    "providers": 224,
+    "models": 1173,
+    "gateway_providers": 26,
+    "categories": {
+      "api": 142,
+      "cloud": 58,
+      "agent": 16,
+      "student": 6,
+      "chat": 13,
+      "event": 8,
+      "signin": 8,
+      "gpu": 3,
+      "gray": 3
+    }
+  },
+  "sources": [
+    {
+      "id": "openrouter-models",
+      "name": "OpenRouter 免费模型目录",
+      "ok": true,
+      "items": 18,
+      "baseline": false,
+      "added": 0,
+      "removed": 0
+    },
+    {
+      "id": "pollinations-models",
+      "name": "Pollinations 匿名模型目录",
+      "ok": true,
+      "items": 5,
+      "baseline": false,
+      "added": 0,
+      "removed": 0
+    },
+    {
+      "id": "aihorde-models",
+      "name": "AI Horde 免 key 模型目录",
+      "ok": true,
+      "items": 23,
+      "baseline": false,
+      "added": 3,
+      "removed": 3
+    },
+    {
+      "id": "freellm-net",
+      "name": "freellm.net 免费模型目录",
+      "ok": true,
+      "items": 26,
+      "baseline": false,
+      "added": 1,
+      "removed": 1
+    },
+    {
+      "id": "free-llm-com",
+      "name": "free-llm.com 渠道目录",
+      "ok": false,
+      "error": "内容异常: 0 < 30"
+    },
+    {
+      "id": "free-llm-catalog",
+      "name": "free-llm.com 官方 JSON 目录",
+      "ok": true,
+      "items": 107,
+      "baseline": false,
+      "added": 1,
+      "removed": 0
+    }
+  ],
+  "changes": [
+    {
+      "at": "2027-01-02T00:47:39Z",
+      "source": "aihorde-models",
+      "name": "AI Horde 免 key 模型目录",
+      "added_count": 3,
+      "removed_count": 3,
+      "added": [
+        "koboldcpp/G4-MeroMero-26B-A4B-it-uncensored-heretic",
+        "koboldcpp/Llama-3.2-3B-Instruct-Q4_K_M",
+        "koboldcpp/Qwen2.5-Coder-3B-Instruct"
+      ],
+      "removed": [
+        "koboldcpp/Qwen4-35B-A3B-Uncensored",
+        "koboldcpp/Rocinante-X-12B",
+        "koboldcpp/gemma-3-4b-it-Q4_K_M"
+      ]
+    },
+    {
+      "at": "2027-01-02T00:47:44Z",
+      "source": "freellm-net",
+      "name": "freellm.net 免费模型目录",
+      "added_count": 1,
+      "removed_count": 1,
+      "added": [
+        "agnes-ai|Agnes AI|https://apihub.agnes-ai.com/v1|permanent|Dynamic (30 RPM)|agnes-2.5-flash,agnes-3.0-flash,agnes-3.1-flash,agnes-image-2.0-flash,agnes-image-2.1-flash,agnes-image-2.5-flash,agnes-video-2.5-flash"
+      ],
+      "removed": [
+        "agnes-ai|Agnes AI|https://apihub.agnes-ai.com/v1|permanent|Dynamic (30 RPM)|agnes-2.5-flash,agnes-3.0-flash,agnes-image-2.0-flash,agnes-image-2.1-flash,agnes-image-2.5-flash,agnes-video-2.5-flash"
+      ]
+    },
+    {
+      "at": "2027-01-02T00:47:45Z",
+      "source": "free-llm-catalog",
+      "name": "free-llm.com 官方 JSON 目录",
+      "added_count": 1,
+      "removed_count": 0,
+      "added": [
+        "ai-api|AI API|https://aiapi.network/v1|daily|20 requests per minute, 4 concurrent requests per account；Daily budget shared by all accounts; when used up, free requests are refused until 00:00 UTC|deepseek-v3.1:free,deepseek-v3.2:free,deepseek-v4.1-flash-1214:free,gemini-3-5-flash-lite:free,gemma-4-31b-it:free,glm-4.7-flash:free,gpt-4o-mini:free,minimax-m2.5:free,nvidia-nemotron-3-super-120b:free,openai-gpt-oss-120b:free,qwen3-235b-a22b-2507:free,qwen3-coder-next:free,qwen3-coder:free"
+      ],
+      "removed": []
+    }
+  ]
+}
